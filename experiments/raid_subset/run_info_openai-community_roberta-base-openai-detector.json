@@ -1,0 +1,7 @@
+{
+  "model": "openai-community/roberta-base-openai-detector",
+  "device": "cuda",
+  "machine_label": "Fake",
+  "max_tokens": 512,
+  "seconds": 195
+}

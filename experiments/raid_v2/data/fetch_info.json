@@ -1,0 +1,53 @@
+{
+  "source": "liamdugan/raid (raid/train) via the dataset viewer filter API",
+  "domains": [
+    "abstracts",
+    "books",
+    "news"
+  ],
+  "attacks": [
+    "homoglyph",
+    "zero_width_space",
+    "whitespace"
+  ],
+  "seed": 0,
+  "eval_rows": 8000,
+  "calibration_rows": 1002,
+  "eval_sources_by_label": {
+    "1": 1000,
+    "0": 1000
+  },
+  "machine_by_model": {
+    "chatgpt": 91,
+    "gpt4": 91,
+    "gpt3": 91,
+    "gpt2": 91,
+    "cohere": 91,
+    "cohere-chat": 91,
+    "llama-chat": 91,
+    "mistral": 91,
+    "mistral-chat": 91,
+    "mpt": 91,
+    "mpt-chat": 90
+  },
+  "by_domain_and_label": {
+    "abstracts/1": 340,
+    "books/1": 330,
+    "news/1": 330,
+    "abstracts/0": 334,
+    "books/0": 333,
+    "news/0": 333
+  },
+  "machine_by_decoding": {
+    "greedy/no": 398,
+    "sampling/no": 342,
+    "greedy/yes": 126,
+    "sampling/yes": 134
+  },
+  "calibration_by_domain": {
+    "abstracts": 334,
+    "books": 334,
+    "news": 334
+  },
+  "seconds": 4846
+}

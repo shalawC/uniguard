@@ -1,0 +1,15 @@
+{
+  "homoglyph/minimal": 0,
+  "homoglyph/standard": 500,
+  "homoglyph/aggressive": 494,
+  "zero_width_space/minimal": 500,
+  "zero_width_space/standard": 500,
+  "zero_width_space/aggressive": 494,
+  "whitespace/minimal": 0,
+  "whitespace/standard": 0,
+  "whitespace/aggressive": 0,
+  "clean_changed/minimal": 0,
+  "clean_changed/standard": 0,
+  "clean_changed/aggressive": 6,
+  "clean_flagged": 0
+}

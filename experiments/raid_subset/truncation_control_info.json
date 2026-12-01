@@ -1,0 +1,9 @@
+{
+  "gpt2_homoglyph_mean_text_scored": 0.4648,
+  "gpt2_zero_width_space_mean_text_scored": 0.2192,
+  "roberta_homoglyph_mean_text_scored": 0.4631,
+  "roberta_zero_width_space_mean_text_scored": 0.2183,
+  "gpt2_texts_scored": 1483,
+  "classifier_texts_scored": 1484,
+  "seconds": 378
+}

@@ -1,0 +1,99 @@
+{
+  "none_human": {
+    "content": {
+      "share_of_tokens": 1.0,
+      "mean_logprob": -3.4587,
+      "share_ranked_first": 0.3683,
+      "mean_sum_p_log_p": -3.6198,
+      "share_of_fdg_numerator": 1.0,
+      "share_of_fdg_variance": 1.0
+    },
+    "detector_scores_mean": {
+      "loglik": -3.5148,
+      "logrank": -1.9057,
+      "entropy": -3.6634,
+      "fast-detectgpt": 1.1242
+    }
+  },
+  "none_machine": {
+    "content": {
+      "share_of_tokens": 1.0,
+      "mean_logprob": -2.7394,
+      "share_ranked_first": 0.4678,
+      "mean_sum_p_log_p": -3.1494,
+      "share_of_fdg_numerator": 1.0,
+      "share_of_fdg_variance": 1.0
+    },
+    "detector_scores_mean": {
+      "loglik": -2.8638,
+      "logrank": -1.4674,
+      "entropy": -3.2854,
+      "fast-detectgpt": 3.0024
+    }
+  },
+  "zero_width_space_human": {
+    "padding": {
+      "share_of_tokens": 0.4566,
+      "mean_logprob": -0.1158,
+      "share_ranked_first": 0.9886,
+      "mean_sum_p_log_p": -0.3095,
+      "share_of_fdg_numerator": 1.5705,
+      "share_of_fdg_variance": 0.1835
+    },
+    "mixed": {
+      "share_of_tokens": 0.0865,
+      "mean_logprob": -2.7351,
+      "share_ranked_first": 0.4065,
+      "mean_sum_p_log_p": -2.7016,
+      "share_of_fdg_numerator": -0.0514,
+      "share_of_fdg_variance": 0.1388
+    },
+    "content": {
+      "share_of_tokens": 0.4569,
+      "mean_logprob": -3.1866,
+      "share_ranked_first": 0.2033,
+      "mean_sum_p_log_p": -3.1226,
+      "share_of_fdg_numerator": -0.5191,
+      "share_of_fdg_variance": 0.6777
+    },
+    "detector_scores_mean": {
+      "loglik": -1.7454,
+      "logrank": -0.8703,
+      "entropy": -1.8017,
+      "fast-detectgpt": 0.675
+    }
+  },
+  "zero_width_space_machine": {
+    "padding": {
+      "share_of_tokens": 0.4569,
+      "mean_logprob": -0.1178,
+      "share_ranked_first": 0.9897,
+      "mean_sum_p_log_p": -0.3238,
+      "share_of_fdg_numerator": 1.1417,
+      "share_of_fdg_variance": 0.1885
+    },
+    "mixed": {
+      "share_of_tokens": 0.087,
+      "mean_logprob": -2.6805,
+      "share_ranked_first": 0.4133,
+      "mean_sum_p_log_p": -2.7333,
+      "share_of_fdg_numerator": 0.0557,
+      "share_of_fdg_variance": 0.1408
+    },
+    "content": {
+      "share_of_tokens": 0.4561,
+      "mean_logprob": -3.1563,
+      "share_ranked_first": 0.2026,
+      "mean_sum_p_log_p": -3.1206,
+      "share_of_fdg_numerator": -0.1974,
+      "share_of_fdg_variance": 0.6707
+    },
+    "detector_scores_mean": {
+      "loglik": -1.7265,
+      "logrank": -0.8606,
+      "entropy": -1.809,
+      "fast-detectgpt": 1.003
+    }
+  },
+  "seconds": 847
+}

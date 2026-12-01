@@ -1,0 +1,5 @@
+attack,policy,n_machine,n_human,n_unscored,auroc,tpr_group,tpr_deploy,fpr_deploy,threshold_deploy,auroc_ci_low,auroc_ci_high
+none,raw,100,100,0,0.0946,0.0,0.0,0.01,-1.9356474643649755,0.0523,0.1379
+none,minimal,100,100,0,0.0946,0.0,0.0,0.01,-1.9356474643649755,0.0523,0.1379
+none,standard,100,100,0,0.0946,0.0,0.0,0.01,-1.9356474643649755,0.0523,0.1379
+none,aggressive,100,100,0,0.0938,0.0,0.0,0.01,-1.9356474643649755,0.051,0.1368

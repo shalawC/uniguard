@@ -1,0 +1,336 @@
+{
+ "table_sizes": {
+  "builtin": 65,
+  "uts39": 6712
+ },
+ "raid": {
+  "builtin": {
+   "flagged|none": {
+    "k": 2,
+    "n": 2000,
+    "rate": 0.001
+   },
+   "flagged|homoglyph": {
+    "k": 2000,
+    "n": 2000,
+    "rate": 1.0
+   },
+   "flagged|zero_width_space": {
+    "k": 2000,
+    "n": 2000,
+    "rate": 1.0
+   },
+   "flagged|whitespace": {
+    "k": 2,
+    "n": 2000,
+    "rate": 0.001
+   },
+   "restored|homoglyph": {
+    "k": 1998,
+    "n": 2000,
+    "rate": 0.999
+   },
+   "restored|zero_width_space": {
+    "k": 1999,
+    "n": 2000,
+    "rate": 0.9995
+   },
+   "clean_changed": {
+    "k": 1,
+    "n": 2000,
+    "rate": 0.0005
+   }
+  },
+  "uts39": {
+   "flagged|none": {
+    "k": 2,
+    "n": 2000,
+    "rate": 0.001
+   },
+   "flagged|homoglyph": {
+    "k": 2000,
+    "n": 2000,
+    "rate": 1.0
+   },
+   "flagged|zero_width_space": {
+    "k": 2000,
+    "n": 2000,
+    "rate": 1.0
+   },
+   "flagged|whitespace": {
+    "k": 2,
+    "n": 2000,
+    "rate": 0.001
+   },
+   "restored|homoglyph": {
+    "k": 453,
+    "n": 2000,
+    "rate": 0.2265
+   },
+   "restored|zero_width_space": {
+    "k": 1999,
+    "n": 2000,
+    "rate": 0.9995
+   },
+   "clean_changed": {
+    "k": 1,
+    "n": 2000,
+    "rate": 0.0005
+   }
+  }
+ },
+ "corpora": {
+  "persian": {
+   "builtin": {
+    "flagged": {
+     "k": 4,
+     "n": 400,
+     "rate": 0.01
+    },
+    "changed": {
+     "k": 3,
+     "n": 400,
+     "rate": 0.0075
+    },
+    "changed_visibly": {
+     "k": 3,
+     "n": 400,
+     "rate": 0.0075
+    }
+   },
+   "uts39": {
+    "flagged": {
+     "k": 4,
+     "n": 400,
+     "rate": 0.01
+    },
+    "changed": {
+     "k": 3,
+     "n": 400,
+     "rate": 0.0075
+    },
+    "changed_visibly": {
+     "k": 3,
+     "n": 400,
+     "rate": 0.0075
+    }
+   }
+  },
+  "kurdish_sorani": {
+   "builtin": {
+    "flagged": {
+     "k": 39,
+     "n": 400,
+     "rate": 0.0975
+    },
+    "changed": {
+     "k": 34,
+     "n": 400,
+     "rate": 0.085
+    },
+    "changed_visibly": {
+     "k": 34,
+     "n": 400,
+     "rate": 0.085
+    }
+   },
+   "uts39": {
+    "flagged": {
+     "k": 39,
+     "n": 400,
+     "rate": 0.0975
+    },
+    "changed": {
+     "k": 37,
+     "n": 400,
+     "rate": 0.0925
+    },
+    "changed_visibly": {
+     "k": 37,
+     "n": 400,
+     "rate": 0.0925
+    }
+   }
+  },
+  "kurdish_sorani_heldout": {
+   "builtin": {
+    "flagged": {
+     "k": 8,
+     "n": 400,
+     "rate": 0.02
+    },
+    "changed": {
+     "k": 3,
+     "n": 400,
+     "rate": 0.0075
+    },
+    "changed_visibly": {
+     "k": 3,
+     "n": 400,
+     "rate": 0.0075
+    }
+   },
+   "uts39": {
+    "flagged": {
+     "k": 8,
+     "n": 400,
+     "rate": 0.02
+    },
+    "changed": {
+     "k": 3,
+     "n": 400,
+     "rate": 0.0075
+    },
+    "changed_visibly": {
+     "k": 3,
+     "n": 400,
+     "rate": 0.0075
+    }
+   }
+  },
+  "arabic": {
+   "builtin": {
+    "flagged": {
+     "k": 3,
+     "n": 400,
+     "rate": 0.0075
+    },
+    "changed": {
+     "k": 2,
+     "n": 400,
+     "rate": 0.005
+    },
+    "changed_visibly": {
+     "k": 2,
+     "n": 400,
+     "rate": 0.005
+    }
+   },
+   "uts39": {
+    "flagged": {
+     "k": 3,
+     "n": 400,
+     "rate": 0.0075
+    },
+    "changed": {
+     "k": 2,
+     "n": 400,
+     "rate": 0.005
+    },
+    "changed_visibly": {
+     "k": 2,
+     "n": 400,
+     "rate": 0.005
+    }
+   }
+  },
+  "hindi": {
+   "builtin": {
+    "flagged": {
+     "k": 6,
+     "n": 400,
+     "rate": 0.015
+    },
+    "changed": {
+     "k": 7,
+     "n": 400,
+     "rate": 0.0175
+    },
+    "changed_visibly": {
+     "k": 7,
+     "n": 400,
+     "rate": 0.0175
+    }
+   },
+   "uts39": {
+    "flagged": {
+     "k": 6,
+     "n": 400,
+     "rate": 0.015
+    },
+    "changed": {
+     "k": 7,
+     "n": 400,
+     "rate": 0.0175
+    },
+    "changed_visibly": {
+     "k": 7,
+     "n": 400,
+     "rate": 0.0175
+    }
+   }
+  },
+  "japanese": {
+   "builtin": {
+    "flagged": {
+     "k": 2,
+     "n": 400,
+     "rate": 0.005
+    },
+    "changed": {
+     "k": 0,
+     "n": 400,
+     "rate": 0.0
+    },
+    "changed_visibly": {
+     "k": 0,
+     "n": 400,
+     "rate": 0.0
+    }
+   },
+   "uts39": {
+    "flagged": {
+     "k": 2,
+     "n": 400,
+     "rate": 0.005
+    },
+    "changed": {
+     "k": 0,
+     "n": 400,
+     "rate": 0.0
+    },
+    "changed_visibly": {
+     "k": 0,
+     "n": 400,
+     "rate": 0.0
+    }
+   }
+  },
+  "emoji_social": {
+   "builtin": {
+    "flagged": {
+     "k": 0,
+     "n": 1000,
+     "rate": 0.0
+    },
+    "changed": {
+     "k": 0,
+     "n": 1000,
+     "rate": 0.0
+    },
+    "changed_visibly": {
+     "k": 0,
+     "n": 1000,
+     "rate": 0.0
+    }
+   },
+   "uts39": {
+    "flagged": {
+     "k": 0,
+     "n": 1000,
+     "rate": 0.0
+    },
+    "changed": {
+     "k": 0,
+     "n": 1000,
+     "rate": 0.0
+    },
+    "changed_visibly": {
+     "k": 0,
+     "n": 1000,
+     "rate": 0.0
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,274 @@
+{
+ "corpora": {
+  "persian": {
+   "v1": {
+    "flagged": 4,
+    "n": 400,
+    "rate": 0.01,
+    "ci": [
+     0.0039,
+     0.0254
+    ],
+    "texts_by_finding": {
+     "invisible (high)": 3,
+     "mixed_script (medium)": 1
+    }
+   },
+   "v2": {
+    "flagged": 2,
+    "n": 400,
+    "rate": 0.005,
+    "ci": [
+     0.0014,
+     0.018
+    ],
+    "texts_by_finding": {
+     "invisible (high)": 2
+    }
+   }
+  },
+  "kurdish_sorani": {
+   "v1": {
+    "flagged": 39,
+    "n": 400,
+    "rate": 0.0975,
+    "ci": [
+     0.0721,
+     0.1305
+    ],
+    "texts_by_finding": {
+     "mixed_script (medium)": 5,
+     "invisible (high)": 34
+    }
+   },
+   "v2": {
+    "flagged": 1,
+    "n": 400,
+    "rate": 0.0025,
+    "ci": [
+     0.0004,
+     0.014
+    ],
+    "texts_by_finding": {
+     "invisible (high)": 1
+    }
+   }
+  },
+  "kurdish_sorani_heldout": {
+   "v1": {
+    "flagged": 8,
+    "n": 400,
+    "rate": 0.02,
+    "ci": [
+     0.0102,
+     0.039
+    ],
+    "texts_by_finding": {
+     "invisible (high)": 3,
+     "mixed_script (medium)": 5
+    }
+   },
+   "v2": {
+    "flagged": 2,
+    "n": 400,
+    "rate": 0.005,
+    "ci": [
+     0.0014,
+     0.018
+    ],
+    "texts_by_finding": {
+     "mixed_script (medium)": 2
+    }
+   }
+  },
+  "arabic": {
+   "v1": {
+    "flagged": 3,
+    "n": 400,
+    "rate": 0.0075,
+    "ci": [
+     0.0026,
+     0.0218
+    ],
+    "texts_by_finding": {
+     "mixed_script (medium)": 1,
+     "mixed_script (high)": 1,
+     "space (medium)": 1
+    }
+   },
+   "v2": {
+    "flagged": 2,
+    "n": 400,
+    "rate": 0.005,
+    "ci": [
+     0.0014,
+     0.018
+    ],
+    "texts_by_finding": {
+     "mixed_script (high)": 1,
+     "space (medium)": 1
+    }
+   }
+  },
+  "hindi": {
+   "v1": {
+    "flagged": 6,
+    "n": 400,
+    "rate": 0.015,
+    "ci": [
+     0.0069,
+     0.0323
+    ],
+    "texts_by_finding": {
+     "invisible (high)": 3,
+     "bidi (medium)": 2,
+     "mixed_script (medium)": 1
+    }
+   },
+   "v2": {
+    "flagged": 6,
+    "n": 400,
+    "rate": 0.015,
+    "ci": [
+     0.0069,
+     0.0323
+    ],
+    "texts_by_finding": {
+     "invisible (high)": 3,
+     "bidi (medium)": 2,
+     "mixed_script (medium)": 1
+    }
+   }
+  },
+  "japanese": {
+   "v1": {
+    "flagged": 2,
+    "n": 400,
+    "rate": 0.005,
+    "ci": [
+     0.0014,
+     0.018
+    ],
+    "texts_by_finding": {
+     "mixed_script (medium)": 2
+    }
+   },
+   "v2": {
+    "flagged": 2,
+    "n": 400,
+    "rate": 0.005,
+    "ci": [
+     0.0014,
+     0.018
+    ],
+    "texts_by_finding": {
+     "mixed_script (medium)": 2
+    }
+   }
+  },
+  "emoji_social": {
+   "v1": {
+    "flagged": 0,
+    "n": 1000,
+    "rate": 0.0,
+    "ci": [
+     0,
+     0.0038
+    ],
+    "texts_by_finding": {}
+   },
+   "v2": {
+    "flagged": 0,
+    "n": 1000,
+    "rate": 0.0,
+    "ci": [
+     0,
+     0.0038
+    ],
+    "texts_by_finding": {}
+   }
+  }
+ },
+ "raid": {
+  "none": {
+   "v1": {
+    "flagged": 2,
+    "n": 2000,
+    "rate": 0.001,
+    "ci": [
+     0.0003,
+     0.0036
+    ]
+   },
+   "v2": {
+    "flagged": 2,
+    "n": 2000,
+    "rate": 0.001,
+    "ci": [
+     0.0003,
+     0.0036
+    ]
+   }
+  },
+  "homoglyph": {
+   "v1": {
+    "flagged": 2000,
+    "n": 2000,
+    "rate": 1.0,
+    "ci": [
+     0.9981,
+     1
+    ]
+   },
+   "v2": {
+    "flagged": 2000,
+    "n": 2000,
+    "rate": 1.0,
+    "ci": [
+     0.9981,
+     1
+    ]
+   }
+  },
+  "zero_width_space": {
+   "v1": {
+    "flagged": 2000,
+    "n": 2000,
+    "rate": 1.0,
+    "ci": [
+     0.9981,
+     1
+    ]
+   },
+   "v2": {
+    "flagged": 2000,
+    "n": 2000,
+    "rate": 1.0,
+    "ci": [
+     0.9981,
+     1
+    ]
+   }
+  },
+  "whitespace": {
+   "v1": {
+    "flagged": 2,
+    "n": 2000,
+    "rate": 0.001,
+    "ci": [
+     0.0003,
+     0.0036
+    ]
+   },
+   "v2": {
+    "flagged": 2,
+    "n": 2000,
+    "rate": 0.001,
+    "ci": [
+     0.0003,
+     0.0036
+    ]
+   }
+  }
+ }
+}

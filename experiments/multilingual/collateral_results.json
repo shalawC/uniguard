@@ -1,0 +1,1337 @@
+{
+  "arabic": {
+    "texts": 400,
+    "characters": 144144,
+    "texts_containing": {
+      "no-break space": 9
+    },
+    "scanner": {
+      "flagged": 3,
+      "flag_rate": 0.0075,
+      "finding_kinds": {
+        "mixed_script (medium)": 6,
+        "mixed_script (high)": 1,
+        "space (medium)": 1
+      },
+      "accepted_by_context_rules": {},
+      "examples": [
+        {
+          "kind": "mixed_script",
+          "severity": "medium",
+          "detail": "LATIN CAPITAL LETTER S in a Arabic word",
+          "around": "U+064A U+0020 U+0635 U+062F U+0631 U+0629 U+0053 U+0070 U+0069 U+0064 U+0065 U+0072 U+002D"
+        },
+        {
+          "kind": "mixed_script",
+          "severity": "high",
+          "detail": "LATIN CAPITAL LETTER E imitating Arabic '\u0395'",
+          "around": "U+0646 U+0627 U+0646 U+064A U+0629 U+003A U+0045 U+03BA U+03BA U+03BB U+03B7 U+03C3 U+03AF"
+        },
+        {
+          "kind": "space",
+          "severity": "medium",
+          "detail": "HAIR SPACE",
+          "around": "U+0646 U+062F U+0627 U+002E U+0020 U+0020 U+200A U+0020 U+0644 U+0645 U+0020 U+062A U+0643"
+        }
+      ]
+    },
+    "policies": {
+      "minimal": {
+        "changed": 1,
+        "change_rate": 0.0025,
+        "encoding_only": 0,
+        "changed_meaningfully": 1,
+        "changes_by_rule": {
+          "space": 1
+        },
+        "kept": {
+          "no-break space": 30
+        },
+        "removed_or_replaced": {},
+        "examples": [
+          {
+            "rule": "space",
+            "original": "U+200A",
+            "replacement": "U+0020"
+          }
+        ]
+      },
+      "standard": {
+        "changed": 2,
+        "change_rate": 0.005,
+        "encoding_only": 0,
+        "changed_meaningfully": 2,
+        "changes_by_rule": {
+          "fold:mixed_script": 1,
+          "space": 1
+        },
+        "kept": {
+          "no-break space": 30
+        },
+        "removed_or_replaced": {},
+        "examples": [
+          {
+            "rule": "fold:mixed_script",
+            "original": "U+0045",
+            "replacement": "U+0395"
+          },
+          {
+            "rule": "space",
+            "original": "U+200A",
+            "replacement": "U+0020"
+          }
+        ]
+      },
+      "aggressive": {
+        "changed": 19,
+        "change_rate": 0.0475,
+        "encoding_only": 0,
+        "changed_meaningfully": 19,
+        "changes_by_rule": {
+          "normalize:NFKC": 7,
+          "fold:same_script": 1,
+          "space": 31,
+          "fold:mixed_script": 1
+        },
+        "kept": {
+          "no-break space": 0
+        },
+        "removed_or_replaced": {
+          "no-break space": 30
+        },
+        "examples": [
+          {
+            "rule": "normalize:NFKC",
+            "original": "U+00B2",
+            "replacement": "U+0032"
+          },
+          {
+            "rule": "fold:same_script",
+            "original": "U+0131",
+            "replacement": "U+0069"
+          },
+          {
+            "rule": "normalize:NFKC",
+            "original": "U+00B2",
+            "replacement": "U+0032"
+          },
+          {
+            "rule": "space",
+            "original": "U+00A0",
+            "replacement": "U+0020"
+          },
+          {
+            "rule": "normalize:NFKC",
+            "original": "U+215E",
+            "replacement": "U+0037 U+2044 U+0038"
+          },
+          {
+            "rule": "space",
+            "original": "U+00A0",
+            "replacement": "U+0020"
+          },
+          {
+            "rule": "space",
+            "original": "U+00A0",
+            "replacement": "U+0020"
+          },
+          {
+            "rule": "space",
+            "original": "U+00A0",
+            "replacement": "U+0020"
+          }
+        ]
+      }
+    }
+  },
+  "emoji_social": {
+    "texts": 1000,
+    "characters": 67580,
+    "texts_containing": {
+      "variation selector": 86,
+      "ZWJ": 44,
+      "any format character (Cf)": 44
+    },
+    "scanner": {
+      "flagged": 0,
+      "flag_rate": 0.0,
+      "finding_kinds": {},
+      "accepted_by_context_rules": {
+        "variation_selector": 116,
+        "invisible": 64
+      },
+      "examples": []
+    },
+    "policies": {
+      "minimal": {
+        "changed": 0,
+        "change_rate": 0.0,
+        "encoding_only": 0,
+        "changed_meaningfully": 0,
+        "changes_by_rule": {},
+        "kept": {
+          "ZWJ": 64,
+          "variation selector": 116
+        },
+        "removed_or_replaced": {},
+        "examples": []
+      },
+      "standard": {
+        "changed": 0,
+        "change_rate": 0.0,
+        "encoding_only": 0,
+        "changed_meaningfully": 0,
+        "changes_by_rule": {},
+        "kept": {
+          "ZWJ": 64,
+          "variation selector": 116
+        },
+        "removed_or_replaced": {},
+        "examples": []
+      },
+      "aggressive": {
+        "changed": 123,
+        "change_rate": 0.123,
+        "encoding_only": 0,
+        "changed_meaningfully": 123,
+        "changes_by_rule": {
+          "normalize:NFKC": 59,
+          "strip:variation_selector": 116,
+          "strip:invisible": 64
+        },
+        "kept": {
+          "ZWJ": 0,
+          "variation selector": 0
+        },
+        "removed_or_replaced": {
+          "ZWJ": 64,
+          "variation selector": 116
+        },
+        "examples": [
+          {
+            "rule": "normalize:NFKC",
+            "original": "U+2026",
+            "replacement": "U+002E U+002E U+002E"
+          },
+          {
+            "rule": "strip:variation_selector",
+            "original": "U+FE0F",
+            "replacement": "(removed)"
+          },
+          {
+            "rule": "strip:invisible",
+            "original": "U+200D",
+            "replacement": "(removed)"
+          },
+          {
+            "rule": "strip:variation_selector",
+            "original": "U+FE0F",
+            "replacement": "(removed)"
+          },
+          {
+            "rule": "strip:variation_selector",
+            "original": "U+FE0F",
+            "replacement": "(removed)"
+          },
+          {
+            "rule": "strip:invisible",
+            "original": "U+200D",
+            "replacement": "(removed)"
+          },
+          {
+            "rule": "strip:variation_selector",
+            "original": "U+FE0F",
+            "replacement": "(removed)"
+          },
+          {
+            "rule": "strip:variation_selector",
+            "original": "U+FE0F",
+            "replacement": "(removed)"
+          }
+        ]
+      }
+    }
+  },
+  "hindi": {
+    "texts": 400,
+    "characters": 180849,
+    "texts_containing": {
+      "ZWJ": 11,
+      "any format character (Cf)": 18,
+      "no-break space": 28,
+      "ZWNJ": 3,
+      "bidi mark": 2,
+      "soft hyphen": 2
+    },
+    "scanner": {
+      "flagged": 6,
+      "flag_rate": 0.015,
+      "finding_kinds": {
+        "invisible (high)": 6,
+        "bidi (medium)": 2,
+        "mixed_script (medium)": 1
+      },
+      "accepted_by_context_rules": {
+        "invisible": 48
+      },
+      "examples": [
+        {
+          "kind": "invisible",
+          "severity": "high",
+          "detail": "ZERO WIDTH NON-JOINER",
+          "around": "U+0020 U+092A U+0943 U+0925 U+0915 U+094D U+200C U+002D U+092A U+0943 U+0925 U+0915 U+094D"
+        },
+        {
+          "kind": "bidi",
+          "severity": "medium",
+          "detail": "RIGHT-TO-LEFT MARK",
+          "around": "U+002D U+004D U+0061 U+006C U+0069 U+006B U+200F U+0020 U+006F U+0072 U+0020 U+0027 U+0027"
+        },
+        {
+          "kind": "bidi",
+          "severity": "medium",
+          "detail": "",
+          "around": "U+0930 U+092C U+0940 U+003A U+0020 U+002C U+200F U+200E U+0029 U+0020 U+0915 U+092D U+0940"
+        },
+        {
+          "kind": "mixed_script",
+          "severity": "medium",
+          "detail": "LATIN SMALL LETTER M in a Devanagari word",
+          "around": "U+094D U+092A U+0926 U+0020 U+0928 U+090F U+006D U+0020 U+0935 U+094D U+092F U+093E U+092A"
+        },
+        {
+          "kind": "invisible",
+          "severity": "high",
+          "detail": "ZERO WIDTH NON-JOINER",
+          "around": "U+0939 U+094B U+0020 U+0938 U+0928 U+094D U+200C U+0020 U+0031 U+0039 U+0033 U+0034 U+0020"
+        },
+        {
+          "kind": "invisible",
+          "severity": "high",
+          "detail": "ZERO WIDTH NON-JOINER",
+          "around": "U+094D U+092E U+0020 U+0938 U+0928 U+094D U+200C U+0020 U+0031 U+0037 U+0039 U+0039 U+0020"
+        }
+      ]
+    },
+    "policies": {
+      "minimal": {
+        "changed": 7,
+        "change_rate": 0.0175,
+        "encoding_only": 0,
+        "changed_meaningfully": 7,
+        "changes_by_rule": {
+          "strip:invisible": 8,
+          "strip:bidi": 3
+        },
+        "kept": {
+          "ZWNJ": 0,
+          "ZWJ": 48,
+          "bidi mark": 0,
+          "no-break space": 157,
+          "soft hyphen": 0
+        },
+        "removed_or_replaced": {
+          "ZWNJ": 6,
+          "bidi mark": 3,
+          "soft hyphen": 2
+        },
+        "examples": [
+          {
+            "rule": "strip:invisible",
+            "original": "U+200C",
+            "replacement": "(removed)"
+          },
+          {
+            "rule": "strip:invisible",
+            "original": "U+200C",
+            "replacement": "(removed)"
+          },
+          {
+            "rule": "strip:bidi",
+            "original": "U+200F",
+            "replacement": "(removed)"
+          },
+          {
+            "rule": "strip:bidi",
+            "original": "U+200F",
+            "replacement": "(removed)"
+          },
+          {
+            "rule": "strip:bidi",
+            "original": "U+200E",
+            "replacement": "(removed)"
+          },
+          {
+            "rule": "strip:invisible",
+            "original": "U+00AD",
+            "replacement": "(removed)"
+          },
+          {
+            "rule": "strip:invisible",
+            "original": "U+200C",
+            "replacement": "(removed)"
+          },
+          {
+            "rule": "strip:invisible",
+            "original": "U+200C",
+            "replacement": "(removed)"
+          }
+        ]
+      },
+      "standard": {
+        "changed": 7,
+        "change_rate": 0.0175,
+        "encoding_only": 0,
+        "changed_meaningfully": 7,
+        "changes_by_rule": {
+          "strip:invisible": 8,
+          "strip:bidi": 3
+        },
+        "kept": {
+          "ZWNJ": 0,
+          "ZWJ": 48,
+          "bidi mark": 0,
+          "no-break space": 157,
+          "soft hyphen": 0
+        },
+        "removed_or_replaced": {
+          "ZWNJ": 6,
+          "bidi mark": 3,
+          "soft hyphen": 2
+        },
+        "examples": [
+          {
+            "rule": "strip:invisible",
+            "original": "U+200C",
+            "replacement": "(removed)"
+          },
+          {
+            "rule": "strip:invisible",
+            "original": "U+200C",
+            "replacement": "(removed)"
+          },
+          {
+            "rule": "strip:bidi",
+            "original": "U+200F",
+            "replacement": "(removed)"
+          },
+          {
+            "rule": "strip:bidi",
+            "original": "U+200F",
+            "replacement": "(removed)"
+          },
+          {
+            "rule": "strip:bidi",
+            "original": "U+200E",
+            "replacement": "(removed)"
+          },
+          {
+            "rule": "strip:invisible",
+            "original": "U+00AD",
+            "replacement": "(removed)"
+          },
+          {
+            "rule": "strip:invisible",
+            "original": "U+200C",
+            "replacement": "(removed)"
+          },
+          {
+            "rule": "strip:invisible",
+            "original": "U+200C",
+            "replacement": "(removed)"
+          }
+        ]
+      },
+      "aggressive": {
+        "changed": 46,
+        "change_rate": 0.115,
+        "encoding_only": 0,
+        "changed_meaningfully": 46,
+        "changes_by_rule": {
+          "strip:invisible": 56,
+          "space": 157,
+          "strip:bidi": 3
+        },
+        "kept": {
+          "ZWNJ": 0,
+          "ZWJ": 0,
+          "bidi mark": 0,
+          "no-break space": 0,
+          "soft hyphen": 0
+        },
+        "removed_or_replaced": {
+          "ZWNJ": 6,
+          "ZWJ": 48,
+          "bidi mark": 3,
+          "no-break space": 157,
+          "soft hyphen": 2
+        },
+        "examples": [
+          {
+            "rule": "strip:invisible",
+            "original": "U+200D",
+            "replacement": "(removed)"
+          },
+          {
+            "rule": "strip:invisible",
+            "original": "U+200D",
+            "replacement": "(removed)"
+          },
+          {
+            "rule": "strip:invisible",
+            "original": "U+200D",
+            "replacement": "(removed)"
+          },
+          {
+            "rule": "strip:invisible",
+            "original": "U+200D",
+            "replacement": "(removed)"
+          },
+          {
+            "rule": "strip:invisible",
+            "original": "U+200D",
+            "replacement": "(removed)"
+          },
+          {
+            "rule": "strip:invisible",
+            "original": "U+200D",
+            "replacement": "(removed)"
+          },
+          {
+            "rule": "strip:invisible",
+            "original": "U+200D",
+            "replacement": "(removed)"
+          },
+          {
+            "rule": "space",
+            "original": "U+00A0",
+            "replacement": "U+0020"
+          }
+        ]
+      }
+    }
+  },
+  "japanese": {
+    "texts": 400,
+    "characters": 116554,
+    "texts_containing": {},
+    "scanner": {
+      "flagged": 2,
+      "flag_rate": 0.005,
+      "finding_kinds": {
+        "mixed_script (medium)": 29
+      },
+      "accepted_by_context_rules": {
+        "space": 3
+      },
+      "examples": [
+        {
+          "kind": "mixed_script",
+          "severity": "medium",
+          "detail": "HIRAGANA LETTER DE in a Han word",
+          "around": "U+3068 U+3057 U+3066 U+3001 U+8D64 U+8272 U+3067 U+5358 U+659C U+6676 U+7CFB U+306E U+03B1"
+        },
+        {
+          "kind": "mixed_script",
+          "severity": "medium",
+          "detail": "MICRO SIGN in a Latin word",
+          "around": "U+0020 U+0028 U+0032 U+0030 U+0029 U+0020 U+00B5 U+0067 U+3001 U+63A8 U+5968 U+91CF U+304C"
+        }
+      ]
+    },
+    "policies": {
+      "minimal": {
+        "changed": 0,
+        "change_rate": 0.0,
+        "encoding_only": 0,
+        "changed_meaningfully": 0,
+        "changes_by_rule": {},
+        "kept": {},
+        "removed_or_replaced": {},
+        "examples": []
+      },
+      "standard": {
+        "changed": 0,
+        "change_rate": 0.0,
+        "encoding_only": 0,
+        "changed_meaningfully": 0,
+        "changes_by_rule": {},
+        "kept": {},
+        "removed_or_replaced": {},
+        "examples": []
+      },
+      "aggressive": {
+        "changed": 234,
+        "change_rate": 0.585,
+        "encoding_only": 0,
+        "changed_meaningfully": 234,
+        "changes_by_rule": {
+          "normalize:NFKC": 708,
+          "space": 3
+        },
+        "kept": {},
+        "removed_or_replaced": {},
+        "examples": [
+          {
+            "rule": "normalize:NFKC",
+            "original": "U+FF08 U+80FD U+683C U+FF09",
+            "replacement": "U+0028 U+80FD U+683C U+0029"
+          },
+          {
+            "rule": "normalize:NFKC",
+            "original": "U+FF08 U+7D76 U+5BFE U+683C U+FF09",
+            "replacement": "U+0028 U+7D76 U+5BFE U+683C U+0029"
+          },
+          {
+            "rule": "normalize:NFKC",
+            "original": "U+2026",
+            "replacement": "U+002E U+002E U+002E"
+          },
+          {
+            "rule": "normalize:NFKC",
+            "original": "U+FF08 U+300E U+3059 U+30FB U+307E U+305F U+3093 U+300F U+3067 U+4E2D U+8C37 U+306E ...",
+            "replacement": "U+0028 U+300E U+3059 U+30FB U+307E U+305F U+3093 U+300F U+3067 U+4E2D U+8C37 U+306E ..."
+          },
+          {
+            "rule": "normalize:NFKC",
+            "original": "U+FF08",
+            "replacement": "U+0028"
+          },
+          {
+            "rule": "normalize:NFKC",
+            "original": "U+FF09",
+            "replacement": "U+0029"
+          },
+          {
+            "rule": "normalize:NFKC",
+            "original": "U+FF08",
+            "replacement": "U+0028"
+          },
+          {
+            "rule": "normalize:NFKC",
+            "original": "U+FF09",
+            "replacement": "U+0029"
+          }
+        ]
+      }
+    }
+  },
+  "kurdish_sorani": {
+    "texts": 400,
+    "characters": 169462,
+    "texts_containing": {
+      "ZWNJ": 38,
+      "any format character (Cf)": 38,
+      "no-break space": 3
+    },
+    "scanner": {
+      "flagged": 39,
+      "flag_rate": 0.0975,
+      "finding_kinds": {
+        "mixed_script (medium)": 44,
+        "invisible (high)": 66
+      },
+      "accepted_by_context_rules": {
+        "invisible": 28
+      },
+      "examples": [
+        {
+          "kind": "mixed_script",
+          "severity": "medium",
+          "detail": "LATIN CAPITAL LETTER T in a Arabic word",
+          "around": "U+0052 U+006D U+0075 U+006C U+0061 U+0020 U+0054 U+0052 U+0041 U+004E U+0073 U+006C U+0061"
+        },
+        {
+          "kind": "invisible",
+          "severity": "high",
+          "detail": "ZERO WIDTH NON-JOINER",
+          "around": "U+06CC U+0020 U+06A9 U+06C6 U+0646 U+06CC U+200C U+0020 U+0633 U+0644 U+06CE U+0645 U+0627"
+        },
+        {
+          "kind": "invisible",
+          "severity": "high",
+          "detail": "ZERO WIDTH NON-JOINER",
+          "around": "U+0020 U+0642 U+0627 U+0633 U+0645 U+0020 U+200C U+0626 U+0627 U+0628 U+0627 U+062F U+06CC"
+        },
+        {
+          "kind": "invisible",
+          "severity": "high",
+          "detail": "ZERO WIDTH NON-JOINER",
+          "around": "U+0631 U+0020 U+062E U+06C6 U+0634 U+06D5 U+200C U+002E U+0020 U+06AF U+0648 U+06B5 U+06D5"
+        },
+        {
+          "kind": "invisible",
+          "severity": "high",
+          "detail": "ZERO WIDTH NON-JOINER",
+          "around": "U+0020 U+0662 U+066C U+0665 U+0667 U+0664 U+200C U+06D5 U+0645 U+060C U+0020 U+0628 U+06D5"
+        },
+        {
+          "kind": "invisible",
+          "severity": "high",
+          "detail": "ZERO WIDTH NON-JOINER",
+          "around": "U+0020 U+0662 U+066C U+0665 U+0669 U+0667 U+200C U+06D5 U+0645 U+060C U+0020 U+0628 U+06D5"
+        },
+        {
+          "kind": "mixed_script",
+          "severity": "medium",
+          "detail": "LATIN CAPITAL LETTER H in a Arabic word",
+          "around": "U+0626 U+06D5 U+0648 U+0020 U+0644 U+06D5 U+0048 U+0075 U+006D U+0062 U+006F U+006C U+0064"
+        },
+        {
+          "kind": "invisible",
+          "severity": "high",
+          "detail": "ZERO WIDTH NON-JOINER",
+          "around": "U+0020 U+0662 U+066C U+0666 U+0663 U+0660 U+200C U+06D5 U+0645 U+060C U+0020 U+0628 U+06D5"
+        }
+      ]
+    },
+    "policies": {
+      "minimal": {
+        "changed": 34,
+        "change_rate": 0.085,
+        "encoding_only": 0,
+        "changed_meaningfully": 34,
+        "changes_by_rule": {
+          "strip:invisible": 67
+        },
+        "kept": {
+          "ZWNJ": 28,
+          "no-break space": 8
+        },
+        "removed_or_replaced": {
+          "ZWNJ": 67
+        },
+        "examples": [
+          {
+            "rule": "strip:invisible",
+            "original": "U+200C",
+            "replacement": "(removed)"
+          },
+          {
+            "rule": "strip:invisible",
+            "original": "U+200C",
+            "replacement": "(removed)"
+          },
+          {
+            "rule": "strip:invisible",
+            "original": "U+200C",
+            "replacement": "(removed)"
+          },
+          {
+            "rule": "strip:invisible",
+            "original": "U+200C",
+            "replacement": "(removed)"
+          },
+          {
+            "rule": "strip:invisible",
+            "original": "U+200C",
+            "replacement": "(removed)"
+          },
+          {
+            "rule": "strip:invisible",
+            "original": "U+200C",
+            "replacement": "(removed)"
+          },
+          {
+            "rule": "strip:invisible",
+            "original": "U+200C",
+            "replacement": "(removed)"
+          },
+          {
+            "rule": "strip:invisible",
+            "original": "U+200C",
+            "replacement": "(removed)"
+          }
+        ]
+      },
+      "standard": {
+        "changed": 34,
+        "change_rate": 0.085,
+        "encoding_only": 0,
+        "changed_meaningfully": 34,
+        "changes_by_rule": {
+          "strip:invisible": 67
+        },
+        "kept": {
+          "ZWNJ": 28,
+          "no-break space": 8
+        },
+        "removed_or_replaced": {
+          "ZWNJ": 67
+        },
+        "examples": [
+          {
+            "rule": "strip:invisible",
+            "original": "U+200C",
+            "replacement": "(removed)"
+          },
+          {
+            "rule": "strip:invisible",
+            "original": "U+200C",
+            "replacement": "(removed)"
+          },
+          {
+            "rule": "strip:invisible",
+            "original": "U+200C",
+            "replacement": "(removed)"
+          },
+          {
+            "rule": "strip:invisible",
+            "original": "U+200C",
+            "replacement": "(removed)"
+          },
+          {
+            "rule": "strip:invisible",
+            "original": "U+200C",
+            "replacement": "(removed)"
+          },
+          {
+            "rule": "strip:invisible",
+            "original": "U+200C",
+            "replacement": "(removed)"
+          },
+          {
+            "rule": "strip:invisible",
+            "original": "U+200C",
+            "replacement": "(removed)"
+          },
+          {
+            "rule": "strip:invisible",
+            "original": "U+200C",
+            "replacement": "(removed)"
+          }
+        ]
+      },
+      "aggressive": {
+        "changed": 41,
+        "change_rate": 0.1025,
+        "encoding_only": 0,
+        "changed_meaningfully": 41,
+        "changes_by_rule": {
+          "strip:invisible": 95,
+          "space": 8
+        },
+        "kept": {
+          "ZWNJ": 0,
+          "no-break space": 0
+        },
+        "removed_or_replaced": {
+          "ZWNJ": 95,
+          "no-break space": 8
+        },
+        "examples": [
+          {
+            "rule": "strip:invisible",
+            "original": "U+200C",
+            "replacement": "(removed)"
+          },
+          {
+            "rule": "strip:invisible",
+            "original": "U+200C",
+            "replacement": "(removed)"
+          },
+          {
+            "rule": "strip:invisible",
+            "original": "U+200C",
+            "replacement": "(removed)"
+          },
+          {
+            "rule": "strip:invisible",
+            "original": "U+200C",
+            "replacement": "(removed)"
+          },
+          {
+            "rule": "strip:invisible",
+            "original": "U+200C",
+            "replacement": "(removed)"
+          },
+          {
+            "rule": "strip:invisible",
+            "original": "U+200C",
+            "replacement": "(removed)"
+          },
+          {
+            "rule": "strip:invisible",
+            "original": "U+200C",
+            "replacement": "(removed)"
+          },
+          {
+            "rule": "strip:invisible",
+            "original": "U+200C",
+            "replacement": "(removed)"
+          }
+        ]
+      }
+    }
+  },
+  "kurdish_sorani_heldout": {
+    "texts": 400,
+    "characters": 191543,
+    "texts_containing": {
+      "no-break space": 6,
+      "ZWNJ": 3,
+      "any format character (Cf)": 4,
+      "bidi mark": 1
+    },
+    "scanner": {
+      "flagged": 8,
+      "flag_rate": 0.02,
+      "finding_kinds": {
+        "invisible (high)": 33,
+        "mixed_script (medium)": 24
+      },
+      "accepted_by_context_rules": {
+        "invisible": 74,
+        "bidi": 9
+      },
+      "examples": [
+        {
+          "kind": "invisible",
+          "severity": "high",
+          "detail": "ZERO WIDTH NON-JOINER",
+          "around": "U+0631 U+0627 U+0648 U+0020 U+0628 U+0647 U+200C U+0020 U+0028 U+062A U+06CC U+0648 U+0628"
+        },
+        {
+          "kind": "mixed_script",
+          "severity": "medium",
+          "detail": "GREEK SMALL LETTER PI in a Arabic word",
+          "around": "U+0646 U+0627 U+0646 U+06CC U+06CC U+0020 U+03C0 U+06CC U+0020 U+0628 U+06C6 U+0020 U+0628"
+        },
+        {
+          "kind": "mixed_script",
+          "severity": "medium",
+          "detail": "LATIN CAPITAL LETTER W in a Arabic word",
+          "around": "U+06CC U+06BE U+0627 U+0646 U+06CC U+0020 U+0057 U+0057 U+0045 U+06CC U+0020 U+0628 U+0631"
+        },
+        {
+          "kind": "mixed_script",
+          "severity": "medium",
+          "detail": "CJK UNIFIED IDEOGRAPH-682A in a Arabic word",
+          "around": "U+0698 U+0627 U+067E U+06C6 U+0646 U+06CC U+682A U+5F0F U+4F1A U+793E U+30C8 U+30EA U+30AC"
+        },
+        {
+          "kind": "invisible",
+          "severity": "high",
+          "detail": "ZERO WIDTH NON-JOINER",
+          "around": "U+062F U+0646 U+0647 U+200C U+0648 U+0647 U+200C U+003A U+0020 U+06CC U+0647 U+200C U+06A9"
+        },
+        {
+          "kind": "invisible",
+          "severity": "high",
+          "detail": "ZERO WIDTH NON-JOINER",
+          "around": "U+06A9 U+0627 U+0646 U+0020 U+0644 U+0647 U+200C U+0020 U+062C U+0644 U+0648 U+0020 U+0628"
+        },
+        {
+          "kind": "mixed_script",
+          "severity": "medium",
+          "detail": "LATIN CAPITAL LETTER N in a Arabic word",
+          "around": "U+0628 U+0695 U+06A9 U+06CE U+06CC U+0020 U+004E U+0065 U+0078 U+0074 U+0055 U+0070 U+06CC"
+        },
+        {
+          "kind": "mixed_script",
+          "severity": "medium",
+          "detail": "LATIN CAPITAL LETTER R in a Arabic word",
+          "around": "U+0078 U+0020 U+0028 U+0028 U+0078 U+002D U+0052 U+0061 U+0079 U+0648 U+0020 U+06A9 U+0627"
+        }
+      ]
+    },
+    "policies": {
+      "minimal": {
+        "changed": 3,
+        "change_rate": 0.0075,
+        "encoding_only": 0,
+        "changed_meaningfully": 3,
+        "changes_by_rule": {
+          "strip:invisible": 33
+        },
+        "kept": {
+          "ZWNJ": 74,
+          "bidi mark": 9,
+          "no-break space": 17
+        },
+        "removed_or_replaced": {
+          "ZWNJ": 33
+        },
+        "examples": [
+          {
+            "rule": "strip:invisible",
+            "original": "U+200C",
+            "replacement": "(removed)"
+          },
+          {
+            "rule": "strip:invisible",
+            "original": "U+200C",
+            "replacement": "(removed)"
+          },
+          {
+            "rule": "strip:invisible",
+            "original": "U+200C",
+            "replacement": "(removed)"
+          },
+          {
+            "rule": "strip:invisible",
+            "original": "U+200C",
+            "replacement": "(removed)"
+          },
+          {
+            "rule": "strip:invisible",
+            "original": "U+200C",
+            "replacement": "(removed)"
+          },
+          {
+            "rule": "strip:invisible",
+            "original": "U+200C",
+            "replacement": "(removed)"
+          },
+          {
+            "rule": "strip:invisible",
+            "original": "U+200C",
+            "replacement": "(removed)"
+          },
+          {
+            "rule": "strip:invisible",
+            "original": "U+200C",
+            "replacement": "(removed)"
+          }
+        ]
+      },
+      "standard": {
+        "changed": 3,
+        "change_rate": 0.0075,
+        "encoding_only": 0,
+        "changed_meaningfully": 3,
+        "changes_by_rule": {
+          "strip:invisible": 33
+        },
+        "kept": {
+          "ZWNJ": 74,
+          "bidi mark": 9,
+          "no-break space": 17
+        },
+        "removed_or_replaced": {
+          "ZWNJ": 33
+        },
+        "examples": [
+          {
+            "rule": "strip:invisible",
+            "original": "U+200C",
+            "replacement": "(removed)"
+          },
+          {
+            "rule": "strip:invisible",
+            "original": "U+200C",
+            "replacement": "(removed)"
+          },
+          {
+            "rule": "strip:invisible",
+            "original": "U+200C",
+            "replacement": "(removed)"
+          },
+          {
+            "rule": "strip:invisible",
+            "original": "U+200C",
+            "replacement": "(removed)"
+          },
+          {
+            "rule": "strip:invisible",
+            "original": "U+200C",
+            "replacement": "(removed)"
+          },
+          {
+            "rule": "strip:invisible",
+            "original": "U+200C",
+            "replacement": "(removed)"
+          },
+          {
+            "rule": "strip:invisible",
+            "original": "U+200C",
+            "replacement": "(removed)"
+          },
+          {
+            "rule": "strip:invisible",
+            "original": "U+200C",
+            "replacement": "(removed)"
+          }
+        ]
+      },
+      "aggressive": {
+        "changed": 15,
+        "change_rate": 0.0375,
+        "encoding_only": 0,
+        "changed_meaningfully": 15,
+        "changes_by_rule": {
+          "fold:same_script": 1,
+          "normalize:NFKC": 7,
+          "space": 17,
+          "strip:invisible": 107,
+          "strip:bidi": 9
+        },
+        "kept": {
+          "ZWNJ": 0,
+          "bidi mark": 0,
+          "no-break space": 0
+        },
+        "removed_or_replaced": {
+          "ZWNJ": 107,
+          "bidi mark": 9,
+          "no-break space": 17
+        },
+        "examples": [
+          {
+            "rule": "fold:same_script",
+            "original": "U+0131",
+            "replacement": "U+0069"
+          },
+          {
+            "rule": "normalize:NFKC",
+            "original": "U+2033",
+            "replacement": "U+2032 U+2032"
+          },
+          {
+            "rule": "normalize:NFKC",
+            "original": "U+2033",
+            "replacement": "U+2032 U+2032"
+          },
+          {
+            "rule": "space",
+            "original": "U+00A0",
+            "replacement": "U+0020"
+          },
+          {
+            "rule": "space",
+            "original": "U+00A0",
+            "replacement": "U+0020"
+          },
+          {
+            "rule": "space",
+            "original": "U+00A0",
+            "replacement": "U+0020"
+          },
+          {
+            "rule": "space",
+            "original": "U+00A0",
+            "replacement": "U+0020"
+          },
+          {
+            "rule": "space",
+            "original": "U+00A0",
+            "replacement": "U+0020"
+          }
+        ]
+      }
+    }
+  },
+  "persian": {
+    "texts": 400,
+    "characters": 146453,
+    "texts_containing": {
+      "ZWNJ": 379,
+      "any format character (Cf)": 379,
+      "ZWJ": 1,
+      "no-break space": 3
+    },
+    "scanner": {
+      "flagged": 4,
+      "flag_rate": 0.01,
+      "finding_kinds": {
+        "invisible (high)": 6,
+        "mixed_script (medium)": 1
+      },
+      "accepted_by_context_rules": {
+        "invisible": 1948
+      },
+      "examples": [
+        {
+          "kind": "invisible",
+          "severity": "high",
+          "detail": "ZERO WIDTH JOINER",
+          "around": "U+0020 U+06F6 U+06F9 U+06F9 U+0020 U+0647 U+200D U+002E U+0642 U+0020 U+062F U+0631 U+0020"
+        },
+        {
+          "kind": "invisible",
+          "severity": "high",
+          "detail": "ZERO WIDTH NON-JOINER",
+          "around": "U+0020 U+0635 U+062D U+0627 U+0628 U+0647 U+200C U+0020 U+0641 U+0631 U+0635 U+062A U+0020"
+        },
+        {
+          "kind": "mixed_script",
+          "severity": "medium",
+          "detail": "LATIN CAPITAL LETTER B in a Arabic word",
+          "around": "U+0641 U+06CC U+0644 U+06A9 U+0646 U+0020 U+0042 U+0648 U+0020 U+06A9 U+0627 U+0645 U+0641"
+        },
+        {
+          "kind": "invisible",
+          "severity": "high",
+          "detail": "ZERO WIDTH NON-JOINER",
+          "around": "U+06CC U+0633 U+062A U+0627 U+0646 U+060C U+200C U+0020 U+06A9 U+0627 U+0628 U+0644 U+0020"
+        }
+      ]
+    },
+    "policies": {
+      "minimal": {
+        "changed": 3,
+        "change_rate": 0.0075,
+        "encoding_only": 0,
+        "changed_meaningfully": 3,
+        "changes_by_rule": {
+          "strip:invisible": 6
+        },
+        "kept": {
+          "ZWNJ": 1948,
+          "ZWJ": 0,
+          "no-break space": 3
+        },
+        "removed_or_replaced": {
+          "ZWNJ": 5,
+          "ZWJ": 1
+        },
+        "examples": [
+          {
+            "rule": "strip:invisible",
+            "original": "U+200D",
+            "replacement": "(removed)"
+          },
+          {
+            "rule": "strip:invisible",
+            "original": "U+200C",
+            "replacement": "(removed)"
+          },
+          {
+            "rule": "strip:invisible",
+            "original": "U+200C",
+            "replacement": "(removed)"
+          },
+          {
+            "rule": "strip:invisible",
+            "original": "U+200C",
+            "replacement": "(removed)"
+          },
+          {
+            "rule": "strip:invisible",
+            "original": "U+200C",
+            "replacement": "(removed)"
+          },
+          {
+            "rule": "strip:invisible",
+            "original": "U+200C",
+            "replacement": "(removed)"
+          }
+        ]
+      },
+      "standard": {
+        "changed": 3,
+        "change_rate": 0.0075,
+        "encoding_only": 0,
+        "changed_meaningfully": 3,
+        "changes_by_rule": {
+          "strip:invisible": 6
+        },
+        "kept": {
+          "ZWNJ": 1948,
+          "ZWJ": 0,
+          "no-break space": 3
+        },
+        "removed_or_replaced": {
+          "ZWNJ": 5,
+          "ZWJ": 1
+        },
+        "examples": [
+          {
+            "rule": "strip:invisible",
+            "original": "U+200D",
+            "replacement": "(removed)"
+          },
+          {
+            "rule": "strip:invisible",
+            "original": "U+200C",
+            "replacement": "(removed)"
+          },
+          {
+            "rule": "strip:invisible",
+            "original": "U+200C",
+            "replacement": "(removed)"
+          },
+          {
+            "rule": "strip:invisible",
+            "original": "U+200C",
+            "replacement": "(removed)"
+          },
+          {
+            "rule": "strip:invisible",
+            "original": "U+200C",
+            "replacement": "(removed)"
+          },
+          {
+            "rule": "strip:invisible",
+            "original": "U+200C",
+            "replacement": "(removed)"
+          }
+        ]
+      },
+      "aggressive": {
+        "changed": 380,
+        "change_rate": 0.95,
+        "encoding_only": 0,
+        "changed_meaningfully": 380,
+        "changes_by_rule": {
+          "strip:invisible": 1954,
+          "normalize:NFKC": 1,
+          "space": 3,
+          "fold:same_script": 1
+        },
+        "kept": {
+          "ZWNJ": 0,
+          "ZWJ": 0,
+          "no-break space": 0
+        },
+        "removed_or_replaced": {
+          "ZWNJ": 1953,
+          "ZWJ": 1,
+          "no-break space": 3
+        },
+        "examples": [
+          {
+            "rule": "strip:invisible",
+            "original": "U+200C",
+            "replacement": "(removed)"
+          },
+          {
+            "rule": "strip:invisible",
+            "original": "U+200C",
+            "replacement": "(removed)"
+          },
+          {
+            "rule": "strip:invisible",
+            "original": "U+200C",
+            "replacement": "(removed)"
+          },
+          {
+            "rule": "strip:invisible",
+            "original": "U+200C",
+            "replacement": "(removed)"
+          },
+          {
+            "rule": "strip:invisible",
+            "original": "U+200C",
+            "replacement": "(removed)"
+          },
+          {
+            "rule": "strip:invisible",
+            "original": "U+200C",
+            "replacement": "(removed)"
+          },
+          {
+            "rule": "strip:invisible",
+            "original": "U+200C",
+            "replacement": "(removed)"
+          },
+          {
+            "rule": "strip:invisible",
+            "original": "U+200C",
+            "replacement": "(removed)"
+          }
+        ]
+      }
+    }
+  }
+}

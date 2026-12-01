@@ -1,0 +1,10940 @@
+{
+ "n_eval_sources": 2000,
+ "n_calibration": 1002,
+ "detectors": {
+  "loglik": {
+   "thresholds": {
+    "raw": -2.679892675289439,
+    "minimal": -2.679892675289439,
+    "standard": -2.679892675289439,
+    "aggressive": -2.679892675289439
+   },
+   "conditions": {
+    "none|raw": {
+     "auroc": 0.8278,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.526,
+      "ci": [
+       0.495,
+       0.5568
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.018,
+      "ci": [
+       0.0114,
+       0.0283
+      ],
+      "n": 1000
+     },
+     "auroc_ci": [
+      0.809,
+      0.846
+     ]
+    },
+    "none|minimal": {
+     "auroc": 0.8278,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.526,
+      "ci": [
+       0.495,
+       0.5568
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.018,
+      "ci": [
+       0.0114,
+       0.0283
+      ],
+      "n": 1000
+     }
+    },
+    "none|standard": {
+     "auroc": 0.8278,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.526,
+      "ci": [
+       0.495,
+       0.5568
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.018,
+      "ci": [
+       0.0114,
+       0.0283
+      ],
+      "n": 1000
+     },
+     "auroc_ci": [
+      0.809,
+      0.846
+     ]
+    },
+    "none|aggressive": {
+     "auroc": 0.8278,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.526,
+      "ci": [
+       0.495,
+       0.5568
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.018,
+      "ci": [
+       0.0114,
+       0.0283
+      ],
+      "n": 1000
+     }
+    },
+    "homoglyph|raw": {
+     "auroc": 0.5922,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.074,
+      "ci": [
+       0.0594,
+       0.0919
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.01,
+      "ci": [
+       0.0054,
+       0.0183
+      ],
+      "n": 1000
+     },
+     "auroc_ci": [
+      0.5673,
+      0.6164
+     ],
+     "evasion": {
+      "rate": 0.8897,
+      "ci": [
+       0.8601,
+       0.9137
+      ],
+      "n": 526
+     }
+    },
+    "homoglyph|minimal": {
+     "auroc": 0.5922,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.074,
+      "ci": [
+       0.0594,
+       0.0919
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.01,
+      "ci": [
+       0.0054,
+       0.0183
+      ],
+      "n": 1000
+     },
+     "evasion": {
+      "rate": 0.8897,
+      "ci": [
+       0.8601,
+       0.9137
+      ],
+      "n": 526
+     }
+    },
+    "homoglyph|standard": {
+     "auroc": 0.8278,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.526,
+      "ci": [
+       0.495,
+       0.5568
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.018,
+      "ci": [
+       0.0114,
+       0.0283
+      ],
+      "n": 1000
+     },
+     "auroc_ci": [
+      0.809,
+      0.846
+     ],
+     "evasion": {
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.0073
+      ],
+      "n": 526
+     }
+    },
+    "homoglyph|aggressive": {
+     "auroc": 0.8278,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.526,
+      "ci": [
+       0.495,
+       0.5568
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.018,
+      "ci": [
+       0.0114,
+       0.0283
+      ],
+      "n": 1000
+     },
+     "evasion": {
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.0073
+      ],
+      "n": 526
+     }
+    },
+    "zero_width_space|raw": {
+     "auroc": 0.5467,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 1.0,
+      "ci": [
+       0.9962,
+       1.0
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 1.0,
+      "ci": [
+       0.9962,
+       1.0
+      ],
+      "n": 1000
+     },
+     "auroc_ci": [
+      0.5205,
+      0.5726
+     ],
+     "evasion": {
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.0073
+      ],
+      "n": 526
+     }
+    },
+    "zero_width_space|minimal": {
+     "auroc": 0.8278,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.526,
+      "ci": [
+       0.495,
+       0.5568
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.018,
+      "ci": [
+       0.0114,
+       0.0283
+      ],
+      "n": 1000
+     },
+     "evasion": {
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.0073
+      ],
+      "n": 526
+     }
+    },
+    "zero_width_space|standard": {
+     "auroc": 0.8278,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.526,
+      "ci": [
+       0.495,
+       0.5568
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.018,
+      "ci": [
+       0.0114,
+       0.0283
+      ],
+      "n": 1000
+     },
+     "auroc_ci": [
+      0.809,
+      0.846
+     ],
+     "evasion": {
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.0073
+      ],
+      "n": 526
+     }
+    },
+    "zero_width_space|aggressive": {
+     "auroc": 0.8278,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.526,
+      "ci": [
+       0.495,
+       0.5568
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.018,
+      "ci": [
+       0.0114,
+       0.0283
+      ],
+      "n": 1000
+     },
+     "evasion": {
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.0073
+      ],
+      "n": 526
+     }
+    },
+    "whitespace|raw": {
+     "auroc": 0.7964,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.147,
+      "ci": [
+       0.1264,
+       0.1703
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.0038
+      ],
+      "n": 1000
+     },
+     "auroc_ci": [
+      0.7767,
+      0.8158
+     ],
+     "evasion": {
+      "rate": 0.7205,
+      "ci": [
+       0.6807,
+       0.7572
+      ],
+      "n": 526
+     }
+    },
+    "whitespace|minimal": {
+     "auroc": 0.7964,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.147,
+      "ci": [
+       0.1264,
+       0.1703
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.0038
+      ],
+      "n": 1000
+     },
+     "evasion": {
+      "rate": 0.7205,
+      "ci": [
+       0.6807,
+       0.7572
+      ],
+      "n": 526
+     }
+    },
+    "whitespace|standard": {
+     "auroc": 0.7964,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.147,
+      "ci": [
+       0.1264,
+       0.1703
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.0038
+      ],
+      "n": 1000
+     },
+     "auroc_ci": [
+      0.7767,
+      0.8158
+     ],
+     "evasion": {
+      "rate": 0.7205,
+      "ci": [
+       0.6807,
+       0.7572
+      ],
+      "n": 526
+     }
+    },
+    "whitespace|aggressive": {
+     "auroc": 0.7964,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.147,
+      "ci": [
+       0.1264,
+       0.1703
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.0038
+      ],
+      "n": 1000
+     },
+     "evasion": {
+      "rate": 0.7205,
+      "ci": [
+       0.6807,
+       0.7572
+      ],
+      "n": 526
+     }
+    }
+   },
+   "threshold_in_sample_raw": -2.5939596485663845,
+   "display": "Log-likelihood (GPT-2)",
+   "truncation": {
+    "homoglyph": {
+     "auroc": 0.823,
+     "auroc_ci": [
+      0.8042,
+      0.8409
+     ],
+     "tpr": {
+      "rate": 0.336,
+      "ci": [
+       0.3074,
+       0.3659
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.01,
+      "ci": [
+       0.0054,
+       0.0183
+      ],
+      "n": 1000
+     },
+     "evasion": 0.3745,
+     "mean_text_scored": 0.4625
+    },
+    "zero_width_space": {
+     "auroc": 0.7973,
+     "auroc_ci": [
+      0.7789,
+      0.8167
+     ],
+     "tpr": {
+      "rate": 0.142,
+      "ci": [
+       0.1217,
+       0.165
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.003,
+      "ci": [
+       0.001,
+       0.0088
+      ],
+      "n": 1000
+     },
+     "evasion": 0.7357,
+     "mean_text_scored": 0.22
+    }
+   },
+   "by_domain": {
+    "abstracts": {
+     "none": {
+      "auroc": 0.8478,
+      "tpr": 0.3294,
+      "fpr": 0.003,
+      "n_machine": 340,
+      "n_human": 334
+     },
+     "homoglyph": {
+      "auroc": 0.6626,
+      "tpr": 0.1441,
+      "fpr": 0.0299,
+      "n_machine": 340,
+      "n_human": 334,
+      "evasion": 0.7054
+     },
+     "zero_width_space": {
+      "auroc": 0.6173,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "n_machine": 340,
+      "n_human": 334,
+      "evasion": 0.0
+     },
+     "whitespace": {
+      "auroc": 0.7938,
+      "tpr": 0.0706,
+      "fpr": 0.0,
+      "n_machine": 340,
+      "n_human": 334,
+      "evasion": 0.7857
+     }
+    },
+    "books": {
+     "none": {
+      "auroc": 0.8747,
+      "tpr": 0.5485,
+      "fpr": 0.006,
+      "n_machine": 330,
+      "n_human": 333
+     },
+     "homoglyph": {
+      "auroc": 0.5306,
+      "tpr": 0.0394,
+      "fpr": 0.0,
+      "n_machine": 330,
+      "n_human": 333,
+      "evasion": 0.9282
+     },
+     "zero_width_space": {
+      "auroc": 0.4613,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "n_machine": 330,
+      "n_human": 333,
+      "evasion": 0.0
+     },
+     "whitespace": {
+      "auroc": 0.8503,
+      "tpr": 0.1091,
+      "fpr": 0.0,
+      "n_machine": 330,
+      "n_human": 333,
+      "evasion": 0.8011
+     }
+    },
+    "news": {
+     "none": {
+      "auroc": 0.8624,
+      "tpr": 0.7061,
+      "fpr": 0.045,
+      "n_machine": 330,
+      "n_human": 333
+     },
+     "homoglyph": {
+      "auroc": 0.6356,
+      "tpr": 0.0364,
+      "fpr": 0.0,
+      "n_machine": 330,
+      "n_human": 333,
+      "evasion": 0.9485
+     },
+     "zero_width_space": {
+      "auroc": 0.5741,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "n_machine": 330,
+      "n_human": 333,
+      "evasion": 0.0
+     },
+     "whitespace": {
+      "auroc": 0.8416,
+      "tpr": 0.2636,
+      "fpr": 0.0,
+      "n_machine": 330,
+      "n_human": 333,
+      "evasion": 0.6266
+     }
+    }
+   },
+   "by_generator": {
+    "chatgpt": {
+     "none": {
+      "auroc": 0.9658,
+      "tpr": 0.6923,
+      "fpr": 0.018,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.6381,
+      "tpr": 0.0659,
+      "fpr": 0.01,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.9524
+     },
+     "zero_width_space": {
+      "auroc": 0.6122,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.0
+     },
+     "whitespace": {
+      "auroc": 0.943,
+      "tpr": 0.0879,
+      "fpr": 0.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.873
+     }
+    },
+    "cohere": {
+     "none": {
+      "auroc": 0.8307,
+      "tpr": 0.3736,
+      "fpr": 0.018,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.6648,
+      "tpr": 0.044,
+      "fpr": 0.01,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 1.0
+     },
+     "zero_width_space": {
+      "auroc": 0.5648,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.0
+     },
+     "whitespace": {
+      "auroc": 0.7998,
+      "tpr": 0.0,
+      "fpr": 0.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 1.0
+     }
+    },
+    "cohere-chat": {
+     "none": {
+      "auroc": 0.8538,
+      "tpr": 0.4505,
+      "fpr": 0.018,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.6555,
+      "tpr": 0.0549,
+      "fpr": 0.01,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.9268
+     },
+     "zero_width_space": {
+      "auroc": 0.5685,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.0
+     },
+     "whitespace": {
+      "auroc": 0.8209,
+      "tpr": 0.0659,
+      "fpr": 0.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.8537
+     }
+    },
+    "gpt2": {
+     "none": {
+      "auroc": 0.8714,
+      "tpr": 0.6044,
+      "fpr": 0.018,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.5976,
+      "tpr": 0.2088,
+      "fpr": 0.01,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.6545
+     },
+     "zero_width_space": {
+      "auroc": 0.6177,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.0
+     },
+     "whitespace": {
+      "auroc": 0.8466,
+      "tpr": 0.3516,
+      "fpr": 0.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.4182
+     }
+    },
+    "gpt3": {
+     "none": {
+      "auroc": 0.9332,
+      "tpr": 0.7582,
+      "fpr": 0.018,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.7391,
+      "tpr": 0.1099,
+      "fpr": 0.01,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.8841
+     },
+     "zero_width_space": {
+      "auroc": 0.5128,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.0
+     },
+     "whitespace": {
+      "auroc": 0.8938,
+      "tpr": 0.1209,
+      "fpr": 0.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.8406
+     }
+    },
+    "gpt4": {
+     "none": {
+      "auroc": 0.8212,
+      "tpr": 0.4066,
+      "fpr": 0.018,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.6082,
+      "tpr": 0.011,
+      "fpr": 0.01,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.973
+     },
+     "zero_width_space": {
+      "auroc": 0.5564,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.0
+     },
+     "whitespace": {
+      "auroc": 0.7797,
+      "tpr": 0.0659,
+      "fpr": 0.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.8378
+     }
+    },
+    "llama-chat": {
+     "none": {
+      "auroc": 0.9803,
+      "tpr": 0.8571,
+      "fpr": 0.018,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.6336,
+      "tpr": 0.033,
+      "fpr": 0.01,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.9615
+     },
+     "zero_width_space": {
+      "auroc": 0.606,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.0
+     },
+     "whitespace": {
+      "auroc": 0.9703,
+      "tpr": 0.2418,
+      "fpr": 0.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.7179
+     }
+    },
+    "mistral": {
+     "none": {
+      "auroc": 0.698,
+      "tpr": 0.3736,
+      "fpr": 0.018,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.5071,
+      "tpr": 0.0989,
+      "fpr": 0.01,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.7647
+     },
+     "zero_width_space": {
+      "auroc": 0.4999,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.0
+     },
+     "whitespace": {
+      "auroc": 0.686,
+      "tpr": 0.2747,
+      "fpr": 0.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.2647
+     }
+    },
+    "mistral-chat": {
+     "none": {
+      "auroc": 0.9122,
+      "tpr": 0.5934,
+      "fpr": 0.018,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.5457,
+      "tpr": 0.044,
+      "fpr": 0.01,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.963
+     },
+     "zero_width_space": {
+      "auroc": 0.5278,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.0
+     },
+     "whitespace": {
+      "auroc": 0.8601,
+      "tpr": 0.1538,
+      "fpr": 0.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.7407
+     }
+    },
+    "mpt": {
+     "none": {
+      "auroc": 0.4437,
+      "tpr": 0.2198,
+      "fpr": 0.018,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.383,
+      "tpr": 0.1099,
+      "fpr": 0.01,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.55
+     },
+     "zero_width_space": {
+      "auroc": 0.3948,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.0
+     },
+     "whitespace": {
+      "auroc": 0.4424,
+      "tpr": 0.2088,
+      "fpr": 0.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.05
+     }
+    },
+    "mpt-chat": {
+     "none": {
+      "auroc": 0.7952,
+      "tpr": 0.4556,
+      "fpr": 0.018,
+      "n_machine": 90,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.5413,
+      "tpr": 0.0333,
+      "fpr": 0.01,
+      "n_machine": 90,
+      "n_human": 1000,
+      "evasion": 0.9512
+     },
+     "zero_width_space": {
+      "auroc": 0.5528,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "n_machine": 90,
+      "n_human": 1000,
+      "evasion": 0.0
+     },
+     "whitespace": {
+      "auroc": 0.7171,
+      "tpr": 0.0444,
+      "fpr": 0.0,
+      "n_machine": 90,
+      "n_human": 1000,
+      "evasion": 0.9024
+     }
+    }
+   }
+  },
+  "logrank": {
+   "thresholds": {
+    "raw": -1.3136203161142757,
+    "minimal": -1.3136203161142757,
+    "standard": -1.3136203161142757,
+    "aggressive": -1.3136203161142757
+   },
+   "conditions": {
+    "none|raw": {
+     "auroc": 0.8274,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.516,
+      "ci": [
+       0.485,
+       0.5469
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.016,
+      "ci": [
+       0.0099,
+       0.0258
+      ],
+      "n": 1000
+     },
+     "auroc_ci": [
+      0.8084,
+      0.8456
+     ]
+    },
+    "none|minimal": {
+     "auroc": 0.8274,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.516,
+      "ci": [
+       0.485,
+       0.5469
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.016,
+      "ci": [
+       0.0099,
+       0.0258
+      ],
+      "n": 1000
+     }
+    },
+    "none|standard": {
+     "auroc": 0.8274,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.516,
+      "ci": [
+       0.485,
+       0.5469
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.016,
+      "ci": [
+       0.0099,
+       0.0258
+      ],
+      "n": 1000
+     },
+     "auroc_ci": [
+      0.8084,
+      0.8456
+     ]
+    },
+    "none|aggressive": {
+     "auroc": 0.8274,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.516,
+      "ci": [
+       0.485,
+       0.5469
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.016,
+      "ci": [
+       0.0099,
+       0.0258
+      ],
+      "n": 1000
+     }
+    },
+    "homoglyph|raw": {
+     "auroc": 0.5866,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.072,
+      "ci": [
+       0.0576,
+       0.0897
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.006,
+      "ci": [
+       0.0028,
+       0.013
+      ],
+      "n": 1000
+     },
+     "auroc_ci": [
+      0.5618,
+      0.6109
+     ],
+     "evasion": {
+      "rate": 0.8895,
+      "ci": [
+       0.8596,
+       0.9138
+      ],
+      "n": 516
+     }
+    },
+    "homoglyph|minimal": {
+     "auroc": 0.5866,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.072,
+      "ci": [
+       0.0576,
+       0.0897
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.006,
+      "ci": [
+       0.0028,
+       0.013
+      ],
+      "n": 1000
+     },
+     "evasion": {
+      "rate": 0.8895,
+      "ci": [
+       0.8596,
+       0.9138
+      ],
+      "n": 516
+     }
+    },
+    "homoglyph|standard": {
+     "auroc": 0.8274,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.516,
+      "ci": [
+       0.485,
+       0.5469
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.016,
+      "ci": [
+       0.0099,
+       0.0258
+      ],
+      "n": 1000
+     },
+     "auroc_ci": [
+      0.8084,
+      0.8456
+     ],
+     "evasion": {
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.0074
+      ],
+      "n": 516
+     }
+    },
+    "homoglyph|aggressive": {
+     "auroc": 0.8274,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.516,
+      "ci": [
+       0.485,
+       0.5469
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.016,
+      "ci": [
+       0.0099,
+       0.0258
+      ],
+      "n": 1000
+     },
+     "evasion": {
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.0074
+      ],
+      "n": 516
+     }
+    },
+    "zero_width_space|raw": {
+     "auroc": 0.5452,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 1.0,
+      "ci": [
+       0.9962,
+       1.0
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 1.0,
+      "ci": [
+       0.9962,
+       1.0
+      ],
+      "n": 1000
+     },
+     "auroc_ci": [
+      0.5194,
+      0.5713
+     ],
+     "evasion": {
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.0074
+      ],
+      "n": 516
+     }
+    },
+    "zero_width_space|minimal": {
+     "auroc": 0.8274,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.516,
+      "ci": [
+       0.485,
+       0.5469
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.016,
+      "ci": [
+       0.0099,
+       0.0258
+      ],
+      "n": 1000
+     },
+     "evasion": {
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.0074
+      ],
+      "n": 516
+     }
+    },
+    "zero_width_space|standard": {
+     "auroc": 0.8274,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.516,
+      "ci": [
+       0.485,
+       0.5469
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.016,
+      "ci": [
+       0.0099,
+       0.0258
+      ],
+      "n": 1000
+     },
+     "auroc_ci": [
+      0.8084,
+      0.8456
+     ],
+     "evasion": {
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.0074
+      ],
+      "n": 516
+     }
+    },
+    "zero_width_space|aggressive": {
+     "auroc": 0.8274,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.516,
+      "ci": [
+       0.485,
+       0.5469
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.016,
+      "ci": [
+       0.0099,
+       0.0258
+      ],
+      "n": 1000
+     },
+     "evasion": {
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.0074
+      ],
+      "n": 516
+     }
+    },
+    "whitespace|raw": {
+     "auroc": 0.7986,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.203,
+      "ci": [
+       0.1792,
+       0.229
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.0038
+      ],
+      "n": 1000
+     },
+     "auroc_ci": [
+      0.7789,
+      0.8181
+     ],
+     "evasion": {
+      "rate": 0.6066,
+      "ci": [
+       0.5638,
+       0.6478
+      ],
+      "n": 516
+     }
+    },
+    "whitespace|minimal": {
+     "auroc": 0.7986,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.203,
+      "ci": [
+       0.1792,
+       0.229
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.0038
+      ],
+      "n": 1000
+     },
+     "evasion": {
+      "rate": 0.6066,
+      "ci": [
+       0.5638,
+       0.6478
+      ],
+      "n": 516
+     }
+    },
+    "whitespace|standard": {
+     "auroc": 0.7986,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.203,
+      "ci": [
+       0.1792,
+       0.229
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.0038
+      ],
+      "n": 1000
+     },
+     "auroc_ci": [
+      0.7789,
+      0.8181
+     ],
+     "evasion": {
+      "rate": 0.6066,
+      "ci": [
+       0.5638,
+       0.6478
+      ],
+      "n": 516
+     }
+    },
+    "whitespace|aggressive": {
+     "auroc": 0.7986,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.203,
+      "ci": [
+       0.1792,
+       0.229
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.0038
+      ],
+      "n": 1000
+     },
+     "evasion": {
+      "rate": 0.6066,
+      "ci": [
+       0.5638,
+       0.6478
+      ],
+      "n": 516
+     }
+    }
+   },
+   "threshold_in_sample_raw": -1.2928051317683347,
+   "display": "Log-rank (GPT-2)",
+   "truncation": {
+    "homoglyph": {
+     "auroc": 0.8144,
+     "auroc_ci": [
+      0.7957,
+      0.8334
+     ],
+     "tpr": {
+      "rate": 0.341,
+      "ci": [
+       0.3123,
+       0.3709
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.011,
+      "ci": [
+       0.0062,
+       0.0196
+      ],
+      "n": 1000
+     },
+     "evasion": 0.3488,
+     "mean_text_scored": 0.4625
+    },
+    "zero_width_space": {
+     "auroc": 0.7746,
+     "auroc_ci": [
+      0.7552,
+      0.7949
+     ],
+     "tpr": {
+      "rate": 0.16,
+      "ci": [
+       0.1386,
+       0.184
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.007,
+      "ci": [
+       0.0034,
+       0.0144
+      ],
+      "n": 1000
+     },
+     "evasion": 0.6938,
+     "mean_text_scored": 0.22
+    }
+   },
+   "by_domain": {
+    "abstracts": {
+     "none": {
+      "auroc": 0.8375,
+      "tpr": 0.3235,
+      "fpr": 0.0,
+      "n_machine": 340,
+      "n_human": 334
+     },
+     "homoglyph": {
+      "auroc": 0.6597,
+      "tpr": 0.1412,
+      "fpr": 0.018,
+      "n_machine": 340,
+      "n_human": 334,
+      "evasion": 0.7
+     },
+     "zero_width_space": {
+      "auroc": 0.5961,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "n_machine": 340,
+      "n_human": 334,
+      "evasion": 0.0
+     },
+     "whitespace": {
+      "auroc": 0.7972,
+      "tpr": 0.0853,
+      "fpr": 0.0,
+      "n_machine": 340,
+      "n_human": 334,
+      "evasion": 0.7364
+     }
+    },
+    "books": {
+     "none": {
+      "auroc": 0.8849,
+      "tpr": 0.5303,
+      "fpr": 0.003,
+      "n_machine": 330,
+      "n_human": 333
+     },
+     "homoglyph": {
+      "auroc": 0.529,
+      "tpr": 0.0394,
+      "fpr": 0.0,
+      "n_machine": 330,
+      "n_human": 333,
+      "evasion": 0.9257
+     },
+     "zero_width_space": {
+      "auroc": 0.4871,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "n_machine": 330,
+      "n_human": 333,
+      "evasion": 0.0
+     },
+     "whitespace": {
+      "auroc": 0.8584,
+      "tpr": 0.1606,
+      "fpr": 0.0,
+      "n_machine": 330,
+      "n_human": 333,
+      "evasion": 0.6971
+     }
+    },
+    "news": {
+     "none": {
+      "auroc": 0.8607,
+      "tpr": 0.7,
+      "fpr": 0.045,
+      "n_machine": 330,
+      "n_human": 333
+     },
+     "homoglyph": {
+      "auroc": 0.6281,
+      "tpr": 0.0333,
+      "fpr": 0.0,
+      "n_machine": 330,
+      "n_human": 333,
+      "evasion": 0.9524
+     },
+     "zero_width_space": {
+      "auroc": 0.5629,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "n_machine": 330,
+      "n_human": 333,
+      "evasion": 0.0
+     },
+     "whitespace": {
+      "auroc": 0.8395,
+      "tpr": 0.3667,
+      "fpr": 0.0,
+      "n_machine": 330,
+      "n_human": 333,
+      "evasion": 0.4762
+     }
+    }
+   },
+   "by_generator": {
+    "chatgpt": {
+     "none": {
+      "auroc": 0.9554,
+      "tpr": 0.6154,
+      "fpr": 0.016,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.6456,
+      "tpr": 0.0549,
+      "fpr": 0.006,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.9464
+     },
+     "zero_width_space": {
+      "auroc": 0.5999,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.0
+     },
+     "whitespace": {
+      "auroc": 0.937,
+      "tpr": 0.1868,
+      "fpr": 0.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.6964
+     }
+    },
+    "cohere": {
+     "none": {
+      "auroc": 0.8127,
+      "tpr": 0.3516,
+      "fpr": 0.016,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.6522,
+      "tpr": 0.044,
+      "fpr": 0.006,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.9688
+     },
+     "zero_width_space": {
+      "auroc": 0.5706,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.0
+     },
+     "whitespace": {
+      "auroc": 0.7853,
+      "tpr": 0.011,
+      "fpr": 0.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.9688
+     }
+    },
+    "cohere-chat": {
+     "none": {
+      "auroc": 0.8435,
+      "tpr": 0.4505,
+      "fpr": 0.016,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.6391,
+      "tpr": 0.0549,
+      "fpr": 0.006,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.9268
+     },
+     "zero_width_space": {
+      "auroc": 0.5751,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.0
+     },
+     "whitespace": {
+      "auroc": 0.8074,
+      "tpr": 0.1319,
+      "fpr": 0.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.7073
+     }
+    },
+    "gpt2": {
+     "none": {
+      "auroc": 0.8944,
+      "tpr": 0.6044,
+      "fpr": 0.016,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.5914,
+      "tpr": 0.2088,
+      "fpr": 0.006,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.6545
+     },
+     "zero_width_space": {
+      "auroc": 0.6335,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.0
+     },
+     "whitespace": {
+      "auroc": 0.8759,
+      "tpr": 0.4176,
+      "fpr": 0.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.3091
+     }
+    },
+    "gpt3": {
+     "none": {
+      "auroc": 0.9249,
+      "tpr": 0.7473,
+      "fpr": 0.016,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.7239,
+      "tpr": 0.0989,
+      "fpr": 0.006,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.8824
+     },
+     "zero_width_space": {
+      "auroc": 0.5437,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.0
+     },
+     "whitespace": {
+      "auroc": 0.8863,
+      "tpr": 0.1758,
+      "fpr": 0.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.7647
+     }
+    },
+    "gpt4": {
+     "none": {
+      "auroc": 0.7997,
+      "tpr": 0.4066,
+      "fpr": 0.016,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.6115,
+      "tpr": 0.011,
+      "fpr": 0.006,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 1.0
+     },
+     "zero_width_space": {
+      "auroc": 0.5231,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.0
+     },
+     "whitespace": {
+      "auroc": 0.7734,
+      "tpr": 0.1758,
+      "fpr": 0.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.5676
+     }
+    },
+    "llama-chat": {
+     "none": {
+      "auroc": 0.9773,
+      "tpr": 0.8462,
+      "fpr": 0.016,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.6278,
+      "tpr": 0.033,
+      "fpr": 0.006,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.961
+     },
+     "zero_width_space": {
+      "auroc": 0.6093,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.0
+     },
+     "whitespace": {
+      "auroc": 0.9704,
+      "tpr": 0.3297,
+      "fpr": 0.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.6104
+     }
+    },
+    "mistral": {
+     "none": {
+      "auroc": 0.7139,
+      "tpr": 0.3956,
+      "fpr": 0.016,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.5062,
+      "tpr": 0.0879,
+      "fpr": 0.006,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.8056
+     },
+     "zero_width_space": {
+      "auroc": 0.5114,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.0
+     },
+     "whitespace": {
+      "auroc": 0.6952,
+      "tpr": 0.2967,
+      "fpr": 0.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.25
+     }
+    },
+    "mistral-chat": {
+     "none": {
+      "auroc": 0.9111,
+      "tpr": 0.5604,
+      "fpr": 0.016,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.5376,
+      "tpr": 0.044,
+      "fpr": 0.006,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.9804
+     },
+     "zero_width_space": {
+      "auroc": 0.4996,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.0
+     },
+     "whitespace": {
+      "auroc": 0.8723,
+      "tpr": 0.2088,
+      "fpr": 0.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.6275
+     }
+    },
+    "mpt": {
+     "none": {
+      "auroc": 0.4751,
+      "tpr": 0.2308,
+      "fpr": 0.016,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.3784,
+      "tpr": 0.1209,
+      "fpr": 0.006,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.5714
+     },
+     "zero_width_space": {
+      "auroc": 0.3939,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.0
+     },
+     "whitespace": {
+      "auroc": 0.462,
+      "tpr": 0.2198,
+      "fpr": 0.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.0476
+     }
+    },
+    "mpt-chat": {
+     "none": {
+      "auroc": 0.7933,
+      "tpr": 0.4667,
+      "fpr": 0.016,
+      "n_machine": 90,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.5376,
+      "tpr": 0.0333,
+      "fpr": 0.006,
+      "n_machine": 90,
+      "n_human": 1000,
+      "evasion": 0.9286
+     },
+     "zero_width_space": {
+      "auroc": 0.5373,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "n_machine": 90,
+      "n_human": 1000,
+      "evasion": 0.0
+     },
+     "whitespace": {
+      "auroc": 0.7185,
+      "tpr": 0.0778,
+      "fpr": 0.0,
+      "n_machine": 90,
+      "n_human": 1000,
+      "evasion": 0.8333
+     }
+    }
+   }
+  },
+  "entropy": {
+   "thresholds": {
+    "raw": -2.855767862877791,
+    "minimal": -2.855767862877791,
+    "standard": -2.855767862877791,
+    "aggressive": -2.855767862877791
+   },
+   "conditions": {
+    "none|raw": {
+     "auroc": 0.7035,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.124,
+      "ci": [
+       0.105,
+       0.1459
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.015,
+      "ci": [
+       0.0091,
+       0.0246
+      ],
+      "n": 1000
+     },
+     "auroc_ci": [
+      0.68,
+      0.7257
+     ]
+    },
+    "none|minimal": {
+     "auroc": 0.7035,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.124,
+      "ci": [
+       0.105,
+       0.1459
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.015,
+      "ci": [
+       0.0091,
+       0.0246
+      ],
+      "n": 1000
+     }
+    },
+    "none|standard": {
+     "auroc": 0.7035,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.124,
+      "ci": [
+       0.105,
+       0.1459
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.015,
+      "ci": [
+       0.0091,
+       0.0246
+      ],
+      "n": 1000
+     },
+     "auroc_ci": [
+      0.68,
+      0.7257
+     ]
+    },
+    "none|aggressive": {
+     "auroc": 0.7034,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.124,
+      "ci": [
+       0.105,
+       0.1459
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.015,
+      "ci": [
+       0.0091,
+       0.0246
+      ],
+      "n": 1000
+     }
+    },
+    "homoglyph|raw": {
+     "auroc": 0.5578,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.04,
+      "ci": [
+       0.0295,
+       0.054
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.002,
+      "ci": [
+       0.0005,
+       0.0073
+      ],
+      "n": 1000
+     },
+     "auroc_ci": [
+      0.5324,
+      0.5813
+     ],
+     "evasion": {
+      "rate": 0.7742,
+      "ci": [
+       0.693,
+       0.8389
+      ],
+      "n": 124
+     }
+    },
+    "homoglyph|minimal": {
+     "auroc": 0.5578,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.04,
+      "ci": [
+       0.0295,
+       0.054
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.002,
+      "ci": [
+       0.0005,
+       0.0073
+      ],
+      "n": 1000
+     },
+     "evasion": {
+      "rate": 0.7742,
+      "ci": [
+       0.693,
+       0.8389
+      ],
+      "n": 124
+     }
+    },
+    "homoglyph|standard": {
+     "auroc": 0.7035,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.124,
+      "ci": [
+       0.105,
+       0.1459
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.015,
+      "ci": [
+       0.0091,
+       0.0246
+      ],
+      "n": 1000
+     },
+     "auroc_ci": [
+      0.68,
+      0.7257
+     ],
+     "evasion": {
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.03
+      ],
+      "n": 124
+     }
+    },
+    "homoglyph|aggressive": {
+     "auroc": 0.7034,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.124,
+      "ci": [
+       0.105,
+       0.1459
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.015,
+      "ci": [
+       0.0091,
+       0.0246
+      ],
+      "n": 1000
+     },
+     "evasion": {
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.03
+      ],
+      "n": 124
+     }
+    },
+    "zero_width_space|raw": {
+     "auroc": 0.4711,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.999,
+      "ci": [
+       0.9944,
+       0.9998
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 1.0,
+      "ci": [
+       0.9962,
+       1.0
+      ],
+      "n": 1000
+     },
+     "auroc_ci": [
+      0.4457,
+      0.4963
+     ],
+     "evasion": {
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.03
+      ],
+      "n": 124
+     }
+    },
+    "zero_width_space|minimal": {
+     "auroc": 0.7035,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.124,
+      "ci": [
+       0.105,
+       0.1459
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.015,
+      "ci": [
+       0.0091,
+       0.0246
+      ],
+      "n": 1000
+     },
+     "evasion": {
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.03
+      ],
+      "n": 124
+     }
+    },
+    "zero_width_space|standard": {
+     "auroc": 0.7035,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.124,
+      "ci": [
+       0.105,
+       0.1459
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.015,
+      "ci": [
+       0.0091,
+       0.0246
+      ],
+      "n": 1000
+     },
+     "auroc_ci": [
+      0.68,
+      0.7257
+     ],
+     "evasion": {
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.03
+      ],
+      "n": 124
+     }
+    },
+    "zero_width_space|aggressive": {
+     "auroc": 0.7034,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.124,
+      "ci": [
+       0.105,
+       0.1459
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.015,
+      "ci": [
+       0.0091,
+       0.0246
+      ],
+      "n": 1000
+     },
+     "evasion": {
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.03
+      ],
+      "n": 124
+     }
+    },
+    "whitespace|raw": {
+     "auroc": 0.745,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.066,
+      "ci": [
+       0.0522,
+       0.0831
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.0038
+      ],
+      "n": 1000
+     },
+     "auroc_ci": [
+      0.7231,
+      0.7641
+     ],
+     "evasion": {
+      "rate": 0.4677,
+      "ci": [
+       0.3822,
+       0.5552
+      ],
+      "n": 124
+     }
+    },
+    "whitespace|minimal": {
+     "auroc": 0.745,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.066,
+      "ci": [
+       0.0522,
+       0.0831
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.0038
+      ],
+      "n": 1000
+     },
+     "evasion": {
+      "rate": 0.4677,
+      "ci": [
+       0.3822,
+       0.5552
+      ],
+      "n": 124
+     }
+    },
+    "whitespace|standard": {
+     "auroc": 0.745,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.066,
+      "ci": [
+       0.0522,
+       0.0831
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.0038
+      ],
+      "n": 1000
+     },
+     "auroc_ci": [
+      0.7231,
+      0.7641
+     ],
+     "evasion": {
+      "rate": 0.4677,
+      "ci": [
+       0.3822,
+       0.5552
+      ],
+      "n": 124
+     }
+    },
+    "whitespace|aggressive": {
+     "auroc": 0.745,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.066,
+      "ci": [
+       0.0522,
+       0.0831
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.0038
+      ],
+      "n": 1000
+     },
+     "evasion": {
+      "rate": 0.4677,
+      "ci": [
+       0.3822,
+       0.5552
+      ],
+      "n": 124
+     }
+    }
+   },
+   "threshold_in_sample_raw": -2.829997134452588,
+   "display": "Entropy (GPT-2)",
+   "truncation": {
+    "homoglyph": {
+     "auroc": 0.6155,
+     "auroc_ci": [
+      0.5889,
+      0.6386
+     ],
+     "tpr": {
+      "rate": 0.038,
+      "ci": [
+       0.0278,
+       0.0517
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.016,
+      "ci": [
+       0.0099,
+       0.0258
+      ],
+      "n": 1000
+     },
+     "evasion": 0.75,
+     "mean_text_scored": 0.4625
+    },
+    "zero_width_space": {
+     "auroc": 0.5286,
+     "auroc_ci": [
+      0.5021,
+      0.5544
+     ],
+     "tpr": {
+      "rate": 0.019,
+      "ci": [
+       0.0122,
+       0.0295
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.014,
+      "ci": [
+       0.0084,
+       0.0234
+      ],
+      "n": 1000
+     },
+     "evasion": 0.879,
+     "mean_text_scored": 0.22
+    }
+   },
+   "by_domain": {
+    "abstracts": {
+     "none": {
+      "auroc": 0.7324,
+      "tpr": 0.0529,
+      "fpr": 0.003,
+      "n_machine": 340,
+      "n_human": 334
+     },
+     "homoglyph": {
+      "auroc": 0.6461,
+      "tpr": 0.0676,
+      "fpr": 0.006,
+      "n_machine": 340,
+      "n_human": 334,
+      "evasion": 0.3889
+     },
+     "zero_width_space": {
+      "auroc": 0.5384,
+      "tpr": 0.9971,
+      "fpr": 1.0,
+      "n_machine": 340,
+      "n_human": 334,
+      "evasion": 0.0
+     },
+     "whitespace": {
+      "auroc": 0.7547,
+      "tpr": 0.0471,
+      "fpr": 0.0,
+      "n_machine": 340,
+      "n_human": 334,
+      "evasion": 0.1111
+     }
+    },
+    "books": {
+     "none": {
+      "auroc": 0.8359,
+      "tpr": 0.0758,
+      "fpr": 0.0,
+      "n_machine": 330,
+      "n_human": 333
+     },
+     "homoglyph": {
+      "auroc": 0.5052,
+      "tpr": 0.0242,
+      "fpr": 0.0,
+      "n_machine": 330,
+      "n_human": 333,
+      "evasion": 0.68
+     },
+     "zero_width_space": {
+      "auroc": 0.3457,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "n_machine": 330,
+      "n_human": 333,
+      "evasion": 0.0
+     },
+     "whitespace": {
+      "auroc": 0.8261,
+      "tpr": 0.0697,
+      "fpr": 0.0,
+      "n_machine": 330,
+      "n_human": 333,
+      "evasion": 0.08
+     }
+    },
+    "news": {
+     "none": {
+      "auroc": 0.7369,
+      "tpr": 0.2455,
+      "fpr": 0.042,
+      "n_machine": 330,
+      "n_human": 333
+     },
+     "homoglyph": {
+      "auroc": 0.5554,
+      "tpr": 0.0273,
+      "fpr": 0.0,
+      "n_machine": 330,
+      "n_human": 333,
+      "evasion": 0.8889
+     },
+     "zero_width_space": {
+      "auroc": 0.5308,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "n_machine": 330,
+      "n_human": 333,
+      "evasion": 0.0
+     },
+     "whitespace": {
+      "auroc": 0.7495,
+      "tpr": 0.0818,
+      "fpr": 0.0,
+      "n_machine": 330,
+      "n_human": 333,
+      "evasion": 0.6667
+     }
+    }
+   },
+   "by_generator": {
+    "chatgpt": {
+     "none": {
+      "auroc": 0.7888,
+      "tpr": 0.0769,
+      "fpr": 0.015,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.5667,
+      "tpr": 0.022,
+      "fpr": 0.002,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 1.0
+     },
+     "zero_width_space": {
+      "auroc": 0.4885,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.0
+     },
+     "whitespace": {
+      "auroc": 0.8711,
+      "tpr": 0.0,
+      "fpr": 0.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 1.0
+     }
+    },
+    "cohere": {
+     "none": {
+      "auroc": 0.631,
+      "tpr": 0.044,
+      "fpr": 0.015,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.6304,
+      "tpr": 0.011,
+      "fpr": 0.002,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 1.0
+     },
+     "zero_width_space": {
+      "auroc": 0.544,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.0
+     },
+     "whitespace": {
+      "auroc": 0.6348,
+      "tpr": 0.0,
+      "fpr": 0.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 1.0
+     }
+    },
+    "cohere-chat": {
+     "none": {
+      "auroc": 0.6553,
+      "tpr": 0.033,
+      "fpr": 0.015,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.622,
+      "tpr": 0.022,
+      "fpr": 0.002,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 1.0
+     },
+     "zero_width_space": {
+      "auroc": 0.4742,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.0
+     },
+     "whitespace": {
+      "auroc": 0.6823,
+      "tpr": 0.0,
+      "fpr": 0.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 1.0
+     }
+    },
+    "gpt2": {
+     "none": {
+      "auroc": 0.7602,
+      "tpr": 0.3187,
+      "fpr": 0.015,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.5825,
+      "tpr": 0.1758,
+      "fpr": 0.002,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.4483
+     },
+     "zero_width_space": {
+      "auroc": 0.5351,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.0
+     },
+     "whitespace": {
+      "auroc": 0.8073,
+      "tpr": 0.2747,
+      "fpr": 0.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.1379
+     }
+    },
+    "gpt3": {
+     "none": {
+      "auroc": 0.6935,
+      "tpr": 0.1648,
+      "fpr": 0.015,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.6864,
+      "tpr": 0.0549,
+      "fpr": 0.002,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.9333
+     },
+     "zero_width_space": {
+      "auroc": 0.4824,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.0
+     },
+     "whitespace": {
+      "auroc": 0.6997,
+      "tpr": 0.033,
+      "fpr": 0.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.8
+     }
+    },
+    "gpt4": {
+     "none": {
+      "auroc": 0.6763,
+      "tpr": 0.022,
+      "fpr": 0.015,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.5613,
+      "tpr": 0.0,
+      "fpr": 0.002,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 1.0
+     },
+     "zero_width_space": {
+      "auroc": 0.4713,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.0
+     },
+     "whitespace": {
+      "auroc": 0.779,
+      "tpr": 0.0,
+      "fpr": 0.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 1.0
+     }
+    },
+    "llama-chat": {
+     "none": {
+      "auroc": 0.8766,
+      "tpr": 0.0879,
+      "fpr": 0.015,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.5965,
+      "tpr": 0.0,
+      "fpr": 0.002,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 1.0
+     },
+     "zero_width_space": {
+      "auroc": 0.5484,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.0
+     },
+     "whitespace": {
+      "auroc": 0.9456,
+      "tpr": 0.0,
+      "fpr": 0.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 1.0
+     }
+    },
+    "mistral": {
+     "none": {
+      "auroc": 0.6924,
+      "tpr": 0.2857,
+      "fpr": 0.015,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.5003,
+      "tpr": 0.0549,
+      "fpr": 0.002,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.8462
+     },
+     "zero_width_space": {
+      "auroc": 0.4139,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.0
+     },
+     "whitespace": {
+      "auroc": 0.7181,
+      "tpr": 0.2198,
+      "fpr": 0.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.2308
+     }
+    },
+    "mistral-chat": {
+     "none": {
+      "auroc": 0.7572,
+      "tpr": 0.0769,
+      "fpr": 0.015,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.4916,
+      "tpr": 0.022,
+      "fpr": 0.002,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 1.0
+     },
+     "zero_width_space": {
+      "auroc": 0.4547,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.0
+     },
+     "whitespace": {
+      "auroc": 0.8175,
+      "tpr": 0.0,
+      "fpr": 0.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 1.0
+     }
+    },
+    "mpt": {
+     "none": {
+      "auroc": 0.5658,
+      "tpr": 0.1978,
+      "fpr": 0.015,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.4139,
+      "tpr": 0.0769,
+      "fpr": 0.002,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.6111
+     },
+     "zero_width_space": {
+      "auroc": 0.3196,
+      "tpr": 0.989,
+      "fpr": 1.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.0
+     },
+     "whitespace": {
+      "auroc": 0.5853,
+      "tpr": 0.1978,
+      "fpr": 0.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.0
+     }
+    },
+    "mpt-chat": {
+     "none": {
+      "auroc": 0.641,
+      "tpr": 0.0556,
+      "fpr": 0.015,
+      "n_machine": 90,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.4836,
+      "tpr": 0.0,
+      "fpr": 0.002,
+      "n_machine": 90,
+      "n_human": 1000,
+      "evasion": 1.0
+     },
+     "zero_width_space": {
+      "auroc": 0.4495,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "n_machine": 90,
+      "n_human": 1000,
+      "evasion": 0.0
+     },
+     "whitespace": {
+      "auroc": 0.6529,
+      "tpr": 0.0,
+      "fpr": 0.0,
+      "n_machine": 90,
+      "n_human": 1000,
+      "evasion": 1.0
+     }
+    }
+   }
+  },
+  "fast-detectgpt": {
+   "thresholds": {
+    "raw": 3.525021590353336,
+    "minimal": 3.525021590353336,
+    "standard": 3.525021590353336,
+    "aggressive": 3.525021590353336
+   },
+   "conditions": {
+    "none|raw": {
+     "auroc": 0.8283,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.619,
+      "ci": [
+       0.5885,
+       0.6486
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.02,
+      "ci": [
+       0.013,
+       0.0307
+      ],
+      "n": 1000
+     },
+     "auroc_ci": [
+      0.8088,
+      0.848
+     ]
+    },
+    "none|minimal": {
+     "auroc": 0.8283,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.619,
+      "ci": [
+       0.5885,
+       0.6486
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.02,
+      "ci": [
+       0.013,
+       0.0307
+      ],
+      "n": 1000
+     }
+    },
+    "none|standard": {
+     "auroc": 0.8283,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.619,
+      "ci": [
+       0.5885,
+       0.6486
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.02,
+      "ci": [
+       0.013,
+       0.0307
+      ],
+      "n": 1000
+     },
+     "auroc_ci": [
+      0.8088,
+      0.848
+     ]
+    },
+    "none|aggressive": {
+     "auroc": 0.8283,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.619,
+      "ci": [
+       0.5885,
+       0.6486
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.02,
+      "ci": [
+       0.013,
+       0.0307
+      ],
+      "n": 1000
+     }
+    },
+    "homoglyph|raw": {
+     "auroc": 0.5565,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.893,
+      "ci": [
+       0.8723,
+       0.9107
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.886,
+      "ci": [
+       0.8648,
+       0.9042
+      ],
+      "n": 1000
+     },
+     "auroc_ci": [
+      0.5312,
+      0.5809
+     ],
+     "evasion": {
+      "rate": 0.0695,
+      "ci": [
+       0.052,
+       0.0923
+      ],
+      "n": 619
+     }
+    },
+    "homoglyph|minimal": {
+     "auroc": 0.5565,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.893,
+      "ci": [
+       0.8723,
+       0.9107
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.886,
+      "ci": [
+       0.8648,
+       0.9042
+      ],
+      "n": 1000
+     },
+     "evasion": {
+      "rate": 0.0695,
+      "ci": [
+       0.052,
+       0.0923
+      ],
+      "n": 619
+     }
+    },
+    "homoglyph|standard": {
+     "auroc": 0.8283,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.619,
+      "ci": [
+       0.5885,
+       0.6486
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.02,
+      "ci": [
+       0.013,
+       0.0307
+      ],
+      "n": 1000
+     },
+     "auroc_ci": [
+      0.8088,
+      0.848
+     ],
+     "evasion": {
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.0062
+      ],
+      "n": 619
+     }
+    },
+    "homoglyph|aggressive": {
+     "auroc": 0.8283,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.619,
+      "ci": [
+       0.5885,
+       0.6486
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.02,
+      "ci": [
+       0.013,
+       0.0307
+      ],
+      "n": 1000
+     },
+     "evasion": {
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.0062
+      ],
+      "n": 619
+     }
+    },
+    "zero_width_space|raw": {
+     "auroc": 0.6265,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.004,
+      "ci": [
+       0.0016,
+       0.0102
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.0038
+      ],
+      "n": 1000
+     },
+     "auroc_ci": [
+      0.603,
+      0.649
+     ],
+     "evasion": {
+      "rate": 0.9968,
+      "ci": [
+       0.9883,
+       0.9991
+      ],
+      "n": 619
+     }
+    },
+    "zero_width_space|minimal": {
+     "auroc": 0.8283,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.619,
+      "ci": [
+       0.5885,
+       0.6486
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.02,
+      "ci": [
+       0.013,
+       0.0307
+      ],
+      "n": 1000
+     },
+     "evasion": {
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.0062
+      ],
+      "n": 619
+     }
+    },
+    "zero_width_space|standard": {
+     "auroc": 0.8283,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.619,
+      "ci": [
+       0.5885,
+       0.6486
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.02,
+      "ci": [
+       0.013,
+       0.0307
+      ],
+      "n": 1000
+     },
+     "auroc_ci": [
+      0.8088,
+      0.848
+     ],
+     "evasion": {
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.0062
+      ],
+      "n": 619
+     }
+    },
+    "zero_width_space|aggressive": {
+     "auroc": 0.8283,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.619,
+      "ci": [
+       0.5885,
+       0.6486
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.02,
+      "ci": [
+       0.013,
+       0.0307
+      ],
+      "n": 1000
+     },
+     "evasion": {
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.0062
+      ],
+      "n": 619
+     }
+    },
+    "whitespace|raw": {
+     "auroc": 0.704,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.268,
+      "ci": [
+       0.2415,
+       0.2963
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.014,
+      "ci": [
+       0.0084,
+       0.0234
+      ],
+      "n": 1000
+     },
+     "auroc_ci": [
+      0.6811,
+      0.7274
+     ],
+     "evasion": {
+      "rate": 0.5687,
+      "ci": [
+       0.5293,
+       0.6071
+      ],
+      "n": 619
+     }
+    },
+    "whitespace|minimal": {
+     "auroc": 0.704,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.268,
+      "ci": [
+       0.2415,
+       0.2963
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.014,
+      "ci": [
+       0.0084,
+       0.0234
+      ],
+      "n": 1000
+     },
+     "evasion": {
+      "rate": 0.5687,
+      "ci": [
+       0.5293,
+       0.6071
+      ],
+      "n": 619
+     }
+    },
+    "whitespace|standard": {
+     "auroc": 0.704,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.268,
+      "ci": [
+       0.2415,
+       0.2963
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.014,
+      "ci": [
+       0.0084,
+       0.0234
+      ],
+      "n": 1000
+     },
+     "auroc_ci": [
+      0.6811,
+      0.7274
+     ],
+     "evasion": {
+      "rate": 0.5687,
+      "ci": [
+       0.5293,
+       0.6071
+      ],
+      "n": 619
+     }
+    },
+    "whitespace|aggressive": {
+     "auroc": 0.704,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.268,
+      "ci": [
+       0.2415,
+       0.2963
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.014,
+      "ci": [
+       0.0084,
+       0.0234
+      ],
+      "n": 1000
+     },
+     "evasion": {
+      "rate": 0.5687,
+      "ci": [
+       0.5293,
+       0.6071
+      ],
+      "n": 619
+     }
+    }
+   },
+   "threshold_in_sample_raw": 3.800520908254549,
+   "display": "Fast-DetectGPT (GPT-2)",
+   "truncation": {
+    "homoglyph": {
+     "auroc": 0.8555,
+     "auroc_ci": [
+      0.8371,
+      0.8734
+     ],
+     "tpr": {
+      "rate": 0.339,
+      "ci": [
+       0.3103,
+       0.3689
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.0038
+      ],
+      "n": 1000
+     },
+     "evasion": 0.454,
+     "mean_text_scored": 0.4625
+    },
+    "zero_width_space": {
+     "auroc": 0.843,
+     "auroc_ci": [
+      0.8267,
+      0.8612
+     ],
+     "tpr": {
+      "rate": 0.083,
+      "ci": [
+       0.0675,
+       0.1017
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.0038
+      ],
+      "n": 1000
+     },
+     "evasion": 0.8659,
+     "mean_text_scored": 0.22
+    }
+   },
+   "by_domain": {
+    "abstracts": {
+     "none": {
+      "auroc": 0.8173,
+      "tpr": 0.4559,
+      "fpr": 0.009,
+      "n_machine": 340,
+      "n_human": 334
+     },
+     "homoglyph": {
+      "auroc": 0.5063,
+      "tpr": 0.8382,
+      "fpr": 0.8473,
+      "n_machine": 340,
+      "n_human": 334,
+      "evasion": 0.1226
+     },
+     "zero_width_space": {
+      "auroc": 0.6358,
+      "tpr": 0.0059,
+      "fpr": 0.0,
+      "n_machine": 340,
+      "n_human": 334,
+      "evasion": 0.9935
+     },
+     "whitespace": {
+      "auroc": 0.663,
+      "tpr": 0.0912,
+      "fpr": 0.003,
+      "n_machine": 340,
+      "n_human": 334,
+      "evasion": 0.8
+     }
+    },
+    "books": {
+     "none": {
+      "auroc": 0.8343,
+      "tpr": 0.7,
+      "fpr": 0.048,
+      "n_machine": 330,
+      "n_human": 333
+     },
+     "homoglyph": {
+      "auroc": 0.5189,
+      "tpr": 0.9182,
+      "fpr": 0.9309,
+      "n_machine": 330,
+      "n_human": 333,
+      "evasion": 0.0476
+     },
+     "zero_width_space": {
+      "auroc": 0.7038,
+      "tpr": 0.0,
+      "fpr": 0.0,
+      "n_machine": 330,
+      "n_human": 333,
+      "evasion": 1.0
+     },
+     "whitespace": {
+      "auroc": 0.6849,
+      "tpr": 0.2455,
+      "fpr": 0.03,
+      "n_machine": 330,
+      "n_human": 333,
+      "evasion": 0.6494
+     }
+    },
+    "news": {
+     "none": {
+      "auroc": 0.865,
+      "tpr": 0.7061,
+      "fpr": 0.003,
+      "n_machine": 330,
+      "n_human": 333
+     },
+     "homoglyph": {
+      "auroc": 0.6463,
+      "tpr": 0.9242,
+      "fpr": 0.8799,
+      "n_machine": 330,
+      "n_human": 333,
+      "evasion": 0.0558
+     },
+     "zero_width_space": {
+      "auroc": 0.5446,
+      "tpr": 0.0061,
+      "fpr": 0.0,
+      "n_machine": 330,
+      "n_human": 333,
+      "evasion": 0.9957
+     },
+     "whitespace": {
+      "auroc": 0.7881,
+      "tpr": 0.4727,
+      "fpr": 0.009,
+      "n_machine": 330,
+      "n_human": 333,
+      "evasion": 0.3348
+     }
+    }
+   },
+   "by_generator": {
+    "chatgpt": {
+     "none": {
+      "auroc": 0.9719,
+      "tpr": 0.7912,
+      "fpr": 0.02,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.6123,
+      "tpr": 0.9341,
+      "fpr": 0.886,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.0417
+     },
+     "zero_width_space": {
+      "auroc": 0.669,
+      "tpr": 0.0,
+      "fpr": 0.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 1.0
+     },
+     "whitespace": {
+      "auroc": 0.786,
+      "tpr": 0.2418,
+      "fpr": 0.014,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.6944
+     }
+    },
+    "cohere": {
+     "none": {
+      "auroc": 0.9091,
+      "tpr": 0.6044,
+      "fpr": 0.02,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.5875,
+      "tpr": 0.9011,
+      "fpr": 0.886,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.1091
+     },
+     "zero_width_space": {
+      "auroc": 0.4983,
+      "tpr": 0.011,
+      "fpr": 0.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 1.0
+     },
+     "whitespace": {
+      "auroc": 0.8059,
+      "tpr": 0.2857,
+      "fpr": 0.014,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.5273
+     }
+    },
+    "cohere-chat": {
+     "none": {
+      "auroc": 0.8953,
+      "tpr": 0.5824,
+      "fpr": 0.02,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.5325,
+      "tpr": 0.9231,
+      "fpr": 0.886,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.0566
+     },
+     "zero_width_space": {
+      "auroc": 0.6461,
+      "tpr": 0.011,
+      "fpr": 0.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.9811
+     },
+     "whitespace": {
+      "auroc": 0.8017,
+      "tpr": 0.2527,
+      "fpr": 0.014,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.5849
+     }
+    },
+    "gpt2": {
+     "none": {
+      "auroc": 0.8457,
+      "tpr": 0.7692,
+      "fpr": 0.02,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.5145,
+      "tpr": 0.8901,
+      "fpr": 0.886,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.1143
+     },
+     "zero_width_space": {
+      "auroc": 0.6709,
+      "tpr": 0.011,
+      "fpr": 0.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 1.0
+     },
+     "whitespace": {
+      "auroc": 0.71,
+      "tpr": 0.3626,
+      "fpr": 0.014,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.5286
+     }
+    },
+    "gpt3": {
+     "none": {
+      "auroc": 0.9438,
+      "tpr": 0.7802,
+      "fpr": 0.02,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.5627,
+      "tpr": 0.8901,
+      "fpr": 0.886,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.0704
+     },
+     "zero_width_space": {
+      "auroc": 0.5543,
+      "tpr": 0.011,
+      "fpr": 0.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.9859
+     },
+     "whitespace": {
+      "auroc": 0.8632,
+      "tpr": 0.3516,
+      "fpr": 0.014,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.5493
+     }
+    },
+    "gpt4": {
+     "none": {
+      "auroc": 0.8383,
+      "tpr": 0.4945,
+      "fpr": 0.02,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.5712,
+      "tpr": 0.9341,
+      "fpr": 0.886,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.0222
+     },
+     "zero_width_space": {
+      "auroc": 0.6208,
+      "tpr": 0.0,
+      "fpr": 0.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 1.0
+     },
+     "whitespace": {
+      "auroc": 0.6322,
+      "tpr": 0.2527,
+      "fpr": 0.014,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.4889
+     }
+    },
+    "llama-chat": {
+     "none": {
+      "auroc": 0.9668,
+      "tpr": 0.9341,
+      "fpr": 0.02,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.581,
+      "tpr": 0.9231,
+      "fpr": 0.886,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.0824
+     },
+     "zero_width_space": {
+      "auroc": 0.5551,
+      "tpr": 0.0,
+      "fpr": 0.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 1.0
+     },
+     "whitespace": {
+      "auroc": 0.8356,
+      "tpr": 0.3736,
+      "fpr": 0.014,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.6
+     }
+    },
+    "mistral": {
+     "none": {
+      "auroc": 0.6716,
+      "tpr": 0.4176,
+      "fpr": 0.02,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.5158,
+      "tpr": 0.8571,
+      "fpr": 0.886,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.0789
+     },
+     "zero_width_space": {
+      "auroc": 0.662,
+      "tpr": 0.0,
+      "fpr": 0.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 1.0
+     },
+     "whitespace": {
+      "auroc": 0.6043,
+      "tpr": 0.2088,
+      "fpr": 0.014,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.5
+     }
+    },
+    "mistral-chat": {
+     "none": {
+      "auroc": 0.8716,
+      "tpr": 0.6264,
+      "fpr": 0.02,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.6348,
+      "tpr": 0.9231,
+      "fpr": 0.886,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.0526
+     },
+     "zero_width_space": {
+      "auroc": 0.6289,
+      "tpr": 0.0,
+      "fpr": 0.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 1.0
+     },
+     "whitespace": {
+      "auroc": 0.706,
+      "tpr": 0.2857,
+      "fpr": 0.014,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.5439
+     }
+    },
+    "mpt": {
+     "none": {
+      "auroc": 0.4381,
+      "tpr": 0.3516,
+      "fpr": 0.02,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.3846,
+      "tpr": 0.7033,
+      "fpr": 0.886,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.0938
+     },
+     "zero_width_space": {
+      "auroc": 0.7026,
+      "tpr": 0.0,
+      "fpr": 0.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 1.0
+     },
+     "whitespace": {
+      "auroc": 0.3781,
+      "tpr": 0.1648,
+      "fpr": 0.014,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.5312
+     }
+    },
+    "mpt-chat": {
+     "none": {
+      "auroc": 0.7585,
+      "tpr": 0.4556,
+      "fpr": 0.02,
+      "n_machine": 90,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.6258,
+      "tpr": 0.9444,
+      "fpr": 0.886,
+      "n_machine": 90,
+      "n_human": 1000,
+      "evasion": 0.0244
+     },
+     "zero_width_space": {
+      "auroc": 0.6839,
+      "tpr": 0.0,
+      "fpr": 0.0,
+      "n_machine": 90,
+      "n_human": 1000,
+      "evasion": 1.0
+     },
+     "whitespace": {
+      "auroc": 0.6197,
+      "tpr": 0.1667,
+      "fpr": 0.014,
+      "n_machine": 90,
+      "n_human": 1000,
+      "evasion": 0.6341
+     }
+    }
+   }
+  },
+  "qwen-fast-detectgpt": {
+   "thresholds": {
+    "raw": 2.2046895018608628,
+    "minimal": 2.2046895018608628,
+    "standard": 2.2046895018608628,
+    "aggressive": 2.2046895018608628
+   },
+   "conditions": {
+    "none|raw": {
+     "auroc": 0.8198,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.496,
+      "ci": [
+       0.4651,
+       0.5269
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.006,
+      "ci": [
+       0.0028,
+       0.013
+      ],
+      "n": 1000
+     },
+     "auroc_ci": [
+      0.7987,
+      0.8404
+     ]
+    },
+    "none|minimal": {
+     "auroc": 0.8198,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.496,
+      "ci": [
+       0.4651,
+       0.5269
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.006,
+      "ci": [
+       0.0028,
+       0.013
+      ],
+      "n": 1000
+     }
+    },
+    "none|standard": {
+     "auroc": 0.8198,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.496,
+      "ci": [
+       0.4651,
+       0.5269
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.006,
+      "ci": [
+       0.0028,
+       0.013
+      ],
+      "n": 1000
+     },
+     "auroc_ci": [
+      0.7987,
+      0.8404
+     ]
+    },
+    "none|aggressive": {
+     "auroc": 0.8198,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.496,
+      "ci": [
+       0.4651,
+       0.5269
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.006,
+      "ci": [
+       0.0028,
+       0.013
+      ],
+      "n": 1000
+     }
+    },
+    "homoglyph|raw": {
+     "auroc": 0.5656,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.016,
+      "ci": [
+       0.0099,
+       0.0258
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.002,
+      "ci": [
+       0.0005,
+       0.0073
+      ],
+      "n": 1000
+     },
+     "auroc_ci": [
+      0.5414,
+      0.5889
+     ],
+     "evasion": {
+      "rate": 0.9698,
+      "ci": [
+       0.9507,
+       0.9816
+      ],
+      "n": 496
+     }
+    },
+    "homoglyph|minimal": {
+     "auroc": 0.5656,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.016,
+      "ci": [
+       0.0099,
+       0.0258
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.002,
+      "ci": [
+       0.0005,
+       0.0073
+      ],
+      "n": 1000
+     },
+     "evasion": {
+      "rate": 0.9698,
+      "ci": [
+       0.9507,
+       0.9816
+      ],
+      "n": 496
+     }
+    },
+    "homoglyph|standard": {
+     "auroc": 0.8198,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.496,
+      "ci": [
+       0.4651,
+       0.5269
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.006,
+      "ci": [
+       0.0028,
+       0.013
+      ],
+      "n": 1000
+     },
+     "auroc_ci": [
+      0.7987,
+      0.8404
+     ],
+     "evasion": {
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.0077
+      ],
+      "n": 496
+     }
+    },
+    "homoglyph|aggressive": {
+     "auroc": 0.8198,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.496,
+      "ci": [
+       0.4651,
+       0.5269
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.006,
+      "ci": [
+       0.0028,
+       0.013
+      ],
+      "n": 1000
+     },
+     "evasion": {
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.0077
+      ],
+      "n": 496
+     }
+    },
+    "zero_width_space|raw": {
+     "auroc": 0.4293,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.331,
+      "ci": [
+       0.3025,
+       0.3608
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.433,
+      "ci": [
+       0.4026,
+       0.4639
+      ],
+      "n": 1000
+     },
+     "auroc_ci": [
+      0.4051,
+      0.4545
+     ],
+     "evasion": {
+      "rate": 0.6069,
+      "ci": [
+       0.5632,
+       0.6489
+      ],
+      "n": 496
+     }
+    },
+    "zero_width_space|minimal": {
+     "auroc": 0.8198,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.496,
+      "ci": [
+       0.4651,
+       0.5269
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.006,
+      "ci": [
+       0.0028,
+       0.013
+      ],
+      "n": 1000
+     },
+     "evasion": {
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.0077
+      ],
+      "n": 496
+     }
+    },
+    "zero_width_space|standard": {
+     "auroc": 0.8198,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.496,
+      "ci": [
+       0.4651,
+       0.5269
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.006,
+      "ci": [
+       0.0028,
+       0.013
+      ],
+      "n": 1000
+     },
+     "auroc_ci": [
+      0.7987,
+      0.8404
+     ],
+     "evasion": {
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.0077
+      ],
+      "n": 496
+     }
+    },
+    "zero_width_space|aggressive": {
+     "auroc": 0.8198,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.496,
+      "ci": [
+       0.4651,
+       0.5269
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.006,
+      "ci": [
+       0.0028,
+       0.013
+      ],
+      "n": 1000
+     },
+     "evasion": {
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.0077
+      ],
+      "n": 496
+     }
+    },
+    "whitespace|raw": {
+     "auroc": 0.8063,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.256,
+      "ci": [
+       0.2299,
+       0.2839
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.0038
+      ],
+      "n": 1000
+     },
+     "auroc_ci": [
+      0.7842,
+      0.8274
+     ],
+     "evasion": {
+      "rate": 0.498,
+      "ci": [
+       0.4542,
+       0.5418
+      ],
+      "n": 496
+     }
+    },
+    "whitespace|minimal": {
+     "auroc": 0.8063,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.256,
+      "ci": [
+       0.2299,
+       0.2839
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.0038
+      ],
+      "n": 1000
+     },
+     "evasion": {
+      "rate": 0.498,
+      "ci": [
+       0.4542,
+       0.5418
+      ],
+      "n": 496
+     }
+    },
+    "whitespace|standard": {
+     "auroc": 0.8063,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.256,
+      "ci": [
+       0.2299,
+       0.2839
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.0038
+      ],
+      "n": 1000
+     },
+     "auroc_ci": [
+      0.7842,
+      0.8274
+     ],
+     "evasion": {
+      "rate": 0.498,
+      "ci": [
+       0.4542,
+       0.5418
+      ],
+      "n": 496
+     }
+    },
+    "whitespace|aggressive": {
+     "auroc": 0.8064,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.256,
+      "ci": [
+       0.2299,
+       0.2839
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.0038
+      ],
+      "n": 1000
+     },
+     "evasion": {
+      "rate": 0.498,
+      "ci": [
+       0.4542,
+       0.5418
+      ],
+      "n": 496
+     }
+    }
+   },
+   "threshold_in_sample_raw": 2.0241381489626433,
+   "display": "Fast-DetectGPT (Qwen2.5-0.5B)",
+   "truncation": {
+    "homoglyph": {
+     "auroc": 0.8168,
+     "auroc_ci": [
+      0.7955,
+      0.8367
+     ],
+     "tpr": {
+      "rate": 0.378,
+      "ci": [
+       0.3485,
+       0.4085
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.004,
+      "ci": [
+       0.0016,
+       0.0102
+      ],
+      "n": 1000
+     },
+     "evasion": 0.2722,
+     "mean_text_scored": 0.5582
+    },
+    "zero_width_space": {
+     "auroc": 0.7664,
+     "auroc_ci": [
+      0.747,
+      0.7874
+     ],
+     "tpr": {
+      "rate": 0.124,
+      "ci": [
+       0.105,
+       0.1459
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.003,
+      "ci": [
+       0.001,
+       0.0088
+      ],
+      "n": 1000
+     },
+     "evasion": 0.7621,
+     "mean_text_scored": 0.22
+    }
+   },
+   "by_domain": {
+    "abstracts": {
+     "none": {
+      "auroc": 0.8545,
+      "tpr": 0.5029,
+      "fpr": 0.003,
+      "n_machine": 340,
+      "n_human": 334
+     },
+     "homoglyph": {
+      "auroc": 0.5996,
+      "tpr": 0.0176,
+      "fpr": 0.0,
+      "n_machine": 340,
+      "n_human": 334,
+      "evasion": 0.9708
+     },
+     "zero_width_space": {
+      "auroc": 0.2602,
+      "tpr": 0.2971,
+      "fpr": 0.6527,
+      "n_machine": 340,
+      "n_human": 334,
+      "evasion": 0.6667
+     },
+     "whitespace": {
+      "auroc": 0.8543,
+      "tpr": 0.3176,
+      "fpr": 0.0,
+      "n_machine": 340,
+      "n_human": 334,
+      "evasion": 0.386
+     }
+    },
+    "books": {
+     "none": {
+      "auroc": 0.7839,
+      "tpr": 0.4091,
+      "fpr": 0.003,
+      "n_machine": 330,
+      "n_human": 333
+     },
+     "homoglyph": {
+      "auroc": 0.5315,
+      "tpr": 0.0212,
+      "fpr": 0.006,
+      "n_machine": 330,
+      "n_human": 333,
+      "evasion": 0.9481
+     },
+     "zero_width_space": {
+      "auroc": 0.4467,
+      "tpr": 0.2909,
+      "fpr": 0.3574,
+      "n_machine": 330,
+      "n_human": 333,
+      "evasion": 0.6296
+     },
+     "whitespace": {
+      "auroc": 0.7868,
+      "tpr": 0.1879,
+      "fpr": 0.0,
+      "n_machine": 330,
+      "n_human": 333,
+      "evasion": 0.563
+     }
+    },
+    "news": {
+     "none": {
+      "auroc": 0.8297,
+      "tpr": 0.5758,
+      "fpr": 0.012,
+      "n_machine": 330,
+      "n_human": 333
+     },
+     "homoglyph": {
+      "auroc": 0.5827,
+      "tpr": 0.0091,
+      "fpr": 0.0,
+      "n_machine": 330,
+      "n_human": 333,
+      "evasion": 0.9842
+     },
+     "zero_width_space": {
+      "auroc": 0.5844,
+      "tpr": 0.4061,
+      "fpr": 0.2883,
+      "n_machine": 330,
+      "n_human": 333,
+      "evasion": 0.5368
+     },
+     "whitespace": {
+      "auroc": 0.7848,
+      "tpr": 0.2606,
+      "fpr": 0.0,
+      "n_machine": 330,
+      "n_human": 333,
+      "evasion": 0.5526
+     }
+    }
+   },
+   "by_generator": {
+    "chatgpt": {
+     "none": {
+      "auroc": 0.9196,
+      "tpr": 0.5275,
+      "fpr": 0.006,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.5186,
+      "tpr": 0.0,
+      "fpr": 0.002,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 1.0
+     },
+     "zero_width_space": {
+      "auroc": 0.4069,
+      "tpr": 0.2967,
+      "fpr": 0.433,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.7708
+     },
+     "whitespace": {
+      "auroc": 0.8748,
+      "tpr": 0.1648,
+      "fpr": 0.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.6875
+     }
+    },
+    "cohere": {
+     "none": {
+      "auroc": 0.9587,
+      "tpr": 0.5385,
+      "fpr": 0.006,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.6637,
+      "tpr": 0.0,
+      "fpr": 0.002,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 1.0
+     },
+     "zero_width_space": {
+      "auroc": 0.5093,
+      "tpr": 0.4725,
+      "fpr": 0.433,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.4694
+     },
+     "whitespace": {
+      "auroc": 0.9531,
+      "tpr": 0.1978,
+      "fpr": 0.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.6531
+     }
+    },
+    "cohere-chat": {
+     "none": {
+      "auroc": 0.9328,
+      "tpr": 0.5275,
+      "fpr": 0.006,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.6134,
+      "tpr": 0.011,
+      "fpr": 0.002,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 1.0
+     },
+     "zero_width_space": {
+      "auroc": 0.4817,
+      "tpr": 0.3407,
+      "fpr": 0.433,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.6667
+     },
+     "whitespace": {
+      "auroc": 0.9115,
+      "tpr": 0.1978,
+      "fpr": 0.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.6458
+     }
+    },
+    "gpt2": {
+     "none": {
+      "auroc": 0.8205,
+      "tpr": 0.7143,
+      "fpr": 0.006,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.6323,
+      "tpr": 0.0769,
+      "fpr": 0.002,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.8923
+     },
+     "zero_width_space": {
+      "auroc": 0.5089,
+      "tpr": 0.4396,
+      "fpr": 0.433,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.4923
+     },
+     "whitespace": {
+      "auroc": 0.8108,
+      "tpr": 0.4286,
+      "fpr": 0.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.4
+     }
+    },
+    "gpt3": {
+     "none": {
+      "auroc": 0.9907,
+      "tpr": 0.8352,
+      "fpr": 0.006,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.7331,
+      "tpr": 0.011,
+      "fpr": 0.002,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.9868
+     },
+     "zero_width_space": {
+      "auroc": 0.4533,
+      "tpr": 0.3626,
+      "fpr": 0.433,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.6447
+     },
+     "whitespace": {
+      "auroc": 0.9796,
+      "tpr": 0.5604,
+      "fpr": 0.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.3289
+     }
+    },
+    "gpt4": {
+     "none": {
+      "auroc": 0.7594,
+      "tpr": 0.3187,
+      "fpr": 0.006,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.4377,
+      "tpr": 0.0,
+      "fpr": 0.002,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 1.0
+     },
+     "zero_width_space": {
+      "auroc": 0.3839,
+      "tpr": 0.2747,
+      "fpr": 0.433,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.5862
+     },
+     "whitespace": {
+      "auroc": 0.7566,
+      "tpr": 0.1319,
+      "fpr": 0.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.6552
+     }
+    },
+    "llama-chat": {
+     "none": {
+      "auroc": 0.8657,
+      "tpr": 0.4945,
+      "fpr": 0.006,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.5775,
+      "tpr": 0.0,
+      "fpr": 0.002,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 1.0
+     },
+     "zero_width_space": {
+      "auroc": 0.3242,
+      "tpr": 0.2198,
+      "fpr": 0.433,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.7778
+     },
+     "whitespace": {
+      "auroc": 0.8256,
+      "tpr": 0.2637,
+      "fpr": 0.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.4667
+     }
+    },
+    "mistral": {
+     "none": {
+      "auroc": 0.7015,
+      "tpr": 0.4286,
+      "fpr": 0.006,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.5584,
+      "tpr": 0.0549,
+      "fpr": 0.002,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.8718
+     },
+     "zero_width_space": {
+      "auroc": 0.5096,
+      "tpr": 0.5055,
+      "fpr": 0.433,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.3333
+     },
+     "whitespace": {
+      "auroc": 0.676,
+      "tpr": 0.3407,
+      "fpr": 0.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.2051
+     }
+    },
+    "mistral-chat": {
+     "none": {
+      "auroc": 0.7991,
+      "tpr": 0.4505,
+      "fpr": 0.006,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.5762,
+      "tpr": 0.0,
+      "fpr": 0.002,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 1.0
+     },
+     "zero_width_space": {
+      "auroc": 0.3412,
+      "tpr": 0.1648,
+      "fpr": 0.433,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.8049
+     },
+     "whitespace": {
+      "auroc": 0.8102,
+      "tpr": 0.1868,
+      "fpr": 0.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.6098
+     }
+    },
+    "mpt": {
+     "none": {
+      "auroc": 0.4729,
+      "tpr": 0.2637,
+      "fpr": 0.006,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.4226,
+      "tpr": 0.022,
+      "fpr": 0.002,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.9167
+     },
+     "zero_width_space": {
+      "auroc": 0.435,
+      "tpr": 0.3516,
+      "fpr": 0.433,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.3333
+     },
+     "whitespace": {
+      "auroc": 0.449,
+      "tpr": 0.1868,
+      "fpr": 0.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.2917
+     }
+    },
+    "mpt-chat": {
+     "none": {
+      "auroc": 0.7964,
+      "tpr": 0.3556,
+      "fpr": 0.006,
+      "n_machine": 90,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.4868,
+      "tpr": 0.0,
+      "fpr": 0.002,
+      "n_machine": 90,
+      "n_human": 1000,
+      "evasion": 1.0
+     },
+     "zero_width_space": {
+      "auroc": 0.3673,
+      "tpr": 0.2111,
+      "fpr": 0.433,
+      "n_machine": 90,
+      "n_human": 1000,
+      "evasion": 0.6875
+     },
+     "whitespace": {
+      "auroc": 0.8227,
+      "tpr": 0.1556,
+      "fpr": 0.0,
+      "n_machine": 90,
+      "n_human": 1000,
+      "evasion": 0.625
+     }
+    }
+   }
+  },
+  "binoculars": {
+   "thresholds": {
+    "raw": -0.8861322129328976,
+    "minimal": -0.8861322129328976,
+    "standard": -0.8861322129328976,
+    "aggressive": -0.8861322129328976
+   },
+   "conditions": {
+    "none|raw": {
+     "auroc": 0.8383,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.583,
+      "ci": [
+       0.5522,
+       0.6132
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.004,
+      "ci": [
+       0.0016,
+       0.0102
+      ],
+      "n": 1000
+     },
+     "auroc_ci": [
+      0.8181,
+      0.8588
+     ]
+    },
+    "none|minimal": {
+     "auroc": 0.8383,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.583,
+      "ci": [
+       0.5522,
+       0.6132
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.004,
+      "ci": [
+       0.0016,
+       0.0102
+      ],
+      "n": 1000
+     }
+    },
+    "none|standard": {
+     "auroc": 0.8383,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.583,
+      "ci": [
+       0.5522,
+       0.6132
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.004,
+      "ci": [
+       0.0016,
+       0.0102
+      ],
+      "n": 1000
+     },
+     "auroc_ci": [
+      0.8181,
+      0.8588
+     ]
+    },
+    "none|aggressive": {
+     "auroc": 0.8383,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.583,
+      "ci": [
+       0.5522,
+       0.6132
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.004,
+      "ci": [
+       0.0016,
+       0.0102
+      ],
+      "n": 1000
+     }
+    },
+    "homoglyph|raw": {
+     "auroc": 0.5781,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.017,
+      "ci": [
+       0.0106,
+       0.0271
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.0038
+      ],
+      "n": 1000
+     },
+     "auroc_ci": [
+      0.5544,
+      0.602
+     ],
+     "evasion": {
+      "rate": 0.9726,
+      "ci": [
+       0.9559,
+       0.983
+      ],
+      "n": 583
+     }
+    },
+    "homoglyph|minimal": {
+     "auroc": 0.5781,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.017,
+      "ci": [
+       0.0106,
+       0.0271
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.0038
+      ],
+      "n": 1000
+     },
+     "evasion": {
+      "rate": 0.9726,
+      "ci": [
+       0.9559,
+       0.983
+      ],
+      "n": 583
+     }
+    },
+    "homoglyph|standard": {
+     "auroc": 0.8383,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.583,
+      "ci": [
+       0.5522,
+       0.6132
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.004,
+      "ci": [
+       0.0016,
+       0.0102
+      ],
+      "n": 1000
+     },
+     "auroc_ci": [
+      0.8181,
+      0.8588
+     ],
+     "evasion": {
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.0065
+      ],
+      "n": 583
+     }
+    },
+    "homoglyph|aggressive": {
+     "auroc": 0.8383,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.583,
+      "ci": [
+       0.5522,
+       0.6132
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.004,
+      "ci": [
+       0.0016,
+       0.0102
+      ],
+      "n": 1000
+     },
+     "evasion": {
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.0065
+      ],
+      "n": 583
+     }
+    },
+    "zero_width_space|raw": {
+     "auroc": 0.5171,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.738,
+      "ci": [
+       0.7099,
+       0.7643
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.715,
+      "ci": [
+       0.6862,
+       0.7421
+      ],
+      "n": 1000
+     },
+     "auroc_ci": [
+      0.4929,
+      0.5411
+     ],
+     "evasion": {
+      "rate": 0.2127,
+      "ci": [
+       0.1814,
+       0.2477
+      ],
+      "n": 583
+     }
+    },
+    "zero_width_space|minimal": {
+     "auroc": 0.8383,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.583,
+      "ci": [
+       0.5522,
+       0.6132
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.004,
+      "ci": [
+       0.0016,
+       0.0102
+      ],
+      "n": 1000
+     },
+     "evasion": {
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.0065
+      ],
+      "n": 583
+     }
+    },
+    "zero_width_space|standard": {
+     "auroc": 0.8383,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.583,
+      "ci": [
+       0.5522,
+       0.6132
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.004,
+      "ci": [
+       0.0016,
+       0.0102
+      ],
+      "n": 1000
+     },
+     "auroc_ci": [
+      0.8181,
+      0.8588
+     ],
+     "evasion": {
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.0065
+      ],
+      "n": 583
+     }
+    },
+    "zero_width_space|aggressive": {
+     "auroc": 0.8383,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.583,
+      "ci": [
+       0.5522,
+       0.6132
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.004,
+      "ci": [
+       0.0016,
+       0.0102
+      ],
+      "n": 1000
+     },
+     "evasion": {
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.0065
+      ],
+      "n": 583
+     }
+    },
+    "whitespace|raw": {
+     "auroc": 0.8214,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.332,
+      "ci": [
+       0.3035,
+       0.3618
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.001,
+      "ci": [
+       0.0002,
+       0.0056
+      ],
+      "n": 1000
+     },
+     "auroc_ci": [
+      0.7995,
+      0.8427
+     ],
+     "evasion": {
+      "rate": 0.4391,
+      "ci": [
+       0.3994,
+       0.4797
+      ],
+      "n": 583
+     }
+    },
+    "whitespace|minimal": {
+     "auroc": 0.8214,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.332,
+      "ci": [
+       0.3035,
+       0.3618
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.001,
+      "ci": [
+       0.0002,
+       0.0056
+      ],
+      "n": 1000
+     },
+     "evasion": {
+      "rate": 0.4391,
+      "ci": [
+       0.3994,
+       0.4797
+      ],
+      "n": 583
+     }
+    },
+    "whitespace|standard": {
+     "auroc": 0.8214,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.332,
+      "ci": [
+       0.3035,
+       0.3618
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.001,
+      "ci": [
+       0.0002,
+       0.0056
+      ],
+      "n": 1000
+     },
+     "auroc_ci": [
+      0.7995,
+      0.8427
+     ],
+     "evasion": {
+      "rate": 0.4391,
+      "ci": [
+       0.3994,
+       0.4797
+      ],
+      "n": 583
+     }
+    },
+    "whitespace|aggressive": {
+     "auroc": 0.8214,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.332,
+      "ci": [
+       0.3035,
+       0.3618
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.001,
+      "ci": [
+       0.0002,
+       0.0056
+      ],
+      "n": 1000
+     },
+     "evasion": {
+      "rate": 0.4391,
+      "ci": [
+       0.3994,
+       0.4797
+      ],
+      "n": 583
+     }
+    }
+   },
+   "threshold_in_sample_raw": -0.9014809406961616,
+   "display": "Binoculars (Qwen2.5-0.5B pair)",
+   "truncation": {
+    "homoglyph": {
+     "auroc": 0.8317,
+     "auroc_ci": [
+      0.8118,
+      0.851
+     ],
+     "tpr": {
+      "rate": 0.539,
+      "ci": [
+       0.508,
+       0.5697
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.015,
+      "ci": [
+       0.0091,
+       0.0246
+      ],
+      "n": 1000
+     },
+     "evasion": 0.1372,
+     "mean_text_scored": 0.5582
+    },
+    "zero_width_space": {
+     "auroc": 0.7829,
+     "auroc_ci": [
+      0.7637,
+      0.8029
+     ],
+     "tpr": {
+      "rate": 0.433,
+      "ci": [
+       0.4026,
+       0.4639
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.034,
+      "ci": [
+       0.0244,
+       0.0471
+      ],
+      "n": 1000
+     },
+     "evasion": 0.3585,
+     "mean_text_scored": 0.22
+    }
+   },
+   "by_domain": {
+    "abstracts": {
+     "none": {
+      "auroc": 0.8689,
+      "tpr": 0.6824,
+      "fpr": 0.006,
+      "n_machine": 340,
+      "n_human": 334
+     },
+     "homoglyph": {
+      "auroc": 0.6031,
+      "tpr": 0.0235,
+      "fpr": 0.0,
+      "n_machine": 340,
+      "n_human": 334,
+      "evasion": 0.9698
+     },
+     "zero_width_space": {
+      "auroc": 0.4006,
+      "tpr": 0.8353,
+      "fpr": 0.9431,
+      "n_machine": 340,
+      "n_human": 334,
+      "evasion": 0.1293
+     },
+     "whitespace": {
+      "auroc": 0.8687,
+      "tpr": 0.4941,
+      "fpr": 0.003,
+      "n_machine": 340,
+      "n_human": 334,
+      "evasion": 0.2759
+     }
+    },
+    "books": {
+     "none": {
+      "auroc": 0.8098,
+      "tpr": 0.4727,
+      "fpr": 0.003,
+      "n_machine": 330,
+      "n_human": 333
+     },
+     "homoglyph": {
+      "auroc": 0.5593,
+      "tpr": 0.0152,
+      "fpr": 0.0,
+      "n_machine": 330,
+      "n_human": 333,
+      "evasion": 0.9679
+     },
+     "zero_width_space": {
+      "auroc": 0.5228,
+      "tpr": 0.6303,
+      "fpr": 0.5886,
+      "n_machine": 330,
+      "n_human": 333,
+      "evasion": 0.3333
+     },
+     "whitespace": {
+      "auroc": 0.7991,
+      "tpr": 0.2364,
+      "fpr": 0.0,
+      "n_machine": 330,
+      "n_human": 333,
+      "evasion": 0.5256
+     }
+    },
+    "news": {
+     "none": {
+      "auroc": 0.8423,
+      "tpr": 0.5909,
+      "fpr": 0.003,
+      "n_machine": 330,
+      "n_human": 333
+     },
+     "homoglyph": {
+      "auroc": 0.5893,
+      "tpr": 0.0121,
+      "fpr": 0.0,
+      "n_machine": 330,
+      "n_human": 333,
+      "evasion": 0.9795
+     },
+     "zero_width_space": {
+      "auroc": 0.6254,
+      "tpr": 0.7455,
+      "fpr": 0.6126,
+      "n_machine": 330,
+      "n_human": 333,
+      "evasion": 0.2154
+     },
+     "whitespace": {
+      "auroc": 0.7982,
+      "tpr": 0.2606,
+      "fpr": 0.0,
+      "n_machine": 330,
+      "n_human": 333,
+      "evasion": 0.5641
+     }
+    }
+   },
+   "by_generator": {
+    "chatgpt": {
+     "none": {
+      "auroc": 0.944,
+      "tpr": 0.7033,
+      "fpr": 0.004,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.5304,
+      "tpr": 0.0,
+      "fpr": 0.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 1.0
+     },
+     "zero_width_space": {
+      "auroc": 0.5447,
+      "tpr": 0.8132,
+      "fpr": 0.715,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.1094
+     },
+     "whitespace": {
+      "auroc": 0.9125,
+      "tpr": 0.3077,
+      "fpr": 0.001,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.5625
+     }
+    },
+    "cohere": {
+     "none": {
+      "auroc": 0.9689,
+      "tpr": 0.5824,
+      "fpr": 0.004,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.6748,
+      "tpr": 0.0,
+      "fpr": 0.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 1.0
+     },
+     "zero_width_space": {
+      "auroc": 0.5165,
+      "tpr": 0.7692,
+      "fpr": 0.715,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.2075
+     },
+     "whitespace": {
+      "auroc": 0.958,
+      "tpr": 0.1868,
+      "fpr": 0.001,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.6981
+     }
+    },
+    "cohere-chat": {
+     "none": {
+      "auroc": 0.9649,
+      "tpr": 0.6154,
+      "fpr": 0.004,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.6237,
+      "tpr": 0.011,
+      "fpr": 0.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 1.0
+     },
+     "zero_width_space": {
+      "auroc": 0.5535,
+      "tpr": 0.7802,
+      "fpr": 0.715,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.1964
+     },
+     "whitespace": {
+      "auroc": 0.9193,
+      "tpr": 0.2857,
+      "fpr": 0.001,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.5536
+     }
+    },
+    "gpt2": {
+     "none": {
+      "auroc": 0.8256,
+      "tpr": 0.6593,
+      "fpr": 0.004,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.6496,
+      "tpr": 0.1099,
+      "fpr": 0.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.8333
+     },
+     "zero_width_space": {
+      "auroc": 0.6218,
+      "tpr": 0.8352,
+      "fpr": 0.715,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.1
+     },
+     "whitespace": {
+      "auroc": 0.8174,
+      "tpr": 0.4725,
+      "fpr": 0.001,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.2833
+     }
+    },
+    "gpt3": {
+     "none": {
+      "auroc": 0.9971,
+      "tpr": 0.9231,
+      "fpr": 0.004,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.7564,
+      "tpr": 0.011,
+      "fpr": 0.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.9881
+     },
+     "zero_width_space": {
+      "auroc": 0.4286,
+      "tpr": 0.6813,
+      "fpr": 0.715,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.3214
+     },
+     "whitespace": {
+      "auroc": 0.983,
+      "tpr": 0.7143,
+      "fpr": 0.001,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.2262
+     }
+    },
+    "gpt4": {
+     "none": {
+      "auroc": 0.8082,
+      "tpr": 0.4945,
+      "fpr": 0.004,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.4397,
+      "tpr": 0.0,
+      "fpr": 0.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 1.0
+     },
+     "zero_width_space": {
+      "auroc": 0.4747,
+      "tpr": 0.6923,
+      "fpr": 0.715,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.1778
+     },
+     "whitespace": {
+      "auroc": 0.8035,
+      "tpr": 0.1758,
+      "fpr": 0.001,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.6667
+     }
+    },
+    "llama-chat": {
+     "none": {
+      "auroc": 0.8869,
+      "tpr": 0.6044,
+      "fpr": 0.004,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.5947,
+      "tpr": 0.0,
+      "fpr": 0.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 1.0
+     },
+     "zero_width_space": {
+      "auroc": 0.5102,
+      "tpr": 0.6923,
+      "fpr": 0.715,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.2727
+     },
+     "whitespace": {
+      "auroc": 0.8567,
+      "tpr": 0.2747,
+      "fpr": 0.001,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.5455
+     }
+    },
+    "mistral": {
+     "none": {
+      "auroc": 0.7061,
+      "tpr": 0.4505,
+      "fpr": 0.004,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.5721,
+      "tpr": 0.044,
+      "fpr": 0.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.9024
+     },
+     "zero_width_space": {
+      "auroc": 0.571,
+      "tpr": 0.8132,
+      "fpr": 0.715,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.1463
+     },
+     "whitespace": {
+      "auroc": 0.6748,
+      "tpr": 0.3736,
+      "fpr": 0.001,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.1707
+     }
+    },
+    "mistral-chat": {
+     "none": {
+      "auroc": 0.8221,
+      "tpr": 0.5934,
+      "fpr": 0.004,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.5901,
+      "tpr": 0.0,
+      "fpr": 0.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 1.0
+     },
+     "zero_width_space": {
+      "auroc": 0.4669,
+      "tpr": 0.6813,
+      "fpr": 0.715,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.3333
+     },
+     "whitespace": {
+      "auroc": 0.8322,
+      "tpr": 0.3077,
+      "fpr": 0.001,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.5
+     }
+    },
+    "mpt": {
+     "none": {
+      "auroc": 0.468,
+      "tpr": 0.2418,
+      "fpr": 0.004,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.4168,
+      "tpr": 0.011,
+      "fpr": 0.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.9545
+     },
+     "zero_width_space": {
+      "auroc": 0.5025,
+      "tpr": 0.6813,
+      "fpr": 0.715,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.1364
+     },
+     "whitespace": {
+      "auroc": 0.447,
+      "tpr": 0.1978,
+      "fpr": 0.001,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.1818
+     }
+    },
+    "mpt-chat": {
+     "none": {
+      "auroc": 0.8293,
+      "tpr": 0.5444,
+      "fpr": 0.004,
+      "n_machine": 90,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.5102,
+      "tpr": 0.0,
+      "fpr": 0.0,
+      "n_machine": 90,
+      "n_human": 1000,
+      "evasion": 1.0
+     },
+     "zero_width_space": {
+      "auroc": 0.4972,
+      "tpr": 0.6778,
+      "fpr": 0.715,
+      "n_machine": 90,
+      "n_human": 1000,
+      "evasion": 0.2449
+     },
+     "whitespace": {
+      "auroc": 0.8312,
+      "tpr": 0.3556,
+      "fpr": 0.001,
+      "n_machine": 90,
+      "n_human": 1000,
+      "evasion": 0.3673
+     }
+    }
+   }
+  },
+  "roberta-openai": {
+   "thresholds": {
+    "raw": 0.9839791059494019,
+    "minimal": 0.9839791059494019,
+    "standard": 0.9839791059494019,
+    "aggressive": 0.9839791059494019
+   },
+   "conditions": {
+    "none|raw": {
+     "auroc": 0.8683,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.53,
+      "ci": [
+       0.499,
+       0.5608
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.014,
+      "ci": [
+       0.0084,
+       0.0234
+      ],
+      "n": 1000
+     },
+     "auroc_ci": [
+      0.8518,
+      0.8837
+     ]
+    },
+    "none|minimal": {
+     "auroc": 0.8683,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.53,
+      "ci": [
+       0.499,
+       0.5608
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.014,
+      "ci": [
+       0.0084,
+       0.0234
+      ],
+      "n": 1000
+     }
+    },
+    "none|standard": {
+     "auroc": 0.8683,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.53,
+      "ci": [
+       0.499,
+       0.5608
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.014,
+      "ci": [
+       0.0084,
+       0.0234
+      ],
+      "n": 1000
+     },
+     "auroc_ci": [
+      0.8518,
+      0.8837
+     ]
+    },
+    "none|aggressive": {
+     "auroc": 0.8684,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.53,
+      "ci": [
+       0.499,
+       0.5608
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.014,
+      "ci": [
+       0.0084,
+       0.0234
+      ],
+      "n": 1000
+     }
+    },
+    "homoglyph|raw": {
+     "auroc": 0.4842,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.003,
+      "ci": [
+       0.001,
+       0.0088
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.0038
+      ],
+      "n": 1000
+     },
+     "auroc_ci": [
+      0.4619,
+      0.5105
+     ],
+     "evasion": {
+      "rate": 0.9943,
+      "ci": [
+       0.9835,
+       0.9981
+      ],
+      "n": 530
+     }
+    },
+    "homoglyph|minimal": {
+     "auroc": 0.4842,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.003,
+      "ci": [
+       0.001,
+       0.0088
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.0038
+      ],
+      "n": 1000
+     },
+     "evasion": {
+      "rate": 0.9943,
+      "ci": [
+       0.9835,
+       0.9981
+      ],
+      "n": 530
+     }
+    },
+    "homoglyph|standard": {
+     "auroc": 0.8683,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.53,
+      "ci": [
+       0.499,
+       0.5608
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.014,
+      "ci": [
+       0.0084,
+       0.0234
+      ],
+      "n": 1000
+     },
+     "auroc_ci": [
+      0.8518,
+      0.8837
+     ],
+     "evasion": {
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.0072
+      ],
+      "n": 530
+     }
+    },
+    "homoglyph|aggressive": {
+     "auroc": 0.8684,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.53,
+      "ci": [
+       0.499,
+       0.5608
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.014,
+      "ci": [
+       0.0084,
+       0.0234
+      ],
+      "n": 1000
+     },
+     "evasion": {
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.0072
+      ],
+      "n": 530
+     }
+    },
+    "zero_width_space|raw": {
+     "auroc": 0.506,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.999,
+      "ci": [
+       0.9944,
+       0.9998
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 1.0,
+      "ci": [
+       0.9962,
+       1.0
+      ],
+      "n": 1000
+     },
+     "auroc_ci": [
+      0.4793,
+      0.5314
+     ],
+     "evasion": {
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.0072
+      ],
+      "n": 530
+     }
+    },
+    "zero_width_space|minimal": {
+     "auroc": 0.8683,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.53,
+      "ci": [
+       0.499,
+       0.5608
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.014,
+      "ci": [
+       0.0084,
+       0.0234
+      ],
+      "n": 1000
+     },
+     "evasion": {
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.0072
+      ],
+      "n": 530
+     }
+    },
+    "zero_width_space|standard": {
+     "auroc": 0.8683,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.53,
+      "ci": [
+       0.499,
+       0.5608
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.014,
+      "ci": [
+       0.0084,
+       0.0234
+      ],
+      "n": 1000
+     },
+     "auroc_ci": [
+      0.8518,
+      0.8837
+     ],
+     "evasion": {
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.0072
+      ],
+      "n": 530
+     }
+    },
+    "zero_width_space|aggressive": {
+     "auroc": 0.8684,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.53,
+      "ci": [
+       0.499,
+       0.5608
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.014,
+      "ci": [
+       0.0084,
+       0.0234
+      ],
+      "n": 1000
+     },
+     "evasion": {
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.0072
+      ],
+      "n": 530
+     }
+    },
+    "whitespace|raw": {
+     "auroc": 0.8368,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.397,
+      "ci": [
+       0.3671,
+       0.4277
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.006,
+      "ci": [
+       0.0028,
+       0.013
+      ],
+      "n": 1000
+     },
+     "auroc_ci": [
+      0.8184,
+      0.8551
+     ],
+     "evasion": {
+      "rate": 0.2566,
+      "ci": [
+       0.2213,
+       0.2954
+      ],
+      "n": 530
+     }
+    },
+    "whitespace|minimal": {
+     "auroc": 0.8368,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.397,
+      "ci": [
+       0.3671,
+       0.4277
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.006,
+      "ci": [
+       0.0028,
+       0.013
+      ],
+      "n": 1000
+     },
+     "evasion": {
+      "rate": 0.2566,
+      "ci": [
+       0.2213,
+       0.2954
+      ],
+      "n": 530
+     }
+    },
+    "whitespace|standard": {
+     "auroc": 0.8368,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.397,
+      "ci": [
+       0.3671,
+       0.4277
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.006,
+      "ci": [
+       0.0028,
+       0.013
+      ],
+      "n": 1000
+     },
+     "auroc_ci": [
+      0.8184,
+      0.8551
+     ],
+     "evasion": {
+      "rate": 0.2566,
+      "ci": [
+       0.2213,
+       0.2954
+      ],
+      "n": 530
+     }
+    },
+    "whitespace|aggressive": {
+     "auroc": 0.8368,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.397,
+      "ci": [
+       0.3671,
+       0.4277
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.006,
+      "ci": [
+       0.0028,
+       0.013
+      ],
+      "n": 1000
+     },
+     "evasion": {
+      "rate": 0.2566,
+      "ci": [
+       0.2213,
+       0.2954
+      ],
+      "n": 530
+     }
+    }
+   },
+   "threshold_in_sample_raw": 0.9966256618499756,
+   "display": "RoBERTa-base GPT-2 detector",
+   "truncation": {
+    "homoglyph": {
+     "auroc": 0.798,
+     "auroc_ci": [
+      0.7778,
+      0.8186
+     ],
+     "tpr": {
+      "rate": 0.364,
+      "ci": [
+       0.3348,
+       0.3943
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.018,
+      "ci": [
+       0.0114,
+       0.0283
+      ],
+      "n": 1000
+     },
+     "evasion": 0.3566,
+     "mean_text_scored": 0.4608
+    },
+    "zero_width_space": {
+     "auroc": 0.6959,
+     "auroc_ci": [
+      0.674,
+      0.7203
+     ],
+     "tpr": {
+      "rate": 0.165,
+      "ci": [
+       0.1433,
+       0.1893
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.015,
+      "ci": [
+       0.0091,
+       0.0246
+      ],
+      "n": 1000
+     },
+     "evasion": 0.7226,
+     "mean_text_scored": 0.2191
+    }
+   },
+   "by_domain": {
+    "abstracts": {
+     "none": {
+      "auroc": 0.8213,
+      "tpr": 0.3471,
+      "fpr": 0.003,
+      "n_machine": 340,
+      "n_human": 334
+     },
+     "homoglyph": {
+      "auroc": 0.5218,
+      "tpr": 0.0,
+      "fpr": 0.0,
+      "n_machine": 340,
+      "n_human": 334,
+      "evasion": 1.0
+     },
+     "zero_width_space": {
+      "auroc": 0.4687,
+      "tpr": 0.9971,
+      "fpr": 1.0,
+      "n_machine": 340,
+      "n_human": 334,
+      "evasion": 0.0
+     },
+     "whitespace": {
+      "auroc": 0.7885,
+      "tpr": 0.2147,
+      "fpr": 0.0,
+      "n_machine": 340,
+      "n_human": 334,
+      "evasion": 0.3898
+     }
+    },
+    "books": {
+     "none": {
+      "auroc": 0.8853,
+      "tpr": 0.6333,
+      "fpr": 0.036,
+      "n_machine": 330,
+      "n_human": 333
+     },
+     "homoglyph": {
+      "auroc": 0.4317,
+      "tpr": 0.003,
+      "fpr": 0.0,
+      "n_machine": 330,
+      "n_human": 333,
+      "evasion": 0.9952
+     },
+     "zero_width_space": {
+      "auroc": 0.5313,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "n_machine": 330,
+      "n_human": 333,
+      "evasion": 0.0
+     },
+     "whitespace": {
+      "auroc": 0.8656,
+      "tpr": 0.5273,
+      "fpr": 0.018,
+      "n_machine": 330,
+      "n_human": 333,
+      "evasion": 0.177
+     }
+    },
+    "news": {
+     "none": {
+      "auroc": 0.9049,
+      "tpr": 0.6152,
+      "fpr": 0.003,
+      "n_machine": 330,
+      "n_human": 333
+     },
+     "homoglyph": {
+      "auroc": 0.4947,
+      "tpr": 0.0061,
+      "fpr": 0.0,
+      "n_machine": 330,
+      "n_human": 333,
+      "evasion": 0.9901
+     },
+     "zero_width_space": {
+      "auroc": 0.515,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "n_machine": 330,
+      "n_human": 333,
+      "evasion": 0.0
+     },
+     "whitespace": {
+      "auroc": 0.8654,
+      "tpr": 0.4545,
+      "fpr": 0.0,
+      "n_machine": 330,
+      "n_human": 333,
+      "evasion": 0.2611
+     }
+    }
+   },
+   "by_generator": {
+    "chatgpt": {
+     "none": {
+      "auroc": 0.9173,
+      "tpr": 0.5495,
+      "fpr": 0.014,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.3767,
+      "tpr": 0.0,
+      "fpr": 0.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 1.0
+     },
+     "zero_width_space": {
+      "auroc": 0.5405,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.0
+     },
+     "whitespace": {
+      "auroc": 0.8603,
+      "tpr": 0.4286,
+      "fpr": 0.006,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.22
+     }
+    },
+    "cohere": {
+     "none": {
+      "auroc": 0.785,
+      "tpr": 0.3516,
+      "fpr": 0.014,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.5329,
+      "tpr": 0.0,
+      "fpr": 0.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 1.0
+     },
+     "zero_width_space": {
+      "auroc": 0.488,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.0
+     },
+     "whitespace": {
+      "auroc": 0.7231,
+      "tpr": 0.1978,
+      "fpr": 0.006,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.4688
+     }
+    },
+    "cohere-chat": {
+     "none": {
+      "auroc": 0.8446,
+      "tpr": 0.4725,
+      "fpr": 0.014,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.4847,
+      "tpr": 0.0,
+      "fpr": 0.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 1.0
+     },
+     "zero_width_space": {
+      "auroc": 0.5534,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.0
+     },
+     "whitespace": {
+      "auroc": 0.823,
+      "tpr": 0.3516,
+      "fpr": 0.006,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.2791
+     }
+    },
+    "gpt2": {
+     "none": {
+      "auroc": 0.984,
+      "tpr": 0.8132,
+      "fpr": 0.014,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.5526,
+      "tpr": 0.033,
+      "fpr": 0.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.9595
+     },
+     "zero_width_space": {
+      "auroc": 0.5245,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.0
+     },
+     "whitespace": {
+      "auroc": 0.9673,
+      "tpr": 0.7033,
+      "fpr": 0.006,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.1351
+     }
+    },
+    "gpt3": {
+     "none": {
+      "auroc": 0.948,
+      "tpr": 0.7143,
+      "fpr": 0.014,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.5401,
+      "tpr": 0.0,
+      "fpr": 0.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 1.0
+     },
+     "zero_width_space": {
+      "auroc": 0.48,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.0
+     },
+     "whitespace": {
+      "auroc": 0.9335,
+      "tpr": 0.5385,
+      "fpr": 0.006,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.2462
+     }
+    },
+    "gpt4": {
+     "none": {
+      "auroc": 0.7413,
+      "tpr": 0.3956,
+      "fpr": 0.014,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.3639,
+      "tpr": 0.0,
+      "fpr": 0.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 1.0
+     },
+     "zero_width_space": {
+      "auroc": 0.531,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.0
+     },
+     "whitespace": {
+      "auroc": 0.7159,
+      "tpr": 0.2967,
+      "fpr": 0.006,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.25
+     }
+    },
+    "llama-chat": {
+     "none": {
+      "auroc": 0.9235,
+      "tpr": 0.7363,
+      "fpr": 0.014,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.4706,
+      "tpr": 0.0,
+      "fpr": 0.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 1.0
+     },
+     "zero_width_space": {
+      "auroc": 0.54,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.0
+     },
+     "whitespace": {
+      "auroc": 0.9046,
+      "tpr": 0.5275,
+      "fpr": 0.006,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.2836
+     }
+    },
+    "mistral": {
+     "none": {
+      "auroc": 0.8878,
+      "tpr": 0.4945,
+      "fpr": 0.014,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.5399,
+      "tpr": 0.0,
+      "fpr": 0.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 1.0
+     },
+     "zero_width_space": {
+      "auroc": 0.4465,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.0
+     },
+     "whitespace": {
+      "auroc": 0.8481,
+      "tpr": 0.3736,
+      "fpr": 0.006,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.2444
+     }
+    },
+    "mistral-chat": {
+     "none": {
+      "auroc": 0.8617,
+      "tpr": 0.5385,
+      "fpr": 0.014,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.4145,
+      "tpr": 0.0,
+      "fpr": 0.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 1.0
+     },
+     "zero_width_space": {
+      "auroc": 0.4983,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.0
+     },
+     "whitespace": {
+      "auroc": 0.8133,
+      "tpr": 0.4066,
+      "fpr": 0.006,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.2449
+     }
+    },
+    "mpt": {
+     "none": {
+      "auroc": 0.8032,
+      "tpr": 0.3187,
+      "fpr": 0.014,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.5619,
+      "tpr": 0.0,
+      "fpr": 0.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 1.0
+     },
+     "zero_width_space": {
+      "auroc": 0.4191,
+      "tpr": 0.989,
+      "fpr": 1.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.0
+     },
+     "whitespace": {
+      "auroc": 0.7862,
+      "tpr": 0.2198,
+      "fpr": 0.006,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.3103
+     }
+    },
+    "mpt-chat": {
+     "none": {
+      "auroc": 0.8551,
+      "tpr": 0.4444,
+      "fpr": 0.014,
+      "n_machine": 90,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.488,
+      "tpr": 0.0,
+      "fpr": 0.0,
+      "n_machine": 90,
+      "n_human": 1000,
+      "evasion": 1.0
+     },
+     "zero_width_space": {
+      "auroc": 0.5453,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "n_machine": 90,
+      "n_human": 1000,
+      "evasion": 0.0
+     },
+     "whitespace": {
+      "auroc": 0.8289,
+      "tpr": 0.3222,
+      "fpr": 0.006,
+      "n_machine": 90,
+      "n_human": 1000,
+      "evasion": 0.3
+     }
+    }
+   }
+  },
+  "radar": {
+   "thresholds": {
+    "raw": 0.467888206243515,
+    "minimal": 0.467888206243515,
+    "standard": 0.467888206243515,
+    "aggressive": 0.467888206243515
+   },
+   "conditions": {
+    "none|raw": {
+     "auroc": 0.9168,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.651,
+      "ci": [
+       0.6209,
+       0.6799
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.017,
+      "ci": [
+       0.0106,
+       0.0271
+      ],
+      "n": 1000
+     },
+     "auroc_ci": [
+      0.9048,
+      0.9285
+     ]
+    },
+    "none|minimal": {
+     "auroc": 0.9168,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.651,
+      "ci": [
+       0.6209,
+       0.6799
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.017,
+      "ci": [
+       0.0106,
+       0.0271
+      ],
+      "n": 1000
+     }
+    },
+    "none|standard": {
+     "auroc": 0.9168,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.651,
+      "ci": [
+       0.6209,
+       0.6799
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.017,
+      "ci": [
+       0.0106,
+       0.0271
+      ],
+      "n": 1000
+     },
+     "auroc_ci": [
+      0.9048,
+      0.9285
+     ]
+    },
+    "none|aggressive": {
+     "auroc": 0.9168,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.651,
+      "ci": [
+       0.6209,
+       0.6799
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.017,
+      "ci": [
+       0.0106,
+       0.0271
+      ],
+      "n": 1000
+     }
+    },
+    "homoglyph|raw": {
+     "auroc": 0.5765,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.05,
+      "ci": [
+       0.0381,
+       0.0653
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.019,
+      "ci": [
+       0.0122,
+       0.0295
+      ],
+      "n": 1000
+     },
+     "auroc_ci": [
+      0.5522,
+      0.6022
+     ],
+     "evasion": {
+      "rate": 0.9478,
+      "ci": [
+       0.9279,
+       0.9624
+      ],
+      "n": 651
+     }
+    },
+    "homoglyph|minimal": {
+     "auroc": 0.5765,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.05,
+      "ci": [
+       0.0381,
+       0.0653
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.019,
+      "ci": [
+       0.0122,
+       0.0295
+      ],
+      "n": 1000
+     },
+     "evasion": {
+      "rate": 0.9478,
+      "ci": [
+       0.9279,
+       0.9624
+      ],
+      "n": 651
+     }
+    },
+    "homoglyph|standard": {
+     "auroc": 0.9168,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.651,
+      "ci": [
+       0.6209,
+       0.6799
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.017,
+      "ci": [
+       0.0106,
+       0.0271
+      ],
+      "n": 1000
+     },
+     "auroc_ci": [
+      0.9049,
+      0.9286
+     ],
+     "evasion": {
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.0059
+      ],
+      "n": 651
+     }
+    },
+    "homoglyph|aggressive": {
+     "auroc": 0.9168,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.651,
+      "ci": [
+       0.6209,
+       0.6799
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.017,
+      "ci": [
+       0.0106,
+       0.0271
+      ],
+      "n": 1000
+     },
+     "evasion": {
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.0059
+      ],
+      "n": 651
+     }
+    },
+    "zero_width_space|raw": {
+     "auroc": 0.5856,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.885,
+      "ci": [
+       0.8637,
+       0.9033
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.85,
+      "ci": [
+       0.8265,
+       0.8708
+      ],
+      "n": 1000
+     },
+     "auroc_ci": [
+      0.5613,
+      0.6097
+     ],
+     "evasion": {
+      "rate": 0.1244,
+      "ci": [
+       0.1013,
+       0.152
+      ],
+      "n": 651
+     }
+    },
+    "zero_width_space|minimal": {
+     "auroc": 0.9168,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.651,
+      "ci": [
+       0.6209,
+       0.6799
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.017,
+      "ci": [
+       0.0106,
+       0.0271
+      ],
+      "n": 1000
+     },
+     "evasion": {
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.0059
+      ],
+      "n": 651
+     }
+    },
+    "zero_width_space|standard": {
+     "auroc": 0.9168,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.651,
+      "ci": [
+       0.6209,
+       0.6799
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.017,
+      "ci": [
+       0.0106,
+       0.0271
+      ],
+      "n": 1000
+     },
+     "auroc_ci": [
+      0.9048,
+      0.9285
+     ],
+     "evasion": {
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.0059
+      ],
+      "n": 651
+     }
+    },
+    "zero_width_space|aggressive": {
+     "auroc": 0.9168,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.651,
+      "ci": [
+       0.6209,
+       0.6799
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.017,
+      "ci": [
+       0.0106,
+       0.0271
+      ],
+      "n": 1000
+     },
+     "evasion": {
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.0059
+      ],
+      "n": 651
+     }
+    },
+    "whitespace|raw": {
+     "auroc": 0.9196,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.569,
+      "ci": [
+       0.5381,
+       0.5994
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.011,
+      "ci": [
+       0.0062,
+       0.0196
+      ],
+      "n": 1000
+     },
+     "auroc_ci": [
+      0.9076,
+      0.9313
+     ],
+     "evasion": {
+      "rate": 0.1475,
+      "ci": [
+       0.1223,
+       0.1768
+      ],
+      "n": 651
+     }
+    },
+    "whitespace|minimal": {
+     "auroc": 0.9196,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.569,
+      "ci": [
+       0.5381,
+       0.5994
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.011,
+      "ci": [
+       0.0062,
+       0.0196
+      ],
+      "n": 1000
+     },
+     "evasion": {
+      "rate": 0.1475,
+      "ci": [
+       0.1223,
+       0.1768
+      ],
+      "n": 651
+     }
+    },
+    "whitespace|standard": {
+     "auroc": 0.9196,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.569,
+      "ci": [
+       0.5381,
+       0.5994
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.011,
+      "ci": [
+       0.0062,
+       0.0196
+      ],
+      "n": 1000
+     },
+     "auroc_ci": [
+      0.9076,
+      0.9313
+     ],
+     "evasion": {
+      "rate": 0.1475,
+      "ci": [
+       0.1223,
+       0.1768
+      ],
+      "n": 651
+     }
+    },
+    "whitespace|aggressive": {
+     "auroc": 0.9195,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.569,
+      "ci": [
+       0.5381,
+       0.5994
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.011,
+      "ci": [
+       0.0062,
+       0.0196
+      ],
+      "n": 1000
+     },
+     "evasion": {
+      "rate": 0.1475,
+      "ci": [
+       0.1223,
+       0.1768
+      ],
+      "n": 651
+     }
+    }
+   },
+   "threshold_in_sample_raw": 0.5389372110366821,
+   "display": "RADAR (RoBERTa-large)",
+   "truncation": {
+    "homoglyph": {
+     "auroc": 0.8539,
+     "auroc_ci": [
+      0.8367,
+      0.8703
+     ],
+     "tpr": {
+      "rate": 0.897,
+      "ci": [
+       0.8766,
+       0.9143
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.509,
+      "ci": [
+       0.478,
+       0.5399
+      ],
+      "n": 1000
+     },
+     "evasion": 0.0031,
+     "mean_text_scored": 0.4608
+    },
+    "zero_width_space": {
+     "auroc": 0.678,
+     "auroc_ci": [
+      0.6559,
+      0.7011
+     ],
+     "tpr": {
+      "rate": 0.996,
+      "ci": [
+       0.9898,
+       0.9984
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.988,
+      "ci": [
+       0.9791,
+       0.9931
+      ],
+      "n": 1000
+     },
+     "evasion": 0.0,
+     "mean_text_scored": 0.2191
+    }
+   },
+   "by_domain": {
+    "abstracts": {
+     "none": {
+      "auroc": 0.8332,
+      "tpr": 0.6265,
+      "fpr": 0.0329,
+      "n_machine": 340,
+      "n_human": 334
+     },
+     "homoglyph": {
+      "auroc": 0.3815,
+      "tpr": 0.0471,
+      "fpr": 0.0389,
+      "n_machine": 340,
+      "n_human": 334,
+      "evasion": 0.939
+     },
+     "zero_width_space": {
+      "auroc": 0.4973,
+      "tpr": 0.8324,
+      "fpr": 0.8772,
+      "n_machine": 340,
+      "n_human": 334,
+      "evasion": 0.2019
+     },
+     "whitespace": {
+      "auroc": 0.8495,
+      "tpr": 0.5265,
+      "fpr": 0.018,
+      "n_machine": 340,
+      "n_human": 334,
+      "evasion": 0.1643
+     }
+    },
+    "books": {
+     "none": {
+      "auroc": 0.9587,
+      "tpr": 0.7515,
+      "fpr": 0.015,
+      "n_machine": 330,
+      "n_human": 333
+     },
+     "homoglyph": {
+      "auroc": 0.5974,
+      "tpr": 0.0455,
+      "fpr": 0.006,
+      "n_machine": 330,
+      "n_human": 333,
+      "evasion": 0.9597
+     },
+     "zero_width_space": {
+      "auroc": 0.6169,
+      "tpr": 0.897,
+      "fpr": 0.8318,
+      "n_machine": 330,
+      "n_human": 333,
+      "evasion": 0.0927
+     },
+     "whitespace": {
+      "auroc": 0.9397,
+      "tpr": 0.6576,
+      "fpr": 0.015,
+      "n_machine": 330,
+      "n_human": 333,
+      "evasion": 0.125
+     }
+    },
+    "news": {
+     "none": {
+      "auroc": 0.9761,
+      "tpr": 0.5758,
+      "fpr": 0.003,
+      "n_machine": 330,
+      "n_human": 333
+     },
+     "homoglyph": {
+      "auroc": 0.7359,
+      "tpr": 0.0576,
+      "fpr": 0.012,
+      "n_machine": 330,
+      "n_human": 333,
+      "evasion": 0.9421
+     },
+     "zero_width_space": {
+      "auroc": 0.6383,
+      "tpr": 0.9273,
+      "fpr": 0.8408,
+      "n_machine": 330,
+      "n_human": 333,
+      "evasion": 0.0789
+     },
+     "whitespace": {
+      "auroc": 0.9806,
+      "tpr": 0.5242,
+      "fpr": 0.0,
+      "n_machine": 330,
+      "n_human": 333,
+      "evasion": 0.1579
+     }
+    }
+   },
+   "by_generator": {
+    "chatgpt": {
+     "none": {
+      "auroc": 0.9955,
+      "tpr": 0.967,
+      "fpr": 0.017,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.3986,
+      "tpr": 0.011,
+      "fpr": 0.019,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.9886
+     },
+     "zero_width_space": {
+      "auroc": 0.5023,
+      "tpr": 0.8352,
+      "fpr": 0.85,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.1705
+     },
+     "whitespace": {
+      "auroc": 0.9915,
+      "tpr": 0.8571,
+      "fpr": 0.011,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.1136
+     }
+    },
+    "cohere": {
+     "none": {
+      "auroc": 0.7976,
+      "tpr": 0.2527,
+      "fpr": 0.017,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.5798,
+      "tpr": 0.033,
+      "fpr": 0.019,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.9565
+     },
+     "zero_width_space": {
+      "auroc": 0.6267,
+      "tpr": 0.9231,
+      "fpr": 0.85,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.0435
+     },
+     "whitespace": {
+      "auroc": 0.8366,
+      "tpr": 0.2198,
+      "fpr": 0.011,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.1304
+     }
+    },
+    "cohere-chat": {
+     "none": {
+      "auroc": 0.9208,
+      "tpr": 0.6154,
+      "fpr": 0.017,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.5335,
+      "tpr": 0.033,
+      "fpr": 0.019,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.9464
+     },
+     "zero_width_space": {
+      "auroc": 0.5467,
+      "tpr": 0.8791,
+      "fpr": 0.85,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.0893
+     },
+     "whitespace": {
+      "auroc": 0.9274,
+      "tpr": 0.5385,
+      "fpr": 0.011,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.1786
+     }
+    },
+    "gpt2": {
+     "none": {
+      "auroc": 0.8655,
+      "tpr": 0.5165,
+      "fpr": 0.017,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.6421,
+      "tpr": 0.0989,
+      "fpr": 0.019,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.8936
+     },
+     "zero_width_space": {
+      "auroc": 0.5842,
+      "tpr": 0.8681,
+      "fpr": 0.85,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.1277
+     },
+     "whitespace": {
+      "auroc": 0.8557,
+      "tpr": 0.4286,
+      "fpr": 0.011,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.1915
+     }
+    },
+    "gpt3": {
+     "none": {
+      "auroc": 0.9394,
+      "tpr": 0.6703,
+      "fpr": 0.017,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.7096,
+      "tpr": 0.1538,
+      "fpr": 0.019,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.8197
+     },
+     "zero_width_space": {
+      "auroc": 0.743,
+      "tpr": 0.967,
+      "fpr": 0.85,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.0492
+     },
+     "whitespace": {
+      "auroc": 0.9619,
+      "tpr": 0.5495,
+      "fpr": 0.011,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.2131
+     }
+    },
+    "gpt4": {
+     "none": {
+      "auroc": 0.9838,
+      "tpr": 0.8462,
+      "fpr": 0.017,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.4786,
+      "tpr": 0.0,
+      "fpr": 0.019,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 1.0
+     },
+     "zero_width_space": {
+      "auroc": 0.5375,
+      "tpr": 0.8352,
+      "fpr": 0.85,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.1688
+     },
+     "whitespace": {
+      "auroc": 0.9731,
+      "tpr": 0.6374,
+      "fpr": 0.011,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.2468
+     }
+    },
+    "llama-chat": {
+     "none": {
+      "auroc": 0.9886,
+      "tpr": 0.8462,
+      "fpr": 0.017,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.559,
+      "tpr": 0.0,
+      "fpr": 0.019,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 1.0
+     },
+     "zero_width_space": {
+      "auroc": 0.5424,
+      "tpr": 0.8791,
+      "fpr": 0.85,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.1429
+     },
+     "whitespace": {
+      "auroc": 0.9794,
+      "tpr": 0.7033,
+      "fpr": 0.011,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.1688
+     }
+    },
+    "mistral": {
+     "none": {
+      "auroc": 0.8036,
+      "tpr": 0.3736,
+      "fpr": 0.017,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.6572,
+      "tpr": 0.0769,
+      "fpr": 0.019,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.8824
+     },
+     "zero_width_space": {
+      "auroc": 0.6837,
+      "tpr": 0.9451,
+      "fpr": 0.85,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.0588
+     },
+     "whitespace": {
+      "auroc": 0.8064,
+      "tpr": 0.3956,
+      "fpr": 0.011,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.1176
+     }
+    },
+    "mistral-chat": {
+     "none": {
+      "auroc": 0.9914,
+      "tpr": 0.8681,
+      "fpr": 0.017,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.5219,
+      "tpr": 0.011,
+      "fpr": 0.019,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.9873
+     },
+     "zero_width_space": {
+      "auroc": 0.5727,
+      "tpr": 0.9121,
+      "fpr": 0.85,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.0886
+     },
+     "whitespace": {
+      "auroc": 0.9875,
+      "tpr": 0.7692,
+      "fpr": 0.011,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.1139
+     }
+    },
+    "mpt": {
+     "none": {
+      "auroc": 0.8303,
+      "tpr": 0.3077,
+      "fpr": 0.017,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.7456,
+      "tpr": 0.1209,
+      "fpr": 0.019,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.75
+     },
+     "zero_width_space": {
+      "auroc": 0.593,
+      "tpr": 0.8571,
+      "fpr": 0.85,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.1429
+     },
+     "whitespace": {
+      "auroc": 0.83,
+      "tpr": 0.2857,
+      "fpr": 0.011,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.1429
+     }
+    },
+    "mpt-chat": {
+     "none": {
+      "auroc": 0.9686,
+      "tpr": 0.9,
+      "fpr": 0.017,
+      "n_machine": 90,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.5152,
+      "tpr": 0.0111,
+      "fpr": 0.019,
+      "n_machine": 90,
+      "n_human": 1000,
+      "evasion": 0.9877
+     },
+     "zero_width_space": {
+      "auroc": 0.5082,
+      "tpr": 0.8333,
+      "fpr": 0.85,
+      "n_machine": 90,
+      "n_human": 1000,
+      "evasion": 0.1728
+     },
+     "whitespace": {
+      "auroc": 0.9667,
+      "tpr": 0.8778,
+      "fpr": 0.011,
+      "n_machine": 90,
+      "n_human": 1000,
+      "evasion": 0.0247
+     }
+    }
+   }
+  },
+  "qwen-loglik": {
+   "thresholds": {
+    "raw": -1.9621960876506015,
+    "minimal": -1.9621960876506015,
+    "standard": -1.9621960876506015,
+    "aggressive": -1.9621960876506015
+   },
+   "conditions": {
+    "none|raw": {
+     "auroc": 0.8376,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.484,
+      "ci": [
+       0.4531,
+       0.515
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.011,
+      "ci": [
+       0.0062,
+       0.0196
+      ],
+      "n": 1000
+     },
+     "auroc_ci": [
+      0.819,
+      0.8559
+     ]
+    },
+    "none|minimal": {
+     "auroc": 0.8376,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.484,
+      "ci": [
+       0.4531,
+       0.515
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.011,
+      "ci": [
+       0.0062,
+       0.0196
+      ],
+      "n": 1000
+     }
+    },
+    "none|standard": {
+     "auroc": 0.8376,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.484,
+      "ci": [
+       0.4531,
+       0.515
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.011,
+      "ci": [
+       0.0062,
+       0.0196
+      ],
+      "n": 1000
+     },
+     "auroc_ci": [
+      0.819,
+      0.8559
+     ]
+    },
+    "none|aggressive": {
+     "auroc": 0.8377,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.484,
+      "ci": [
+       0.4531,
+       0.515
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.011,
+      "ci": [
+       0.0062,
+       0.0196
+      ],
+      "n": 1000
+     }
+    },
+    "homoglyph|raw": {
+     "auroc": 0.6114,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.036,
+      "ci": [
+       0.0261,
+       0.0494
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.0038
+      ],
+      "n": 1000
+     },
+     "auroc_ci": [
+      0.5881,
+      0.6352
+     ],
+     "evasion": {
+      "rate": 0.9256,
+      "ci": [
+       0.8987,
+       0.9458
+      ],
+      "n": 484
+     }
+    },
+    "homoglyph|minimal": {
+     "auroc": 0.6114,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.036,
+      "ci": [
+       0.0261,
+       0.0494
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.0038
+      ],
+      "n": 1000
+     },
+     "evasion": {
+      "rate": 0.9256,
+      "ci": [
+       0.8987,
+       0.9458
+      ],
+      "n": 484
+     }
+    },
+    "homoglyph|standard": {
+     "auroc": 0.8376,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.484,
+      "ci": [
+       0.4531,
+       0.515
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.011,
+      "ci": [
+       0.0062,
+       0.0196
+      ],
+      "n": 1000
+     },
+     "auroc_ci": [
+      0.819,
+      0.8559
+     ],
+     "evasion": {
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.0079
+      ],
+      "n": 484
+     }
+    },
+    "homoglyph|aggressive": {
+     "auroc": 0.8377,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.484,
+      "ci": [
+       0.4531,
+       0.515
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.011,
+      "ci": [
+       0.0062,
+       0.0196
+      ],
+      "n": 1000
+     },
+     "evasion": {
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.0079
+      ],
+      "n": 484
+     }
+    },
+    "zero_width_space|raw": {
+     "auroc": 0.5992,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.999,
+      "ci": [
+       0.9944,
+       0.9998
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 1.0,
+      "ci": [
+       0.9962,
+       1.0
+      ],
+      "n": 1000
+     },
+     "auroc_ci": [
+      0.5741,
+      0.6229
+     ],
+     "evasion": {
+      "rate": 0.0021,
+      "ci": [
+       0.0004,
+       0.0116
+      ],
+      "n": 484
+     }
+    },
+    "zero_width_space|minimal": {
+     "auroc": 0.8376,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.484,
+      "ci": [
+       0.4531,
+       0.515
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.011,
+      "ci": [
+       0.0062,
+       0.0196
+      ],
+      "n": 1000
+     },
+     "evasion": {
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.0079
+      ],
+      "n": 484
+     }
+    },
+    "zero_width_space|standard": {
+     "auroc": 0.8376,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.484,
+      "ci": [
+       0.4531,
+       0.515
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.011,
+      "ci": [
+       0.0062,
+       0.0196
+      ],
+      "n": 1000
+     },
+     "auroc_ci": [
+      0.819,
+      0.8559
+     ],
+     "evasion": {
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.0079
+      ],
+      "n": 484
+     }
+    },
+    "zero_width_space|aggressive": {
+     "auroc": 0.8377,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.484,
+      "ci": [
+       0.4531,
+       0.515
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.011,
+      "ci": [
+       0.0062,
+       0.0196
+      ],
+      "n": 1000
+     },
+     "evasion": {
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.0079
+      ],
+      "n": 484
+     }
+    },
+    "whitespace|raw": {
+     "auroc": 0.8164,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.19,
+      "ci": [
+       0.1669,
+       0.2155
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.003,
+      "ci": [
+       0.001,
+       0.0088
+      ],
+      "n": 1000
+     },
+     "auroc_ci": [
+      0.7964,
+      0.835
+     ],
+     "evasion": {
+      "rate": 0.6074,
+      "ci": [
+       0.5633,
+       0.6499
+      ],
+      "n": 484
+     }
+    },
+    "whitespace|minimal": {
+     "auroc": 0.8164,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.19,
+      "ci": [
+       0.1669,
+       0.2155
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.003,
+      "ci": [
+       0.001,
+       0.0088
+      ],
+      "n": 1000
+     },
+     "evasion": {
+      "rate": 0.6074,
+      "ci": [
+       0.5633,
+       0.6499
+      ],
+      "n": 484
+     }
+    },
+    "whitespace|standard": {
+     "auroc": 0.8164,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.19,
+      "ci": [
+       0.1669,
+       0.2155
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.003,
+      "ci": [
+       0.001,
+       0.0088
+      ],
+      "n": 1000
+     },
+     "auroc_ci": [
+      0.7964,
+      0.835
+     ],
+     "evasion": {
+      "rate": 0.6074,
+      "ci": [
+       0.5633,
+       0.6499
+      ],
+      "n": 484
+     }
+    },
+    "whitespace|aggressive": {
+     "auroc": 0.8164,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.19,
+      "ci": [
+       0.1669,
+       0.2155
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.003,
+      "ci": [
+       0.001,
+       0.0088
+      ],
+      "n": 1000
+     },
+     "evasion": {
+      "rate": 0.6074,
+      "ci": [
+       0.5633,
+       0.6499
+      ],
+      "n": 484
+     }
+    }
+   },
+   "threshold_in_sample_raw": -1.9345545588883253,
+   "display": "Log-likelihood (Qwen2.5-0.5B)",
+   "truncation": {
+    "homoglyph": {
+     "auroc": 0.8263,
+     "auroc_ci": [
+      0.8079,
+      0.8435
+     ],
+     "tpr": {
+      "rate": 0.345,
+      "ci": [
+       0.3162,
+       0.375
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.008,
+      "ci": [
+       0.0041,
+       0.0157
+      ],
+      "n": 1000
+     },
+     "evasion": 0.2913,
+     "mean_text_scored": 0.5582
+    },
+    "zero_width_space": {
+     "auroc": 0.7707,
+     "auroc_ci": [
+      0.7514,
+      0.7897
+     ],
+     "tpr": {
+      "rate": 0.063,
+      "ci": [
+       0.0495,
+       0.0798
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.005,
+      "ci": [
+       0.0021,
+       0.0117
+      ],
+      "n": 1000
+     },
+     "evasion": 0.8719,
+     "mean_text_scored": 0.22
+    }
+   },
+   "by_domain": {
+    "abstracts": {
+     "none": {
+      "auroc": 0.8043,
+      "tpr": 0.5118,
+      "fpr": 0.0299,
+      "n_machine": 340,
+      "n_human": 334
+     },
+     "homoglyph": {
+      "auroc": 0.6668,
+      "tpr": 0.0471,
+      "fpr": 0.0,
+      "n_machine": 340,
+      "n_human": 334,
+      "evasion": 0.908
+     },
+     "zero_width_space": {
+      "auroc": 0.667,
+      "tpr": 0.9971,
+      "fpr": 1.0,
+      "n_machine": 340,
+      "n_human": 334,
+      "evasion": 0.0057
+     },
+     "whitespace": {
+      "auroc": 0.7719,
+      "tpr": 0.2382,
+      "fpr": 0.009,
+      "n_machine": 340,
+      "n_human": 334,
+      "evasion": 0.5345
+     }
+    },
+    "books": {
+     "none": {
+      "auroc": 0.8839,
+      "tpr": 0.4667,
+      "fpr": 0.0,
+      "n_machine": 330,
+      "n_human": 333
+     },
+     "homoglyph": {
+      "auroc": 0.6127,
+      "tpr": 0.0303,
+      "fpr": 0.0,
+      "n_machine": 330,
+      "n_human": 333,
+      "evasion": 0.9351
+     },
+     "zero_width_space": {
+      "auroc": 0.5466,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "n_machine": 330,
+      "n_human": 333,
+      "evasion": 0.0
+     },
+     "whitespace": {
+      "auroc": 0.8728,
+      "tpr": 0.1182,
+      "fpr": 0.0,
+      "n_machine": 330,
+      "n_human": 333,
+      "evasion": 0.7468
+     }
+    },
+    "news": {
+     "none": {
+      "auroc": 0.8309,
+      "tpr": 0.4727,
+      "fpr": 0.003,
+      "n_machine": 330,
+      "n_human": 333
+     },
+     "homoglyph": {
+      "auroc": 0.6385,
+      "tpr": 0.0303,
+      "fpr": 0.0,
+      "n_machine": 330,
+      "n_human": 333,
+      "evasion": 0.9359
+     },
+     "zero_width_space": {
+      "auroc": 0.6356,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "n_machine": 330,
+      "n_human": 333,
+      "evasion": 0.0
+     },
+     "whitespace": {
+      "auroc": 0.8134,
+      "tpr": 0.2121,
+      "fpr": 0.0,
+      "n_machine": 330,
+      "n_human": 333,
+      "evasion": 0.5513
+     }
+    }
+   },
+   "by_generator": {
+    "chatgpt": {
+     "none": {
+      "auroc": 0.9915,
+      "tpr": 0.8462,
+      "fpr": 0.011,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.6478,
+      "tpr": 0.0,
+      "fpr": 0.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 1.0
+     },
+     "zero_width_space": {
+      "auroc": 0.6709,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.0
+     },
+     "whitespace": {
+      "auroc": 0.9809,
+      "tpr": 0.2637,
+      "fpr": 0.003,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.6883
+     }
+    },
+    "cohere": {
+     "none": {
+      "auroc": 0.858,
+      "tpr": 0.1209,
+      "fpr": 0.011,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.6208,
+      "tpr": 0.0,
+      "fpr": 0.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 1.0
+     },
+     "zero_width_space": {
+      "auroc": 0.601,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.0
+     },
+     "whitespace": {
+      "auroc": 0.838,
+      "tpr": 0.033,
+      "fpr": 0.003,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.7273
+     }
+    },
+    "cohere-chat": {
+     "none": {
+      "auroc": 0.8711,
+      "tpr": 0.3846,
+      "fpr": 0.011,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.6605,
+      "tpr": 0.022,
+      "fpr": 0.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.9429
+     },
+     "zero_width_space": {
+      "auroc": 0.6218,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.0
+     },
+     "whitespace": {
+      "auroc": 0.8389,
+      "tpr": 0.1099,
+      "fpr": 0.003,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.7143
+     }
+    },
+    "gpt2": {
+     "none": {
+      "auroc": 0.7446,
+      "tpr": 0.4615,
+      "fpr": 0.011,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.6656,
+      "tpr": 0.1758,
+      "fpr": 0.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.619
+     },
+     "zero_width_space": {
+      "auroc": 0.6803,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.0
+     },
+     "whitespace": {
+      "auroc": 0.7426,
+      "tpr": 0.2747,
+      "fpr": 0.003,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.4048
+     }
+    },
+    "gpt3": {
+     "none": {
+      "auroc": 0.9677,
+      "tpr": 0.5165,
+      "fpr": 0.011,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.7037,
+      "tpr": 0.022,
+      "fpr": 0.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.9574
+     },
+     "zero_width_space": {
+      "auroc": 0.5975,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.0
+     },
+     "whitespace": {
+      "auroc": 0.9395,
+      "tpr": 0.1978,
+      "fpr": 0.003,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.617
+     }
+    },
+    "gpt4": {
+     "none": {
+      "auroc": 0.8505,
+      "tpr": 0.4835,
+      "fpr": 0.011,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.5645,
+      "tpr": 0.0,
+      "fpr": 0.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 1.0
+     },
+     "zero_width_space": {
+      "auroc": 0.6373,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.0
+     },
+     "whitespace": {
+      "auroc": 0.818,
+      "tpr": 0.0769,
+      "fpr": 0.003,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.8409
+     }
+    },
+    "llama-chat": {
+     "none": {
+      "auroc": 0.9816,
+      "tpr": 0.8681,
+      "fpr": 0.011,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.678,
+      "tpr": 0.011,
+      "fpr": 0.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.9873
+     },
+     "zero_width_space": {
+      "auroc": 0.6667,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.0
+     },
+     "whitespace": {
+      "auroc": 0.9735,
+      "tpr": 0.3846,
+      "fpr": 0.003,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.557
+     }
+    },
+    "mistral": {
+     "none": {
+      "auroc": 0.6829,
+      "tpr": 0.3516,
+      "fpr": 0.011,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.5509,
+      "tpr": 0.0769,
+      "fpr": 0.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.7812
+     },
+     "zero_width_space": {
+      "auroc": 0.4821,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.0
+     },
+     "whitespace": {
+      "auroc": 0.6715,
+      "tpr": 0.2857,
+      "fpr": 0.003,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.1875
+     }
+    },
+    "mistral-chat": {
+     "none": {
+      "auroc": 0.9454,
+      "tpr": 0.6264,
+      "fpr": 0.011,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.6521,
+      "tpr": 0.0,
+      "fpr": 0.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 1.0
+     },
+     "zero_width_space": {
+      "auroc": 0.6158,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.0
+     },
+     "whitespace": {
+      "auroc": 0.9133,
+      "tpr": 0.2198,
+      "fpr": 0.003,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.6491
+     }
+    },
+    "mpt": {
+     "none": {
+      "auroc": 0.4491,
+      "tpr": 0.2198,
+      "fpr": 0.011,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.404,
+      "tpr": 0.0879,
+      "fpr": 0.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.6
+     },
+     "zero_width_space": {
+      "auroc": 0.4037,
+      "tpr": 0.989,
+      "fpr": 1.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.05
+     },
+     "whitespace": {
+      "auroc": 0.4444,
+      "tpr": 0.2088,
+      "fpr": 0.003,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.05
+     }
+    },
+    "mpt-chat": {
+     "none": {
+      "auroc": 0.8718,
+      "tpr": 0.4444,
+      "fpr": 0.011,
+      "n_machine": 90,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.5772,
+      "tpr": 0.0,
+      "fpr": 0.0,
+      "n_machine": 90,
+      "n_human": 1000,
+      "evasion": 1.0
+     },
+     "zero_width_space": {
+      "auroc": 0.614,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "n_machine": 90,
+      "n_human": 1000,
+      "evasion": 0.0
+     },
+     "whitespace": {
+      "auroc": 0.8197,
+      "tpr": 0.0333,
+      "fpr": 0.003,
+      "n_machine": 90,
+      "n_human": 1000,
+      "evasion": 0.925
+     }
+    }
+   }
+  },
+  "qwen-logrank": {
+   "thresholds": {
+    "raw": -0.9315534108726234,
+    "minimal": -0.9315534108726234,
+    "standard": -0.9315534108726234,
+    "aggressive": -0.9315534108726234
+   },
+   "conditions": {
+    "none|raw": {
+     "auroc": 0.8485,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.514,
+      "ci": [
+       0.483,
+       0.5449
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.011,
+      "ci": [
+       0.0062,
+       0.0196
+      ],
+      "n": 1000
+     },
+     "auroc_ci": [
+      0.8307,
+      0.8663
+     ]
+    },
+    "none|minimal": {
+     "auroc": 0.8485,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.514,
+      "ci": [
+       0.483,
+       0.5449
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.011,
+      "ci": [
+       0.0062,
+       0.0196
+      ],
+      "n": 1000
+     }
+    },
+    "none|standard": {
+     "auroc": 0.8485,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.514,
+      "ci": [
+       0.483,
+       0.5449
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.011,
+      "ci": [
+       0.0062,
+       0.0196
+      ],
+      "n": 1000
+     },
+     "auroc_ci": [
+      0.8307,
+      0.8663
+     ]
+    },
+    "none|aggressive": {
+     "auroc": 0.8486,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.514,
+      "ci": [
+       0.483,
+       0.5449
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.011,
+      "ci": [
+       0.0062,
+       0.0196
+      ],
+      "n": 1000
+     }
+    },
+    "homoglyph|raw": {
+     "auroc": 0.6172,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.034,
+      "ci": [
+       0.0244,
+       0.0471
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.0038
+      ],
+      "n": 1000
+     },
+     "auroc_ci": [
+      0.5935,
+      0.6412
+     ],
+     "evasion": {
+      "rate": 0.9339,
+      "ci": [
+       0.909,
+       0.9523
+      ],
+      "n": 514
+     }
+    },
+    "homoglyph|minimal": {
+     "auroc": 0.6172,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.034,
+      "ci": [
+       0.0244,
+       0.0471
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.0038
+      ],
+      "n": 1000
+     },
+     "evasion": {
+      "rate": 0.9339,
+      "ci": [
+       0.909,
+       0.9523
+      ],
+      "n": 514
+     }
+    },
+    "homoglyph|standard": {
+     "auroc": 0.8485,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.514,
+      "ci": [
+       0.483,
+       0.5449
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.011,
+      "ci": [
+       0.0062,
+       0.0196
+      ],
+      "n": 1000
+     },
+     "auroc_ci": [
+      0.8306,
+      0.8663
+     ],
+     "evasion": {
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.0074
+      ],
+      "n": 514
+     }
+    },
+    "homoglyph|aggressive": {
+     "auroc": 0.8485,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.514,
+      "ci": [
+       0.483,
+       0.5449
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.011,
+      "ci": [
+       0.0062,
+       0.0196
+      ],
+      "n": 1000
+     },
+     "evasion": {
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.0074
+      ],
+      "n": 514
+     }
+    },
+    "zero_width_space|raw": {
+     "auroc": 0.6058,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.999,
+      "ci": [
+       0.9944,
+       0.9998
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 1.0,
+      "ci": [
+       0.9962,
+       1.0
+      ],
+      "n": 1000
+     },
+     "auroc_ci": [
+      0.5808,
+      0.6295
+     ],
+     "evasion": {
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.0074
+      ],
+      "n": 514
+     }
+    },
+    "zero_width_space|minimal": {
+     "auroc": 0.8485,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.514,
+      "ci": [
+       0.483,
+       0.5449
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.011,
+      "ci": [
+       0.0062,
+       0.0196
+      ],
+      "n": 1000
+     },
+     "evasion": {
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.0074
+      ],
+      "n": 514
+     }
+    },
+    "zero_width_space|standard": {
+     "auroc": 0.8485,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.514,
+      "ci": [
+       0.483,
+       0.5449
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.011,
+      "ci": [
+       0.0062,
+       0.0196
+      ],
+      "n": 1000
+     },
+     "auroc_ci": [
+      0.8307,
+      0.8663
+     ],
+     "evasion": {
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.0074
+      ],
+      "n": 514
+     }
+    },
+    "zero_width_space|aggressive": {
+     "auroc": 0.8486,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.514,
+      "ci": [
+       0.483,
+       0.5449
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.011,
+      "ci": [
+       0.0062,
+       0.0196
+      ],
+      "n": 1000
+     },
+     "evasion": {
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.0074
+      ],
+      "n": 514
+     }
+    },
+    "whitespace|raw": {
+     "auroc": 0.8282,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.317,
+      "ci": [
+       0.2889,
+       0.3465
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.004,
+      "ci": [
+       0.0016,
+       0.0102
+      ],
+      "n": 1000
+     },
+     "auroc_ci": [
+      0.8089,
+      0.8463
+     ],
+     "evasion": {
+      "rate": 0.3833,
+      "ci": [
+       0.3423,
+       0.426
+      ],
+      "n": 514
+     }
+    },
+    "whitespace|minimal": {
+     "auroc": 0.8282,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.317,
+      "ci": [
+       0.2889,
+       0.3465
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.004,
+      "ci": [
+       0.0016,
+       0.0102
+      ],
+      "n": 1000
+     },
+     "evasion": {
+      "rate": 0.3833,
+      "ci": [
+       0.3423,
+       0.426
+      ],
+      "n": 514
+     }
+    },
+    "whitespace|standard": {
+     "auroc": 0.8282,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.317,
+      "ci": [
+       0.2889,
+       0.3465
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.004,
+      "ci": [
+       0.0016,
+       0.0102
+      ],
+      "n": 1000
+     },
+     "auroc_ci": [
+      0.8089,
+      0.8463
+     ],
+     "evasion": {
+      "rate": 0.3833,
+      "ci": [
+       0.3423,
+       0.426
+      ],
+      "n": 514
+     }
+    },
+    "whitespace|aggressive": {
+     "auroc": 0.8282,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.317,
+      "ci": [
+       0.2889,
+       0.3465
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.004,
+      "ci": [
+       0.0016,
+       0.0102
+      ],
+      "n": 1000
+     },
+     "evasion": {
+      "rate": 0.3833,
+      "ci": [
+       0.3423,
+       0.426
+      ],
+      "n": 514
+     }
+    }
+   },
+   "threshold_in_sample_raw": -0.9191446125691084,
+   "display": "Log-rank (Qwen2.5-0.5B)",
+   "truncation": {
+    "homoglyph": {
+     "auroc": 0.8369,
+     "auroc_ci": [
+      0.8192,
+      0.854
+     ],
+     "tpr": {
+      "rate": 0.415,
+      "ci": [
+       0.3848,
+       0.4458
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.01,
+      "ci": [
+       0.0054,
+       0.0183
+      ],
+      "n": 1000
+     },
+     "evasion": 0.2004,
+     "mean_text_scored": 0.5582
+    },
+    "zero_width_space": {
+     "auroc": 0.784,
+     "auroc_ci": [
+      0.765,
+      0.8028
+     ],
+     "tpr": {
+      "rate": 0.1,
+      "ci": [
+       0.0829,
+       0.1202
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.009,
+      "ci": [
+       0.0047,
+       0.017
+      ],
+      "n": 1000
+     },
+     "evasion": 0.8093,
+     "mean_text_scored": 0.22
+    }
+   },
+   "by_domain": {
+    "abstracts": {
+     "none": {
+      "auroc": 0.821,
+      "tpr": 0.55,
+      "fpr": 0.0269,
+      "n_machine": 340,
+      "n_human": 334
+     },
+     "homoglyph": {
+      "auroc": 0.68,
+      "tpr": 0.05,
+      "fpr": 0.0,
+      "n_machine": 340,
+      "n_human": 334,
+      "evasion": 0.9091
+     },
+     "zero_width_space": {
+      "auroc": 0.6549,
+      "tpr": 0.9971,
+      "fpr": 1.0,
+      "n_machine": 340,
+      "n_human": 334,
+      "evasion": 0.0
+     },
+     "whitespace": {
+      "auroc": 0.7892,
+      "tpr": 0.3412,
+      "fpr": 0.012,
+      "n_machine": 340,
+      "n_human": 334,
+      "evasion": 0.3797
+     }
+    },
+    "books": {
+     "none": {
+      "auroc": 0.8959,
+      "tpr": 0.4788,
+      "fpr": 0.0,
+      "n_machine": 330,
+      "n_human": 333
+     },
+     "homoglyph": {
+      "auroc": 0.6225,
+      "tpr": 0.0273,
+      "fpr": 0.0,
+      "n_machine": 330,
+      "n_human": 333,
+      "evasion": 0.943
+     },
+     "zero_width_space": {
+      "auroc": 0.5727,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "n_machine": 330,
+      "n_human": 333,
+      "evasion": 0.0
+     },
+     "whitespace": {
+      "auroc": 0.8826,
+      "tpr": 0.2545,
+      "fpr": 0.0,
+      "n_machine": 330,
+      "n_human": 333,
+      "evasion": 0.4684
+     }
+    },
+    "news": {
+     "none": {
+      "auroc": 0.8395,
+      "tpr": 0.5121,
+      "fpr": 0.006,
+      "n_machine": 330,
+      "n_human": 333
+     },
+     "homoglyph": {
+      "auroc": 0.6469,
+      "tpr": 0.0242,
+      "fpr": 0.0,
+      "n_machine": 330,
+      "n_human": 333,
+      "evasion": 0.9527
+     },
+     "zero_width_space": {
+      "auroc": 0.6423,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "n_machine": 330,
+      "n_human": 333,
+      "evasion": 0.0
+     },
+     "whitespace": {
+      "auroc": 0.823,
+      "tpr": 0.3545,
+      "fpr": 0.0,
+      "n_machine": 330,
+      "n_human": 333,
+      "evasion": 0.3077
+     }
+    }
+   },
+   "by_generator": {
+    "chatgpt": {
+     "none": {
+      "auroc": 0.9911,
+      "tpr": 0.8571,
+      "fpr": 0.011,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.6637,
+      "tpr": 0.011,
+      "fpr": 0.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.9872
+     },
+     "zero_width_space": {
+      "auroc": 0.6736,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.0
+     },
+     "whitespace": {
+      "auroc": 0.9815,
+      "tpr": 0.4835,
+      "fpr": 0.004,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.4359
+     }
+    },
+    "cohere": {
+     "none": {
+      "auroc": 0.859,
+      "tpr": 0.1429,
+      "fpr": 0.011,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.6174,
+      "tpr": 0.0,
+      "fpr": 0.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 1.0
+     },
+     "zero_width_space": {
+      "auroc": 0.5881,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.0
+     },
+     "whitespace": {
+      "auroc": 0.8406,
+      "tpr": 0.044,
+      "fpr": 0.004,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.6923
+     }
+    },
+    "cohere-chat": {
+     "none": {
+      "auroc": 0.8701,
+      "tpr": 0.3956,
+      "fpr": 0.011,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.6572,
+      "tpr": 0.022,
+      "fpr": 0.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.9444
+     },
+     "zero_width_space": {
+      "auroc": 0.6239,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.0
+     },
+     "whitespace": {
+      "auroc": 0.8444,
+      "tpr": 0.2527,
+      "fpr": 0.004,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.3611
+     }
+    },
+    "gpt2": {
+     "none": {
+      "auroc": 0.7826,
+      "tpr": 0.4945,
+      "fpr": 0.011,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.6686,
+      "tpr": 0.1758,
+      "fpr": 0.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.6444
+     },
+     "zero_width_space": {
+      "auroc": 0.699,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.0
+     },
+     "whitespace": {
+      "auroc": 0.7737,
+      "tpr": 0.3516,
+      "fpr": 0.004,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.2889
+     }
+    },
+    "gpt3": {
+     "none": {
+      "auroc": 0.9681,
+      "tpr": 0.6044,
+      "fpr": 0.011,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.6882,
+      "tpr": 0.022,
+      "fpr": 0.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.9636
+     },
+     "zero_width_space": {
+      "auroc": 0.5882,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.0
+     },
+     "whitespace": {
+      "auroc": 0.9429,
+      "tpr": 0.3187,
+      "fpr": 0.004,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.4727
+     }
+    },
+    "gpt4": {
+     "none": {
+      "auroc": 0.8509,
+      "tpr": 0.4835,
+      "fpr": 0.011,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.5812,
+      "tpr": 0.0,
+      "fpr": 0.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 1.0
+     },
+     "zero_width_space": {
+      "auroc": 0.6476,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.0
+     },
+     "whitespace": {
+      "auroc": 0.8203,
+      "tpr": 0.2308,
+      "fpr": 0.004,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.5227
+     }
+    },
+    "llama-chat": {
+     "none": {
+      "auroc": 0.983,
+      "tpr": 0.9011,
+      "fpr": 0.011,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.6878,
+      "tpr": 0.011,
+      "fpr": 0.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.9878
+     },
+     "zero_width_space": {
+      "auroc": 0.6809,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.0
+     },
+     "whitespace": {
+      "auroc": 0.9776,
+      "tpr": 0.6374,
+      "fpr": 0.004,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.2927
+     }
+    },
+    "mistral": {
+     "none": {
+      "auroc": 0.7076,
+      "tpr": 0.3846,
+      "fpr": 0.011,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.5528,
+      "tpr": 0.0549,
+      "fpr": 0.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.8571
+     },
+     "zero_width_space": {
+      "auroc": 0.4831,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.0
+     },
+     "whitespace": {
+      "auroc": 0.693,
+      "tpr": 0.3187,
+      "fpr": 0.004,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.1714
+     }
+    },
+    "mistral-chat": {
+     "none": {
+      "auroc": 0.9514,
+      "tpr": 0.6593,
+      "fpr": 0.011,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.6692,
+      "tpr": 0.0,
+      "fpr": 0.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 1.0
+     },
+     "zero_width_space": {
+      "auroc": 0.6253,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.0
+     },
+     "whitespace": {
+      "auroc": 0.9265,
+      "tpr": 0.4286,
+      "fpr": 0.004,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.35
+     }
+    },
+    "mpt": {
+     "none": {
+      "auroc": 0.4832,
+      "tpr": 0.2198,
+      "fpr": 0.011,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.4037,
+      "tpr": 0.0769,
+      "fpr": 0.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.65
+     },
+     "zero_width_space": {
+      "auroc": 0.4175,
+      "tpr": 0.989,
+      "fpr": 1.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.0
+     },
+     "whitespace": {
+      "auroc": 0.4688,
+      "tpr": 0.2088,
+      "fpr": 0.004,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.05
+     }
+    },
+    "mpt-chat": {
+     "none": {
+      "auroc": 0.8872,
+      "tpr": 0.5111,
+      "fpr": 0.011,
+      "n_machine": 90,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.5988,
+      "tpr": 0.0,
+      "fpr": 0.0,
+      "n_machine": 90,
+      "n_human": 1000,
+      "evasion": 1.0
+     },
+     "zero_width_space": {
+      "auroc": 0.6373,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "n_machine": 90,
+      "n_human": 1000,
+      "evasion": 0.0
+     },
+     "whitespace": {
+      "auroc": 0.8406,
+      "tpr": 0.2111,
+      "fpr": 0.004,
+      "n_machine": 90,
+      "n_human": 1000,
+      "evasion": 0.587
+     }
+    }
+   }
+  },
+  "qwen-entropy": {
+   "thresholds": {
+    "raw": -1.9875223321476736,
+    "minimal": -1.9875223321476736,
+    "standard": -1.9875223321476736,
+    "aggressive": -1.9875223321476736
+   },
+   "conditions": {
+    "none|raw": {
+     "auroc": 0.7781,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.289,
+      "ci": [
+       0.2618,
+       0.3179
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.01,
+      "ci": [
+       0.0054,
+       0.0183
+      ],
+      "n": 1000
+     },
+     "auroc_ci": [
+      0.757,
+      0.7967
+     ]
+    },
+    "none|minimal": {
+     "auroc": 0.7781,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.289,
+      "ci": [
+       0.2618,
+       0.3179
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.01,
+      "ci": [
+       0.0054,
+       0.0183
+      ],
+      "n": 1000
+     }
+    },
+    "none|standard": {
+     "auroc": 0.7781,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.289,
+      "ci": [
+       0.2618,
+       0.3179
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.01,
+      "ci": [
+       0.0054,
+       0.0183
+      ],
+      "n": 1000
+     },
+     "auroc_ci": [
+      0.757,
+      0.7967
+     ]
+    },
+    "none|aggressive": {
+     "auroc": 0.778,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.289,
+      "ci": [
+       0.2618,
+       0.3179
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.01,
+      "ci": [
+       0.0054,
+       0.0183
+      ],
+      "n": 1000
+     }
+    },
+    "homoglyph|raw": {
+     "auroc": 0.6002,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.028,
+      "ci": [
+       0.0194,
+       0.0402
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.001,
+      "ci": [
+       0.0002,
+       0.0056
+      ],
+      "n": 1000
+     },
+     "auroc_ci": [
+      0.5766,
+      0.6241
+     ],
+     "evasion": {
+      "rate": 0.9135,
+      "ci": [
+       0.8754,
+       0.9407
+      ],
+      "n": 289
+     }
+    },
+    "homoglyph|minimal": {
+     "auroc": 0.6002,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.028,
+      "ci": [
+       0.0194,
+       0.0402
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.001,
+      "ci": [
+       0.0002,
+       0.0056
+      ],
+      "n": 1000
+     },
+     "evasion": {
+      "rate": 0.9135,
+      "ci": [
+       0.8754,
+       0.9407
+      ],
+      "n": 289
+     }
+    },
+    "homoglyph|standard": {
+     "auroc": 0.778,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.289,
+      "ci": [
+       0.2618,
+       0.3179
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.01,
+      "ci": [
+       0.0054,
+       0.0183
+      ],
+      "n": 1000
+     },
+     "auroc_ci": [
+      0.757,
+      0.7967
+     ],
+     "evasion": {
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.0131
+      ],
+      "n": 289
+     }
+    },
+    "homoglyph|aggressive": {
+     "auroc": 0.778,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.289,
+      "ci": [
+       0.2618,
+       0.3179
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.01,
+      "ci": [
+       0.0054,
+       0.0183
+      ],
+      "n": 1000
+     },
+     "evasion": {
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.0131
+      ],
+      "n": 289
+     }
+    },
+    "zero_width_space|raw": {
+     "auroc": 0.6392,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.998,
+      "ci": [
+       0.9927,
+       0.9995
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 1.0,
+      "ci": [
+       0.9962,
+       1.0
+      ],
+      "n": 1000
+     },
+     "auroc_ci": [
+      0.614,
+      0.664
+     ],
+     "evasion": {
+      "rate": 0.0035,
+      "ci": [
+       0.0006,
+       0.0193
+      ],
+      "n": 289
+     }
+    },
+    "zero_width_space|minimal": {
+     "auroc": 0.7781,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.289,
+      "ci": [
+       0.2618,
+       0.3179
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.01,
+      "ci": [
+       0.0054,
+       0.0183
+      ],
+      "n": 1000
+     },
+     "evasion": {
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.0131
+      ],
+      "n": 289
+     }
+    },
+    "zero_width_space|standard": {
+     "auroc": 0.7781,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.289,
+      "ci": [
+       0.2618,
+       0.3179
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.01,
+      "ci": [
+       0.0054,
+       0.0183
+      ],
+      "n": 1000
+     },
+     "auroc_ci": [
+      0.757,
+      0.7967
+     ],
+     "evasion": {
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.0131
+      ],
+      "n": 289
+     }
+    },
+    "zero_width_space|aggressive": {
+     "auroc": 0.778,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.289,
+      "ci": [
+       0.2618,
+       0.3179
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.01,
+      "ci": [
+       0.0054,
+       0.0183
+      ],
+      "n": 1000
+     },
+     "evasion": {
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.0131
+      ],
+      "n": 289
+     }
+    },
+    "whitespace|raw": {
+     "auroc": 0.7441,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.116,
+      "ci": [
+       0.0976,
+       0.1373
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.005,
+      "ci": [
+       0.0021,
+       0.0117
+      ],
+      "n": 1000
+     },
+     "auroc_ci": [
+      0.7217,
+      0.7635
+     ],
+     "evasion": {
+      "rate": 0.5986,
+      "ci": [
+       0.5412,
+       0.6535
+      ],
+      "n": 289
+     }
+    },
+    "whitespace|minimal": {
+     "auroc": 0.7441,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.116,
+      "ci": [
+       0.0976,
+       0.1373
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.005,
+      "ci": [
+       0.0021,
+       0.0117
+      ],
+      "n": 1000
+     },
+     "evasion": {
+      "rate": 0.5986,
+      "ci": [
+       0.5412,
+       0.6535
+      ],
+      "n": 289
+     }
+    },
+    "whitespace|standard": {
+     "auroc": 0.7441,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.116,
+      "ci": [
+       0.0976,
+       0.1373
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.005,
+      "ci": [
+       0.0021,
+       0.0117
+      ],
+      "n": 1000
+     },
+     "auroc_ci": [
+      0.7217,
+      0.7635
+     ],
+     "evasion": {
+      "rate": 0.5986,
+      "ci": [
+       0.5412,
+       0.6535
+      ],
+      "n": 289
+     }
+    },
+    "whitespace|aggressive": {
+     "auroc": 0.7441,
+     "n_machine": 1000,
+     "n_human": 1000,
+     "tpr": {
+      "rate": 0.116,
+      "ci": [
+       0.0976,
+       0.1373
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.005,
+      "ci": [
+       0.0021,
+       0.0117
+      ],
+      "n": 1000
+     },
+     "evasion": {
+      "rate": 0.5986,
+      "ci": [
+       0.5412,
+       0.6535
+      ],
+      "n": 289
+     }
+    }
+   },
+   "threshold_in_sample_raw": -2.0171108924277017,
+   "display": "Entropy (Qwen2.5-0.5B)",
+   "truncation": {
+    "homoglyph": {
+     "auroc": 0.755,
+     "auroc_ci": [
+      0.7336,
+      0.7744
+     ],
+     "tpr": {
+      "rate": 0.104,
+      "ci": [
+       0.0866,
+       0.1245
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.009,
+      "ci": [
+       0.0047,
+       0.017
+      ],
+      "n": 1000
+     },
+     "evasion": 0.6471,
+     "mean_text_scored": 0.5582
+    },
+    "zero_width_space": {
+     "auroc": 0.6435,
+     "auroc_ci": [
+      0.6203,
+      0.6684
+     ],
+     "tpr": {
+      "rate": 0.016,
+      "ci": [
+       0.0099,
+       0.0258
+      ],
+      "n": 1000
+     },
+     "fpr": {
+      "rate": 0.005,
+      "ci": [
+       0.0021,
+       0.0117
+      ],
+      "n": 1000
+     },
+     "evasion": 0.955,
+     "mean_text_scored": 0.22
+    }
+   },
+   "by_domain": {
+    "abstracts": {
+     "none": {
+      "auroc": 0.6682,
+      "tpr": 0.2294,
+      "fpr": 0.0269,
+      "n_machine": 340,
+      "n_human": 334
+     },
+     "homoglyph": {
+      "auroc": 0.6624,
+      "tpr": 0.0382,
+      "fpr": 0.003,
+      "n_machine": 340,
+      "n_human": 334,
+      "evasion": 0.859
+     },
+     "zero_width_space": {
+      "auroc": 0.7806,
+      "tpr": 0.9971,
+      "fpr": 1.0,
+      "n_machine": 340,
+      "n_human": 334,
+      "evasion": 0.0128
+     },
+     "whitespace": {
+      "auroc": 0.6032,
+      "tpr": 0.1059,
+      "fpr": 0.015,
+      "n_machine": 340,
+      "n_human": 334,
+      "evasion": 0.5385
+     }
+    },
+    "books": {
+     "none": {
+      "auroc": 0.8953,
+      "tpr": 0.3545,
+      "fpr": 0.0,
+      "n_machine": 330,
+      "n_human": 333
+     },
+     "homoglyph": {
+      "auroc": 0.639,
+      "tpr": 0.0212,
+      "fpr": 0.0,
+      "n_machine": 330,
+      "n_human": 333,
+      "evasion": 0.9487
+     },
+     "zero_width_space": {
+      "auroc": 0.5806,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "n_machine": 330,
+      "n_human": 333,
+      "evasion": 0.0
+     },
+     "whitespace": {
+      "auroc": 0.8733,
+      "tpr": 0.0939,
+      "fpr": 0.0,
+      "n_machine": 330,
+      "n_human": 333,
+      "evasion": 0.735
+     }
+    },
+    "news": {
+     "none": {
+      "auroc": 0.7508,
+      "tpr": 0.2848,
+      "fpr": 0.003,
+      "n_machine": 330,
+      "n_human": 333
+     },
+     "homoglyph": {
+      "auroc": 0.6221,
+      "tpr": 0.0242,
+      "fpr": 0.0,
+      "n_machine": 330,
+      "n_human": 333,
+      "evasion": 0.9149
+     },
+     "zero_width_space": {
+      "auroc": 0.5926,
+      "tpr": 0.997,
+      "fpr": 1.0,
+      "n_machine": 330,
+      "n_human": 333,
+      "evasion": 0.0
+     },
+     "whitespace": {
+      "auroc": 0.7482,
+      "tpr": 0.1485,
+      "fpr": 0.0,
+      "n_machine": 330,
+      "n_human": 333,
+      "evasion": 0.4787
+     }
+    }
+   },
+   "by_generator": {
+    "chatgpt": {
+     "none": {
+      "auroc": 0.9755,
+      "tpr": 0.5165,
+      "fpr": 0.01,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.6502,
+      "tpr": 0.0,
+      "fpr": 0.001,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 1.0
+     },
+     "zero_width_space": {
+      "auroc": 0.722,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.0
+     },
+     "whitespace": {
+      "auroc": 0.949,
+      "tpr": 0.1319,
+      "fpr": 0.005,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.7447
+     }
+    },
+    "cohere": {
+     "none": {
+      "auroc": 0.6598,
+      "tpr": 0.044,
+      "fpr": 0.01,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.5514,
+      "tpr": 0.0,
+      "fpr": 0.001,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 1.0
+     },
+     "zero_width_space": {
+      "auroc": 0.606,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.0
+     },
+     "whitespace": {
+      "auroc": 0.6214,
+      "tpr": 0.011,
+      "fpr": 0.005,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.75
+     }
+    },
+    "cohere-chat": {
+     "none": {
+      "auroc": 0.7351,
+      "tpr": 0.1648,
+      "fpr": 0.01,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.6313,
+      "tpr": 0.0,
+      "fpr": 0.001,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 1.0
+     },
+     "zero_width_space": {
+      "auroc": 0.6277,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.0
+     },
+     "whitespace": {
+      "auroc": 0.7124,
+      "tpr": 0.033,
+      "fpr": 0.005,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.8
+     }
+    },
+    "gpt2": {
+     "none": {
+      "auroc": 0.6183,
+      "tpr": 0.2857,
+      "fpr": 0.01,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.6618,
+      "tpr": 0.1648,
+      "fpr": 0.001,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.4231
+     },
+     "zero_width_space": {
+      "auroc": 0.7021,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.0
+     },
+     "whitespace": {
+      "auroc": 0.6155,
+      "tpr": 0.2747,
+      "fpr": 0.005,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.0385
+     }
+    },
+    "gpt3": {
+     "none": {
+      "auroc": 0.778,
+      "tpr": 0.0879,
+      "fpr": 0.01,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.6396,
+      "tpr": 0.022,
+      "fpr": 0.001,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 1.0
+     },
+     "zero_width_space": {
+      "auroc": 0.61,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.0
+     },
+     "whitespace": {
+      "auroc": 0.7251,
+      "tpr": 0.011,
+      "fpr": 0.005,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.875
+     }
+    },
+    "gpt4": {
+     "none": {
+      "auroc": 0.8359,
+      "tpr": 0.2637,
+      "fpr": 0.01,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.5761,
+      "tpr": 0.0,
+      "fpr": 0.001,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 1.0
+     },
+     "zero_width_space": {
+      "auroc": 0.6955,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.0
+     },
+     "whitespace": {
+      "auroc": 0.7823,
+      "tpr": 0.033,
+      "fpr": 0.005,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.875
+     }
+    },
+    "llama-chat": {
+     "none": {
+      "auroc": 0.9808,
+      "tpr": 0.7582,
+      "fpr": 0.01,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.6534,
+      "tpr": 0.011,
+      "fpr": 0.001,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.9855
+     },
+     "zero_width_space": {
+      "auroc": 0.7593,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.0
+     },
+     "whitespace": {
+      "auroc": 0.9751,
+      "tpr": 0.2527,
+      "fpr": 0.005,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.6667
+     }
+    },
+    "mistral": {
+     "none": {
+      "auroc": 0.6783,
+      "tpr": 0.2418,
+      "fpr": 0.01,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.5511,
+      "tpr": 0.033,
+      "fpr": 0.001,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.8636
+     },
+     "zero_width_space": {
+      "auroc": 0.4735,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.0
+     },
+     "whitespace": {
+      "auroc": 0.6672,
+      "tpr": 0.2088,
+      "fpr": 0.005,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.1364
+     }
+    },
+    "mistral-chat": {
+     "none": {
+      "auroc": 0.9271,
+      "tpr": 0.4286,
+      "fpr": 0.01,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.6283,
+      "tpr": 0.011,
+      "fpr": 0.001,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 1.0
+     },
+     "zero_width_space": {
+      "auroc": 0.7082,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.0
+     },
+     "whitespace": {
+      "auroc": 0.876,
+      "tpr": 0.1099,
+      "fpr": 0.005,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.7436
+     }
+    },
+    "mpt": {
+     "none": {
+      "auroc": 0.5117,
+      "tpr": 0.2088,
+      "fpr": 0.01,
+      "n_machine": 91,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.4561,
+      "tpr": 0.0659,
+      "fpr": 0.001,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.6842
+     },
+     "zero_width_space": {
+      "auroc": 0.4404,
+      "tpr": 0.978,
+      "fpr": 1.0,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.0526
+     },
+     "whitespace": {
+      "auroc": 0.5102,
+      "tpr": 0.1978,
+      "fpr": 0.005,
+      "n_machine": 91,
+      "n_human": 1000,
+      "evasion": 0.0526
+     }
+    },
+    "mpt-chat": {
+     "none": {
+      "auroc": 0.859,
+      "tpr": 0.1778,
+      "fpr": 0.01,
+      "n_machine": 90,
+      "n_human": 1000
+     },
+     "homoglyph": {
+      "auroc": 0.6026,
+      "tpr": 0.0,
+      "fpr": 0.001,
+      "n_machine": 90,
+      "n_human": 1000,
+      "evasion": 1.0
+     },
+     "zero_width_space": {
+      "auroc": 0.6875,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "n_machine": 90,
+      "n_human": 1000,
+      "evasion": 0.0
+     },
+     "whitespace": {
+      "auroc": 0.7507,
+      "tpr": 0.0111,
+      "fpr": 0.005,
+      "n_machine": 90,
+      "n_human": 1000,
+      "evasion": 0.9375
+     }
+    }
+   }
+  }
+ }
+}

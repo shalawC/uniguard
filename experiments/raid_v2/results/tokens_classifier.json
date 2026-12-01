@@ -1,0 +1,338 @@
+{
+ "sources": 2000,
+ "roberta-openai": {
+  "sample_tokens": [
+   {
+    "token": "D",
+    "chars": [
+     "U+0044"
+    ]
+   },
+   {
+    "token": "\u00e2\u0122\u012d",
+    "chars": [
+     "U+200B"
+    ]
+   },
+   {
+    "token": "S",
+    "chars": [
+     "U+0053"
+    ]
+   },
+   {
+    "token": "\u00e2\u0122\u012d",
+    "chars": [
+     "U+200B"
+    ]
+   },
+   {
+    "token": "C",
+    "chars": [
+     "U+0043"
+    ]
+   },
+   {
+    "token": "\u00e2\u0122\u012d",
+    "chars": [
+     "U+200B"
+    ]
+   },
+   {
+    "token": "n",
+    "chars": [
+     "U+006E"
+    ]
+   },
+   {
+    "token": "\u00e2\u0122\u012d",
+    "chars": [
+     "U+200B"
+    ]
+   },
+   {
+    "token": "e",
+    "chars": [
+     "U+0065"
+    ]
+   },
+   {
+    "token": "\u00e2\u0122\u012d",
+    "chars": [
+     "U+200B"
+    ]
+   },
+   {
+    "token": "t",
+    "chars": [
+     "U+0074"
+    ]
+   },
+   {
+    "token": "\u00e2\u0122\u012d",
+    "chars": [
+     "U+200B"
+    ]
+   },
+   {
+    "token": "\u0120\u00e2\u0122\u012d",
+    "chars": [
+     "U+0020",
+     "U+200B"
+    ]
+   },
+   {
+    "token": "i",
+    "chars": [
+     "U+0069"
+    ]
+   },
+   {
+    "token": "\u00e2\u0122\u012d",
+    "chars": [
+     "U+200B"
+    ]
+   },
+   {
+    "token": "s",
+    "chars": [
+     "U+0073"
+    ]
+   },
+   {
+    "token": "\u00e2\u0122\u012d",
+    "chars": [
+     "U+200B"
+    ]
+   },
+   {
+    "token": "\u0120\u00e2\u0122\u012d",
+    "chars": [
+     "U+0020",
+     "U+200B"
+    ]
+   },
+   {
+    "token": "a",
+    "chars": [
+     "U+0061"
+    ]
+   },
+   {
+    "token": "\u00e2\u0122\u012d",
+    "chars": [
+     "U+200B"
+    ]
+   },
+   {
+    "token": "\u0120\u00e2\u0122\u012d",
+    "chars": [
+     "U+0020",
+     "U+200B"
+    ]
+   }
+  ],
+  "human|none": {
+   "n": 1000,
+   "mean_p_machine": 0.0321,
+   "share_p_above_0.99": 0.013,
+   "median_logit_margin": -8.387,
+   "mean_padding_share_of_window": 0.0,
+   "mean_visible_chars_per_content_token": 3.929
+  },
+  "human|zero_width_space": {
+   "n": 1000,
+   "mean_p_machine": 0.9998,
+   "share_p_above_0.99": 1.0,
+   "median_logit_margin": 8.658,
+   "mean_padding_share_of_window": 0.5401,
+   "mean_visible_chars_per_content_token": 1.0,
+   "mean_p_machine_padding_masked": 0.9998
+  },
+  "machine|none": {
+   "n": 1000,
+   "mean_p_machine": 0.6163,
+   "share_p_above_0.99": 0.517,
+   "median_logit_margin": 5.277,
+   "mean_padding_share_of_window": 0.0,
+   "mean_visible_chars_per_content_token": 4.199
+  },
+  "machine|zero_width_space": {
+   "n": 1000,
+   "mean_p_machine": 0.9996,
+   "share_p_above_0.99": 0.998,
+   "median_logit_margin": 8.658,
+   "mean_padding_share_of_window": 0.5404,
+   "mean_visible_chars_per_content_token": 1.0,
+   "mean_p_machine_padding_masked": 0.9998
+  }
+ },
+ "radar": {
+  "sample_tokens": [
+   {
+    "token": "D",
+    "chars": [
+     "U+0044"
+    ]
+   },
+   {
+    "token": "\u00e2\u0122\u012d",
+    "chars": [
+     "U+200B"
+    ]
+   },
+   {
+    "token": "S",
+    "chars": [
+     "U+0053"
+    ]
+   },
+   {
+    "token": "\u00e2\u0122\u012d",
+    "chars": [
+     "U+200B"
+    ]
+   },
+   {
+    "token": "C",
+    "chars": [
+     "U+0043"
+    ]
+   },
+   {
+    "token": "\u00e2\u0122\u012d",
+    "chars": [
+     "U+200B"
+    ]
+   },
+   {
+    "token": "n",
+    "chars": [
+     "U+006E"
+    ]
+   },
+   {
+    "token": "\u00e2\u0122\u012d",
+    "chars": [
+     "U+200B"
+    ]
+   },
+   {
+    "token": "e",
+    "chars": [
+     "U+0065"
+    ]
+   },
+   {
+    "token": "\u00e2\u0122\u012d",
+    "chars": [
+     "U+200B"
+    ]
+   },
+   {
+    "token": "t",
+    "chars": [
+     "U+0074"
+    ]
+   },
+   {
+    "token": "\u00e2\u0122\u012d",
+    "chars": [
+     "U+200B"
+    ]
+   },
+   {
+    "token": "\u0120\u00e2\u0122\u012d",
+    "chars": [
+     "U+0020",
+     "U+200B"
+    ]
+   },
+   {
+    "token": "i",
+    "chars": [
+     "U+0069"
+    ]
+   },
+   {
+    "token": "\u00e2\u0122\u012d",
+    "chars": [
+     "U+200B"
+    ]
+   },
+   {
+    "token": "s",
+    "chars": [
+     "U+0073"
+    ]
+   },
+   {
+    "token": "\u00e2\u0122\u012d",
+    "chars": [
+     "U+200B"
+    ]
+   },
+   {
+    "token": "\u0120\u00e2\u0122\u012d",
+    "chars": [
+     "U+0020",
+     "U+200B"
+    ]
+   },
+   {
+    "token": "a",
+    "chars": [
+     "U+0061"
+    ]
+   },
+   {
+    "token": "\u00e2\u0122\u012d",
+    "chars": [
+     "U+200B"
+    ]
+   },
+   {
+    "token": "\u0120\u00e2\u0122\u012d",
+    "chars": [
+     "U+0020",
+     "U+200B"
+    ]
+   }
+  ],
+  "human|none": {
+   "n": 1000,
+   "mean_p_machine": 0.0559,
+   "share_p_above_0.99": 0.0,
+   "median_logit_margin": -4.091,
+   "mean_padding_share_of_window": 0.0,
+   "mean_visible_chars_per_content_token": 3.929
+  },
+  "human|zero_width_space": {
+   "n": 1000,
+   "mean_p_machine": 0.59,
+   "share_p_above_0.99": 0.0,
+   "median_logit_margin": 0.317,
+   "mean_padding_share_of_window": 0.5401,
+   "mean_visible_chars_per_content_token": 1.0,
+   "mean_p_machine_padding_masked": 0.9115
+  },
+  "machine|none": {
+   "n": 1000,
+   "mean_p_machine": 0.6358,
+   "share_p_above_0.99": 0.178,
+   "median_logit_margin": 1.738,
+   "mean_padding_share_of_window": 0.0,
+   "mean_visible_chars_per_content_token": 4.199
+  },
+  "machine|zero_width_space": {
+   "n": 1000,
+   "mean_p_machine": 0.6307,
+   "share_p_above_0.99": 0.0,
+   "median_logit_margin": 0.506,
+   "mean_padding_share_of_window": 0.5404,
+   "mean_visible_chars_per_content_token": 1.0,
+   "mean_p_machine_padding_masked": 0.9232
+  }
+ },
+ "seconds": 1236
+}

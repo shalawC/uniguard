@@ -1,0 +1,44 @@
+{
+ "gpt2": {
+  "none": {
+   "mean_share_scored": 0.9652,
+   "median_tokens": 296.0
+  },
+  "homoglyph": {
+   "mean_share_scored": 0.4625,
+   "median_tokens": 1183.0
+  },
+  "zero_width_space": {
+   "mean_share_scored": 0.22,
+   "median_tokens": 2567.5
+  }
+ },
+ "roberta": {
+  "none": {
+   "mean_share_scored": 0.9649,
+   "median_tokens": 296.0
+  },
+  "homoglyph": {
+   "mean_share_scored": 0.4608,
+   "median_tokens": 1183.0
+  },
+  "zero_width_space": {
+   "mean_share_scored": 0.2191,
+   "median_tokens": 2567.5
+  }
+ },
+ "qwen": {
+  "none": {
+   "mean_share_scored": 0.9648,
+   "median_tokens": 292.5
+  },
+  "homoglyph": {
+   "mean_share_scored": 0.5582,
+   "median_tokens": 961.5
+  },
+  "zero_width_space": {
+   "mean_share_scored": 0.22,
+   "median_tokens": 2566.0
+  }
+ }
+}

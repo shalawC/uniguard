@@ -1,0 +1,4 @@
+attack,n,auroc_vs_clean,flagged_rate,clean_flagged_rate
+homoglyph,500,1.0,1.0,0.0
+whitespace,500,0.5,0.0,0.0
+zero_width_space,500,1.0,1.0,0.0

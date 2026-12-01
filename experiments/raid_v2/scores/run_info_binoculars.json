@@ -1,0 +1,15 @@
+{
+  "family": "binoculars",
+  "model": "Qwen/Qwen2.5-0.5B",
+  "performer": "Qwen/Qwen2.5-0.5B-Instruct",
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce GTX 1650 Ti",
+  "dtype": "bfloat16 weights, float32 compute",
+  "window_content_tokens": 512,
+  "distinct_texts": 12864,
+  "scored_this_run": 12864,
+  "seconds_this_run": 5902,
+  "python": "3.11.9",
+  "torch": "2.14.1+cu126",
+  "transformers": "5.24.1"
+}

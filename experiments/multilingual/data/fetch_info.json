@@ -1,0 +1,48 @@
+{
+  "seed": 0,
+  "corpora": {
+    "persian": {
+      "source": "wikimedia/wikipedia 20231101.fa",
+      "license": "CC BY-SA 4.0",
+      "texts": 400,
+      "articles_read": 525
+    },
+    "kurdish_sorani": {
+      "source": "wikimedia/wikipedia 20231101.ckb",
+      "license": "CC BY-SA 4.0",
+      "texts": 400,
+      "articles_read": 450
+    },
+    "arabic": {
+      "source": "wikimedia/wikipedia 20231101.ar",
+      "license": "CC BY-SA 4.0",
+      "texts": 400,
+      "articles_read": 525
+    },
+    "hindi": {
+      "source": "wikimedia/wikipedia 20231101.hi",
+      "license": "CC BY-SA 4.0",
+      "texts": 400,
+      "articles_read": 420
+    },
+    "emoji_social": {
+      "source": "ElKulako/stocktwits-emoji",
+      "license": "MIT (dataset card)",
+      "texts": 1000
+    },
+    "japanese": {
+      "source": "wikimedia/wikipedia 20231101.ja",
+      "license": "CC BY-SA 4.0",
+      "texts": 400,
+      "articles_read": 500,
+      "excluded_articles": 0
+    },
+    "kurdish_sorani_heldout": {
+      "source": "wikimedia/wikipedia 20231101.ckb",
+      "license": "CC BY-SA 4.0",
+      "texts": 400,
+      "articles_read": 450,
+      "excluded_articles": 225
+    }
+  }
+}

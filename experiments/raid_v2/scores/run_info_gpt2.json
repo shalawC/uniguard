@@ -1,0 +1,15 @@
+{
+  "family": "gpt2",
+  "model": "gpt2",
+  "performer": null,
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce GTX 1650 Ti",
+  "dtype": "float32",
+  "window_content_tokens": 512,
+  "distinct_texts": 12961,
+  "scored_this_run": 12961,
+  "seconds_this_run": 921,
+  "python": "3.11.9",
+  "torch": "2.14.1+cu126",
+  "transformers": "5.24.1"
+}

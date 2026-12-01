@@ -1,0 +1,113 @@
+{
+ "sources": 2000,
+ "scanner": {
+  "v1|none": {
+   "flagged": 2,
+   "n": 2000
+  },
+  "v1|homoglyph": {
+   "flagged": 2000,
+   "n": 2000,
+   "auroc_vs_clean": 1.0
+  },
+  "v1|zero_width_space": {
+   "flagged": 2000,
+   "n": 2000,
+   "auroc_vs_clean": 1.0
+  },
+  "v1|whitespace": {
+   "flagged": 2,
+   "n": 2000,
+   "auroc_vs_clean": 0.5
+  },
+  "v1|calibration_clean_human": {
+   "flagged": 0,
+   "n": 1002
+  },
+  "v2|none": {
+   "flagged": 2,
+   "n": 2000
+  },
+  "v2|homoglyph": {
+   "flagged": 2000,
+   "n": 2000,
+   "auroc_vs_clean": 1.0
+  },
+  "v2|zero_width_space": {
+   "flagged": 2000,
+   "n": 2000,
+   "auroc_vs_clean": 1.0
+  },
+  "v2|whitespace": {
+   "flagged": 2,
+   "n": 2000,
+   "auroc_vs_clean": 0.5
+  },
+  "v2|calibration_clean_human": {
+   "flagged": 0,
+   "n": 1002
+  }
+ },
+ "restoration": {
+  "minimal|homoglyph": {
+   "exact_original": 0,
+   "equals_sanitized_clean": 0,
+   "n": 2000
+  },
+  "minimal|zero_width_space": {
+   "exact_original": 1999,
+   "equals_sanitized_clean": 2000,
+   "n": 2000
+  },
+  "minimal|whitespace": {
+   "exact_original": 2,
+   "equals_sanitized_clean": 2,
+   "n": 2000
+  },
+  "standard|homoglyph": {
+   "exact_original": 1998,
+   "equals_sanitized_clean": 1999,
+   "n": 2000
+  },
+  "standard|zero_width_space": {
+   "exact_original": 1999,
+   "equals_sanitized_clean": 2000,
+   "n": 2000
+  },
+  "standard|whitespace": {
+   "exact_original": 2,
+   "equals_sanitized_clean": 2,
+   "n": 2000
+  },
+  "aggressive|homoglyph": {
+   "exact_original": 1972,
+   "equals_sanitized_clean": 1999,
+   "n": 2000
+  },
+  "aggressive|zero_width_space": {
+   "exact_original": 1972,
+   "equals_sanitized_clean": 2000,
+   "n": 2000
+  },
+  "aggressive|whitespace": {
+   "exact_original": 2,
+   "equals_sanitized_clean": 2,
+   "n": 2000
+  }
+ },
+ "clean_changed": {
+  "minimal": {
+   "changed": 1,
+   "n": 2000
+  },
+  "standard": {
+   "changed": 1,
+   "n": 2000
+  },
+  "aggressive": {
+   "changed": 28,
+   "n": 2000
+  }
+ },
+ "seconds": 245
+}

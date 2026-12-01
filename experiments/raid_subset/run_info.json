@@ -1,0 +1,8 @@
+{
+  "model": "gpt2",
+  "device": "cuda",
+  "dtype": "float32",
+  "max_tokens": 512,
+  "distinct_texts_scored": 2012,
+  "seconds": 698
+}

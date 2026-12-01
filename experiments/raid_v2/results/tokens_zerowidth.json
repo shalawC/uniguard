@@ -1,0 +1,96 @@
+{
+ "sources": 2000,
+ "by_label": {
+  "human|none|content": {
+   "share_of_tokens": 1.0,
+   "mean_logprob": -3.4236,
+   "share_ranked_first": 0.3694,
+   "mean_sum_p_log_p": -3.5958,
+   "share_of_fdg_numerator": 1.0,
+   "share_of_fdg_variance": 1.0
+  },
+  "human|zero_width_space|content": {
+   "share_of_tokens": 0.4576,
+   "mean_logprob": -3.1589,
+   "share_ranked_first": 0.2067,
+   "mean_sum_p_log_p": -3.102,
+   "share_of_fdg_numerator": -0.452,
+   "share_of_fdg_variance": 0.6793
+  },
+  "human|zero_width_space|mixed": {
+   "share_of_tokens": 0.0847,
+   "mean_logprob": -2.7264,
+   "share_ranked_first": 0.4125,
+   "mean_sum_p_log_p": -2.6995,
+   "share_of_fdg_numerator": -0.0395,
+   "share_of_fdg_variance": 0.1372
+  },
+  "human|zero_width_space|padding": {
+   "share_of_tokens": 0.4577,
+   "mean_logprob": -0.1159,
+   "share_ranked_first": 0.9887,
+   "mean_sum_p_log_p": -0.3036,
+   "share_of_fdg_numerator": 1.4915,
+   "share_of_fdg_variance": 0.1835
+  },
+  "machine|none|content": {
+   "share_of_tokens": 1.0,
+   "mean_logprob": -2.6183,
+   "share_ranked_first": 0.481,
+   "mean_sum_p_log_p": -3.1541,
+   "share_of_fdg_numerator": 1.0,
+   "share_of_fdg_variance": 1.0
+  },
+  "machine|zero_width_space|content": {
+   "share_of_tokens": 0.4564,
+   "mean_logprob": -3.1085,
+   "share_ranked_first": 0.2156,
+   "mean_sum_p_log_p": -3.092,
+   "share_of_fdg_numerator": -0.0823,
+   "share_of_fdg_variance": 0.6687
+  },
+  "machine|zero_width_space|mixed": {
+   "share_of_tokens": 0.0864,
+   "mean_logprob": -2.6826,
+   "share_ranked_first": 0.4175,
+   "mean_sum_p_log_p": -2.7118,
+   "share_of_fdg_numerator": 0.0275,
+   "share_of_fdg_variance": 0.1391
+  },
+  "machine|zero_width_space|padding": {
+   "share_of_tokens": 0.4572,
+   "mean_logprob": -0.1179,
+   "share_ranked_first": 0.9898,
+   "mean_sum_p_log_p": -0.3287,
+   "share_of_fdg_numerator": 1.0547,
+   "share_of_fdg_variance": 0.1922
+  }
+ },
+ "mean_scores": {
+  "human|none": {
+   "loglik": -3.4816,
+   "logrank": -1.8814,
+   "entropy": -3.6408,
+   "fast-detectgpt": 1.192
+  },
+  "human|zero_width_space": {
+   "loglik": -1.7295,
+   "logrank": -0.8609,
+   "entropy": -1.7871,
+   "fast-detectgpt": 0.6996
+  },
+  "machine|none": {
+   "loglik": -2.7451,
+   "logrank": -1.3863,
+   "entropy": -3.2844,
+   "fast-detectgpt": 3.8361
+  },
+  "machine|zero_width_space": {
+   "loglik": -1.706,
+   "logrank": -0.8476,
+   "entropy": -1.7982,
+   "fast-detectgpt": 1.1089
+  }
+ },
+ "seconds": 317
+}

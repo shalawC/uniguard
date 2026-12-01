@@ -1,0 +1,15 @@
+# Manuscripts and their build tooling stay local until the paper is submitted
+/*.docx
+/*.pdf
+/manuscript_build/
+/New Text Document.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+.venv/
+venv/
