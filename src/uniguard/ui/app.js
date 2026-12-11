@@ -9,7 +9,9 @@
   const AUTO_LIMIT = 30000;   // check automatically while typing below this length
   const MAX_ROWS = 400;       // findings listed in the table
   const BROWSER = document.documentElement.dataset.mode === "browser";
-  const PYODIDE = "https://cdn.jsdelivr.net/pyodide/v314.0.8/full/";
+  const PYODIDE_VERSION = "314.0.8";
+  const PYODIDE = "https://cdn.jsdelivr.net/pyodide/v" + PYODIDE_VERSION + "/full/";
+  const DOT = " " + String.fromCharCode(183) + " ";
 
   const KIND = {
     invisible: ["invisible character", "invisible characters"],
@@ -71,6 +73,51 @@
     const e = $("error");
     e.textContent = msg || "";
     e.hidden = !msg;
+  }
+
+  // ---------------------------------------------------------------- header and footer
+  const darkQuery = window.matchMedia ? window.matchMedia("(prefers-color-scheme: dark)") : null;
+
+  function currentTheme() {
+    const t = document.documentElement.dataset.theme;
+    if (t === "light" || t === "dark") return t;
+    return darkQuery && darkQuery.matches ? "dark" : "light";
+  }
+
+  function paintThemeButton() {
+    const dark = currentTheme() === "dark";
+    const b = $("themeToggle");
+    const label = dark ? "Switch to light theme" : "Switch to dark theme";
+    b.classList.toggle("is-dark", dark);
+    b.setAttribute("aria-label", label);
+    b.title = label;
+  }
+
+  function toggleTheme() {
+    const next = currentTheme() === "dark" ? "light" : "dark";
+    document.documentElement.dataset.theme = next;
+    try { localStorage.setItem("uniguard-theme", next); } catch (e) { /* not remembered */ }
+    paintThemeButton();
+  }
+
+  function paintMode() {
+    const badge = $("modeBadge");
+    badge.classList.toggle("server", !BROWSER);
+    $("modeText").textContent = BROWSER ? "Runs in your browser" : "Running on this computer";
+    badge.title = BROWSER
+      ? "uniguard runs inside this page; your text never leaves this device."
+      : "Served by python -m uniguard ui on this computer; your text is not sent anywhere else.";
+    badge.hidden = false;
+    // Already running locally: the header link to the set-up steps would only point back here.
+    $("runLocal").hidden = !BROWSER;
+    $("privacyLine").textContent = BROWSER
+      ? "This page runs uniguard in your browser with Pyodide; your text is never uploaded."
+      : "This page is served from your own computer; your text is not sent anywhere else.";
+  }
+
+  function paintBuildInfo(version) {
+    $("buildInfo").textContent = "uniguard v" + version + DOT +
+      (BROWSER ? "Python in your browser via Pyodide " + PYODIDE_VERSION : "local server (python -m uniguard ui)");
   }
 
   // ---------------------------------------------------------------- browser engine (Pyodide)
@@ -447,6 +494,10 @@
   }
 
   async function init() {
+    paintMode();
+    paintThemeButton();
+    $("themeToggle").addEventListener("click", toggleTheme);
+    if (darkQuery && darkQuery.addEventListener) darkQuery.addEventListener("change", paintThemeButton);
     $("text").addEventListener("input", () => { $("sampleNote").hidden = true; scheduleAnalyze(); });
     $("text").addEventListener("keydown", (e) => {
       if (e.key === "Enter" && (e.ctrlKey || e.metaKey)) { e.preventDefault(); analyze(); }
@@ -495,6 +546,7 @@
         state.status = await api("api/status");
       }
       $("version").textContent = "v" + state.status.version;
+      paintBuildInfo(state.status.version);
     } catch (err) {
       showError((BROWSER ? "Cannot load the page's files: " : "Cannot reach the uniguard server: ") + err.message);
     }
