@@ -3,6 +3,10 @@
 Defense toolkit for the research project *Evaluating the Robustness of
 AI-Generated Text Detectors Against Unicode-Based Text Steganography*.
 
+**Try it in your browser: <https://shalawc.github.io/uniguard/>**. The page runs
+uniguard's own Python code in the browser (with Pyodide), so the text you paste
+is not uploaded anywhere.
+
 It does three things:
 
 1. **Scan** text for Unicode features that can hide information: zero-width and
@@ -39,6 +43,41 @@ report.risk, report.max_severity, report.counts, report.findings
 result = sanitize(text, "standard")
 result.text, result.rule_counts()
 ```
+
+## Web interface
+
+```powershell
+python -m uniguard ui
+```
+
+This opens a page in your browser, served from your own computer
+(`http://localhost:8765`; `--port` picks another, `--no-browser` only prints
+the address). Paste text and it shows:
+
+- a verdict, the risk score and what was found;
+- the text as a detector reads it: hidden characters as labelled boxes
+  (`ZWSP`, `RLO`, `VS16`, ...), look-alike letters highlighted, and joiners
+  that are part of normal writing (Persian ZWNJ, emoji ZWJ) marked as kept;
+- every finding with its code points;
+- the cleaned text under each policy, with each edit and the rule behind it;
+- optionally, AI-text detector scores for the original and the cleaned text:
+  log-likelihood and Fast-DetectGPT on GPT-2, and the RoBERTa-base classifier,
+  at the paper's thresholds (1% false positives on 1,002 human RAID texts).
+  This part needs the `detectors` extra and loads the models on first use.
+
+The samples include four RAID passages (MIT license) that show both failure
+modes: a human abstract that zero-width spaces make two detectors call
+machine-written, and a ChatGPT abstract that look-alike letters make them call
+human. Cleaning reverses both.
+
+The interface uses only the standard library, answers only pages served from
+this computer, and can inspect and clean text but not add hidden characters.
+
+The public demo is the same page: `docs/` holds a copy for GitHub Pages that
+runs the standard-library modules in the visitor's browser with Pyodide, without
+the detector panel, which needs PyTorch. After changing the interface or those
+modules, rebuild it with `python tools/build_site.py`; `tests/test_site.py`
+fails while `docs/` is out of date.
 
 ## Policies
 

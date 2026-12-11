@@ -17,7 +17,7 @@ RESULTS = os.environ.get("RAID_V2_RESULTS", os.path.join(HERE, "results"))
 ATTACKS = ("homoglyph", "zero_width_space", "whitespace")
 UNICODE_ATTACKS = ("homoglyph", "zero_width_space")
 POLICIES = ("raw", "minimal", "standard", "aggressive")
-ZWSP = "​"
+ZWSP = "\u200b"
 
 # Detector families: which scores they produce, the tokenizer and content-token window they read.
 FAMILIES = {
