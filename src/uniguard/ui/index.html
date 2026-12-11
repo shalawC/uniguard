@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>uniguard</title>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <div class="logo" aria-hidden="true">ug</div>
+    <div>
+      <h1>uniguard</h1>
+      <p class="tagline">Reveal and remove hidden Unicode characters &mdash; zero-width spaces, look-alike letters, invisible controls &mdash; before an AI-text detector reads the text.</p>
+    </div>
+  </div>
+  <nav class="links">
+    <span id="version" class="muted"></span>
+    <a href="https://github.com/shalawC/uniguard" target="_blank" rel="noopener noreferrer">GitHub</a>
+  </nav>
+</header>
+
+<main class="layout">
+  <section class="card input-card" aria-labelledby="input-title">
+    <div class="card-head">
+      <h2 id="input-title">Text to check</h2>
+      <span id="count" class="muted"></span>
+    </div>
+    <textarea id="text" spellcheck="false" dir="auto" placeholder="Paste or type text here. It is checked on this computer; nothing is sent anywhere else."></textarea>
+    <div class="controls">
+      <label class="field">Try a sample
+        <select id="sample"></select>
+      </label>
+      <label class="field">Scanner rules
+        <select id="rules">
+          <option value="v1">v1 &mdash; as evaluated in the paper</option>
+          <option value="v2">v2 &mdash; fewer false flags in Arabic-script text</option>
+        </select>
+      </label>
+      <button id="analyze" class="primary" type="button">Check text</button>
+    </div>
+    <p id="engineStatus" class="muted small"></p>
+    <p id="sampleNote" class="muted small" hidden></p>
+    <p id="error" class="error" role="alert" hidden></p>
+  </section>
+
+  <section id="results" class="results" hidden aria-live="polite">
+    <div id="verdict" class="verdict"></div>
+
+    <section class="card" aria-labelledby="revealed-title">
+      <div class="card-head">
+        <h2 id="revealed-title">What a detector reads</h2>
+        <label class="toggle"><input type="checkbox" id="showKept"> Show kept characters</label>
+      </div>
+      <p class="muted small">Hidden characters appear as labelled boxes and look-alike letters are highlighted. Hover or tap one for its name.</p>
+      <div class="legend" aria-hidden="true">
+        <span class="mark sev-high">high</span>
+        <span class="mark sev-medium">medium</span>
+        <span class="mark sev-low">low</span>
+        <span class="mark kept">kept: legitimate use</span>
+      </div>
+      <div id="revealed" class="revealed" dir="auto"></div>
+      <p id="detail" class="detail" hidden></p>
+    </section>
+
+    <section class="card" aria-labelledby="findings-title">
+      <div class="card-head">
+        <h2 id="findings-title">Findings</h2>
+        <span id="findingCount" class="muted"></span>
+      </div>
+      <div class="table-wrap">
+        <table id="findings">
+          <thead><tr><th>At</th><th>Kind</th><th>Severity</th><th>Characters</th><th>Detail</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <p id="findingsMore" class="muted small" hidden></p>
+    </section>
+
+    <section class="card" aria-labelledby="cleaned-title">
+      <div class="card-head">
+        <h2 id="cleaned-title">Cleaned text</h2>
+        <div class="tabs" id="policyTabs" role="tablist">
+          <button type="button" role="tab" data-policy="minimal">minimal</button>
+          <button type="button" role="tab" data-policy="standard">standard</button>
+          <button type="button" role="tab" data-policy="aggressive">aggressive</button>
+        </div>
+      </div>
+      <p id="policyNote" class="muted small"></p>
+      <textarea id="cleaned" class="cleaned" readonly dir="auto" aria-label="Cleaned text"></textarea>
+      <div class="controls">
+        <button id="copy" type="button">Copy cleaned text</button>
+        <span id="changeSummary" class="muted"></span>
+      </div>
+      <ul id="edits" class="edits"></ul>
+    </section>
+
+    <section class="card" id="detectCard" aria-labelledby="detect-title">
+      <div class="card-head">
+        <h2 id="detect-title">AI-text detectors</h2>
+      </div>
+      <p class="muted small">Scores the text as given and after cleaning, with three detectors from the paper. The first run loads GPT-2 and a RoBERTa classifier, which can take a minute.</p>
+      <div class="controls">
+        <button id="detect" type="button">Score original and cleaned text</button>
+        <span id="detectStatus" class="muted"></span>
+      </div>
+      <div id="detectOut"></div>
+    </section>
+  </section>
+</main>
+
+<footer class="foot muted small">
+  uniguard only inspects and cleans text; it cannot add hidden characters. Detector scores are research measurements, not proof of who wrote a text.
+</footer>
+</body>
+</html>

@@ -127,26 +127,26 @@ if __name__ == "__main__":
 class ScannerV2RuleTests(unittest.TestCase):
     """The v2 rule set lowers two visible-only Arabic-script cases; everything else is unchanged."""
 
-    KURDISH = "کورد"  # a Kurdish word in Arabic script
+    KURDISH = "\u06a9\u0648\u0631\u062f"  # a Kurdish word in Arabic script
 
     def test_boundary_zwnj_low_in_v2_only(self):
-        text = f"{self.KURDISH}‌ {self.KURDISH}"  # ZWNJ before a space
+        text = f"{self.KURDISH}\u200c {self.KURDISH}"  # ZWNJ before a space
         self.assertTrue(scan(text).suspicious)
         rep = scan(text, rules="v2")
         self.assertFalse(rep.suspicious)
         self.assertEqual(rep.max_severity, "low")
 
     def test_zwnj_after_digit_low_in_v2(self):
-        self.assertFalse(scan(f"1990‌{self.KURDISH}", rules="v2").suspicious)
+        self.assertFalse(scan(f"1990\u200c{self.KURDISH}", rules="v2").suspicious)
 
     def test_zwnj_between_letters_stays_legitimate(self):
-        text = f"{self.KURDISH}‌{self.KURDISH}"
+        text = f"{self.KURDISH}\u200c{self.KURDISH}"
         for rules in ("v1", "v2"):
             self.assertEqual(scan(text, rules=rules).findings, [])
 
     def test_doubled_or_latin_boundary_zwnj_still_flagged(self):
-        self.assertTrue(scan(f"{self.KURDISH}‌‌ {self.KURDISH}", rules="v2").suspicious)
-        self.assertTrue(scan("word‌ next", rules="v2").suspicious)
+        self.assertTrue(scan(f"{self.KURDISH}\u200c\u200c {self.KURDISH}", rules="v2").suspicious)
+        self.assertTrue(scan("word\u200c next", rules="v2").suspicious)
 
     def test_non_lookalike_latin_letter_in_arabic_word(self):
         text = f"{self.KURDISH}T{self.KURDISH}"
@@ -154,8 +154,8 @@ class ScannerV2RuleTests(unittest.TestCase):
         self.assertFalse(scan(text, rules="v2").suspicious)
 
     def test_latin_attacks_unchanged(self):
-        for text in ("pаypаl аnd аpplе аrе hеrе",
-                     "z​e​r​o​ w​i​d​t​h"):
+        for text in ("p\u0430yp\u0430l \u0430nd \u0430ppl\u0435 \u0430r\u0435 h\u0435r\u0435",
+                     "z\u200be\u200br\u200bo\u200b w\u200bi\u200bd\u200bt\u200bh"):
             self.assertEqual(scan(text, rules="v2").max_severity, scan(text).max_severity)
             self.assertTrue(scan(text, rules="v2").suspicious)
 

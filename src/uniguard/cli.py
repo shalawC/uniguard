@@ -82,6 +82,11 @@ def main(argv: Optional[List[str]] = None) -> int:
     p.add_argument("--policy", choices=sorted(POLICIES), default="standard")
     p.add_argument("--split", choices=["line", "blank-line"], default="blank-line")
 
+    p = sub.add_parser("ui", help="open the web interface in your browser (served on this computer)")
+    p.add_argument("--host", default="127.0.0.1", help="address to listen on (default: this computer only)")
+    p.add_argument("--port", type=int, default=8765, help="port (a free one is used if it is taken)")
+    p.add_argument("--no-browser", action="store_true", help="print the address instead of opening a browser")
+
     for name, helptext in (("scan-eval", "scanner risk score vs. clean text, per attack"),
                            ("eval", "detector AUROC/TPR per attack and policy")):
         p = sub.add_parser(name, help=helptext)
@@ -154,6 +159,12 @@ def main(argv: Optional[List[str]] = None) -> int:
             print(f"{i}\t{a}\t{b}\t{a / b if b else float('nan'):.3f}")
         ta, tb = sum(a for a, _ in pairs), sum(b for _, b in pairs)
         print(f"total\t{ta}\t{tb}\t{ta / tb if tb else float('nan'):.3f}")
+        return 0
+
+    if args.cmd == "ui":
+        from .web import serve
+
+        serve(args.host, args.port, open_browser=not args.no_browser, confusables=conf)
         return 0
 
     records = _load_records(args)

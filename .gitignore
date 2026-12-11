@@ -4,6 +4,9 @@
 /manuscript_build/
 /New Text Document.txt
 
+# Local editor and tool settings
+.claude/
+
 # Python
 __pycache__/
 *.py[cod]

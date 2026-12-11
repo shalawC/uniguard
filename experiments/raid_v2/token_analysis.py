@@ -84,7 +84,7 @@ def homoglyph_part(device, limit):
             enc = tok(text, truncation=True, max_length=512, return_offsets_mapping=True)
             ids = torch.tensor(enc["input_ids"], device=device)
             pieces = [tok.decode([i]) for i in enc["input_ids"]]
-            frag[f"fragment_share_{name}"].append(mean("�" in p for p in pieces))
+            frag[f"fragment_share_{name}"].append(mean("\ufffd" in p for p in pieces))
             labels = []
             for s, e in enc["offset_mapping"][1:]:  # predicted tokens
                 labels.append("lookalike" if name == "attacked" and any(i in subst_set for i in range(s, max(e, s + 1)))

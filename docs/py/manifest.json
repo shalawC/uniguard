@@ -1,0 +1,13 @@
+{
+ "version": "0.1.0",
+ "files": [
+  "__init__.py",
+  "charsets.py",
+  "confusables.py",
+  "context.py",
+  "scripts.py",
+  "scanner.py",
+  "sanitizer.py",
+  "view.py"
+ ]
+}

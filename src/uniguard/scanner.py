@@ -20,7 +20,7 @@ from .scripts import word_spans as _words
 HIDDEN_KINDS = frozenset({"invisible", "bidi", "variation_selector", "tag", "filler"})
 _SEVERITY_ORDER = {"low": 0, "medium": 1, "high": 2}
 RULE_SETS = ("v1", "v2")
-_ZWNJ = "‌"
+_ZWNJ = "\u200c"
 
 
 def _boundary_zwnj(text: str, i: int) -> bool:
