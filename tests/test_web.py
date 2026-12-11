@@ -116,8 +116,8 @@ class ServerTests(unittest.TestCase):
         return self.request("POST", path, json.dumps(obj).encode("utf-8"), h)
 
     def test_static_files(self):
-        for path, kind in (("/", "text/html"), ("/app.js", "javascript"), ("/style.css", "text/css"),
-                           ("/samples.json", "application/json")):
+        for path, kind in (("/", "text/html"), ("/app.js", "javascript"), ("/theme.js", "javascript"),
+                           ("/style.css", "text/css"), ("/samples.json", "application/json")):
             status, ctype, data = self.request("GET", path)
             self.assertEqual(status, 200, path)
             self.assertIn(kind, ctype)

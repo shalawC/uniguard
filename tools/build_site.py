@@ -17,7 +17,7 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SRC = ROOT / "src" / "uniguard"
 DOCS = ROOT / "docs"
-UI_FILES = ("index.html", "app.js", "style.css", "samples.json")
+UI_FILES = ("index.html", "app.js", "theme.js", "style.css", "samples.json")
 # everything uniguard.view imports, and nothing more
 MODULES = ("__init__.py", "charsets.py", "confusables.py", "context.py", "scripts.py", "scanner.py",
            "sanitizer.py", "view.py")
@@ -59,7 +59,9 @@ def main(argv=None) -> int:
     if DOCS.exists():
         have = {p.relative_to(DOCS).as_posix(): p.read_bytes() for p in DOCS.rglob("*")
                 if p.is_file() and "__pycache__" not in p.parts}
-    stale = sorted(k for k in want if have.get(k) != want[k])
+    # Git on Windows may check files out with CRLF line endings: compare the text, not the line endings.
+    same = lambda a, b: a is not None and a.replace(b"\r\n", b"\n") == b.replace(b"\r\n", b"\n")  # noqa: E731
+    stale = sorted(k for k in want if not same(have.get(k), want[k]))
     extra = sorted(k for k in have if k not in want)
     if args.check:
         for k in stale:
